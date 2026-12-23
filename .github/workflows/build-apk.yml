@@ -1,0 +1,52 @@
+name: Android APK
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      - run: npm ci
+      - run: npm run build
+      - run: npx cap sync android
+
+      # Jede APK soll sich über die vorige installieren lassen. Dafür muss sie immer
+      # mit demselben Schlüssel signiert sein, der Runner erzeugt sonst jedes Mal einen neuen.
+      - name: Debug-Schlüssel wiederherstellen
+        uses: actions/cache@v6
+        with:
+          path: ~/.android/debug.keystore
+          key: babyguide-debug-keystore
+      - name: Debug-Schlüssel anlegen, falls noch keiner da ist
+        run: |
+          mkdir -p ~/.android
+          [ -f ~/.android/debug.keystore ] || keytool -genkeypair -keystore ~/.android/debug.keystore \
+            -storepass android -keypass android -alias androiddebugkey -dname "CN=Android Debug,O=Android,C=US" \
+            -keyalg RSA -keysize 2048 -validity 10000
+
+      - name: APK bauen
+        working-directory: android
+        run: bash ./gradlew assembleDebug --no-daemon -PappVersionCode=${{ github.run_number }}
+      - run: mv android/app/build/outputs/apk/debug/app-debug.apk babyguide.apk
+      - uses: actions/upload-artifact@v7
+        with:
+          name: babyguide-apk
+          path: babyguide.apk
+          if-no-files-found: error

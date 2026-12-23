@@ -1,0 +1,1205 @@
+[
+  {
+    "id": "honig",
+    "category": "food",
+    "title": "Honig",
+    "synonyms": [
+      "Bienenhonig",
+      "Waldhonig"
+    ],
+    "keywords": [
+      "Botulismus",
+      "süßen",
+      "Süßungsmittel",
+      "Hustenmittel"
+    ],
+    "summary": "Vor dem ersten Geburtstag tabu. Danach sparsam wie Zucker verwenden.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Kein Honig vor dem ersten Geburtstag: Gefahr von Säuglingsbotulismus."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Nach dem ersten Geburtstag möglich, aber nur selten und wenig: Honig ist Zucker."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Möglich, aber nur selten und wenig: Honig ist Zucker."
+      }
+    },
+    "preparation": [
+      "Honig kann Sporen des Bakteriums Clostridium botulinum enthalten. Der Darm von Babys kann sie noch nicht abwehren.",
+      {
+        "text": "Auch nicht auf den Schnuller, in den Tee oder in den Brei geben.",
+        "maxMonths": 12
+      },
+      "Nach dem Naschen möglichst Zähne putzen."
+    ],
+    "tolerance": [
+      "Säuglingsbotulismus ist selten, kann aber lebensbedrohlich sein.",
+      "Honig wirkt auf die Zähne wie Zucker und fördert Karies."
+    ],
+    "tips": [
+      "Brei und Joghurt lieber mit zerdrückter Banane oder Birnenmus süßen.",
+      {
+        "text": "Etwas Honig in lauwarmem Tee ist ein altes Hausmittel bei Husten.",
+        "minMonths": 12
+      }
+    ],
+    "sources": [
+      {
+        "title": "Selten, aber vermeidbar: Fragen und Antworten zum Botulismus",
+        "organization": "Bundesinstitut für Risikobewertung (BfR)",
+        "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/selten-aber-vermeidbar-fragen-und-antworten-zum-botulismus/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Beikost einführen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/beikosteinfuehrung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Süßes & Knabbereien für Kinder",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/suesses-knabbereien/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Atemwegsinfekte",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/erkrankungen/grippaler-infekt/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "kuhmilch",
+    "category": "food",
+    "title": "Kuhmilch",
+    "synonyms": [
+      "Milch",
+      "Vollmilch",
+      "H-Milch"
+    ],
+    "keywords": [
+      "Joghurt",
+      "Käse",
+      "Milchprodukte",
+      "Haferdrink",
+      "Pflanzendrink",
+      "Rohmilch",
+      "Eisenmangel"
+    ],
+    "summary": "Ab etwa einem Jahr als Teil der Mahlzeit gut geeignet, aber in Maßen.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Nur in kleiner Menge im Milch-Getreide-Brei, nicht als Flaschenmilch oder Durstlöscher."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Geeignet: Milch und Milchprodukte zusammen etwa 300 ml am Tag, aus dem Becher."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Geeignet: Milch und Milchprodukte zusammen etwa 300 ml am Tag."
+      }
+    },
+    "preparation": [
+      "Pasteurisierte Milch oder H-Milch verwenden. Rohmilch und Vorzugsmilch sind für kleine Kinder tabu.",
+      {
+        "text": "Im Brei genügen rund 200 ml am Tag.",
+        "maxMonths": 12
+      },
+      "Aus Becher oder Tasse zur Mahlzeit anbieten, nicht zum Dauernuckeln aus der Flasche."
+    ],
+    "tolerance": [
+      "Kuhmilcheiweiß gehört zu den häufigeren Allergieauslösern bei Babys. Bei Verdacht ärztlich abklären, nicht auf eigene Faust weglassen.",
+      "Zu viel Milch macht satt und kann die Eisenversorgung verschlechtern."
+    ],
+    "tips": [
+      "Durstlöscher ist Wasser.",
+      "Pflanzendrinks liefern von Natur aus kaum Calcium, Jod, Vitamin B2 und B12. Wenn, dann ungesüßt und angereichert wählen."
+    ],
+    "sources": [
+      {
+        "title": "Essen wie die Großen – Familienkost",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/familienkost/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Empfehlungen zur Säuglingsernährung",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/saeuglingsernaehrung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Getränke im ersten Lebensjahr",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/getraenke/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Gibt es Lebensmittel, die für Kleinkinder tabu sind?",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/gibt-es-lebensmittel-die-fuer-kleinkinder-tabu-sind/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Pflanzendrinks statt Kuhmilch?",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-familien/fuer-sie-und-ihr-kleinkind/pflanzendrinks-statt-kuhmilch/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "weintrauben",
+    "category": "food",
+    "title": "Weintrauben",
+    "synonyms": [
+      "Trauben",
+      "Rosinen",
+      "Kirschtomaten",
+      "Heidelbeeren"
+    ],
+    "keywords": [
+      "verschlucken",
+      "ersticken",
+      "Obst",
+      "Beeren",
+      "Cocktailtomaten",
+      "Blaubeeren"
+    ],
+    "summary": "Nie ganz geben: Trauben können die Atemwege luftdicht verschließen. Immer vierteln.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Nur zerdrückt oder püriert, ohne Kerne."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Nur geviertelt und ohne Kerne, im Sitzen und unter Aufsicht."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Weiter vierteln und Kerne entfernen, unter Aufsicht essen lassen."
+      }
+    },
+    "preparation": [
+      "Der Länge nach vierteln, Kerne entfernen.",
+      "Gilt genauso für Kirschtomaten. Heidelbeeren zerdrücken. Auf Rosinen besser verzichten.",
+      "Nur im Sitzen essen lassen, nie beim Laufen, Spielen, Liegen oder im Auto.",
+      "Vorsicht bis ins Vorschulalter: Empfohlen wird das Vierteln bis einschließlich 5 Jahre."
+    ],
+    "tolerance": [
+      "In altersgerechter Form meist gut verträglich.",
+      "Größere Mengen Obst können zu weichem Stuhl führen."
+    ],
+    "tips": [
+      "Geviertelt in Naturjoghurt rühren.",
+      "Weichere Alternativen: reife Banane, Birne oder Pfirsich."
+    ],
+    "sources": [
+      {
+        "title": "Keine ganzen Weintrauben für kleine Kinder",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/keine-ganzen-weintrauben-fuer-kleine-kinder/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Kleinkinder beim Essen nicht herumlaufen oder spielen lassen",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/kleinkinder-beim-essen-nicht-herumlaufen-oder-spielen-lassen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Sicher essen mit Kleinkindern",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-familien/fuer-sie-und-ihr-kleinkind/sicher-essen-mit-kleinkindern/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Essen für Kleinkinder (Einfache Sprache)",
+        "organization": "Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/einfache-sprache/familie/essen-fuer-kleinkinder",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "nuesse",
+    "category": "food",
+    "title": "Nüsse",
+    "synonyms": [
+      "Erdnüsse",
+      "Mandeln",
+      "Haselnüsse",
+      "Walnüsse",
+      "Cashews",
+      "Nussmus",
+      "Erdnussbutter"
+    ],
+    "keywords": [
+      "verschlucken",
+      "ersticken",
+      "Allergie",
+      "Erdnussallergie"
+    ],
+    "summary": "Keine ganzen oder gehackten Nüsse. Als reines Mus oder fein gemahlen im Essen sind sie wertvoll.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Nur als reines Nussmus oder fein gemahlen in den Brei gerührt."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Nur als reines Nussmus oder fein gemahlen im Essen, nie ganz oder in Stücken."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Weiter nur als Mus oder fein gemahlen im Essen."
+      }
+    },
+    "preparation": [
+      "Reines Nussmus ohne Zucker, Salz und zugesetztes Fett dünn aufs Brot streichen oder in den Brei rühren.",
+      "Gemahlene Nüsse immer in feuchtes Essen einrühren. Trocken können sie eingeatmet werden.",
+      "Nüsse von Geschwistern außer Reichweite aufbewahren."
+    ],
+    "tolerance": [
+      "Nüsse und Erdnüsse können Allergien auslösen. Vorsorgliches Meiden schützt aber nicht davor.",
+      "Bei Neurodermitis vor der ersten Erdnuss ärztlich abklären lassen, ob schon eine Allergie besteht."
+    ],
+    "tips": [
+      "Ein Teelöffel Mandelmus macht Haferbrei cremig.",
+      "Gut mit Banane oder geriebenem Apfel kombinierbar."
+    ],
+    "sources": [
+      {
+        "title": "Nüsse für Kleinkinder",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-familien/fuer-sie-und-ihr-kleinkind/nuesse-fuer-kleinkinder/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Sicher essen mit Kleinkindern",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-familien/fuer-sie-und-ihr-kleinkind/sicher-essen-mit-kleinkindern/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Ernährung des Babys bei erhöhtem Allergierisiko",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/allergierisiko/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "erdbeeren",
+    "category": "food",
+    "title": "Erdbeeren",
+    "synonyms": [
+      "Erdbeere",
+      "Himbeeren",
+      "Beeren"
+    ],
+    "keywords": [
+      "Obst",
+      "Tiefkühlbeeren",
+      "TK-Beeren",
+      "Norovirus"
+    ],
+    "summary": "Frisch und klein geschnitten gut geeignet. Tiefkühlbeeren immer durcherhitzen.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Reif und püriert oder zerdrückt möglich."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Geeignet: reif, gewaschen und klein geschnitten."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Geeignet: gewaschen, große Früchte klein schneiden."
+      }
+    },
+    "preparation": [
+      "Gründlich waschen, Grün entfernen, klein schneiden oder zerdrücken.",
+      "Tiefkühlbeeren vor dem Essen gut durcherhitzen: Sie können Noro- oder Hepatitis-A-Viren enthalten."
+    ],
+    "tolerance": [
+      "Eine Rötung um den Mund entsteht oft durch die Fruchtsäure. Bei Quaddeln, Schwellung, Erbrechen oder Atemnot sofort ärztliche Hilfe holen.",
+      "Allergieauslöser vorsorglich zu meiden, schützt nicht vor einer Allergie."
+    ],
+    "tips": [
+      "Zerdrückt in Naturjoghurt statt gekauftem Fruchtjoghurt.",
+      "Am besten in der Saison von Mai bis Juli."
+    ],
+    "sources": [
+      {
+        "title": "Schutz vor Infektionen und Intoxikationen durch Lebensmittel",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/schutz-vor-infektionen-und-intoxikationen-durch-lebensmittel/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Sicher essen mit Kleinkindern",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-familien/fuer-sie-und-ihr-kleinkind/sicher-essen-mit-kleinkindern/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Ernährung des Babys bei erhöhtem Allergierisiko",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/allergierisiko/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Hinweis, dass Rötungen um den Mund oft von der Fruchtsäure kommen, ist Erfahrungswissen. Dafür ist hier keine eigene Quelle hinterlegt."
+  },
+  {
+    "id": "rohmilchkaese",
+    "category": "food",
+    "title": "Rohmilchkäse",
+    "synonyms": [
+      "Rohmilch",
+      "Vorzugsmilch",
+      "Camembert",
+      "Käse aus Rohmilch"
+    ],
+    "keywords": [
+      "Käse",
+      "EHEC",
+      "Listerien",
+      "Salami",
+      "Teewurst",
+      "Mett",
+      "Rohwurst",
+      "Sushi"
+    ],
+    "summary": "Nicht für kleine Kinder: Rohmilchprodukte können gefährliche Keime wie EHEC enthalten.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Nicht geeignet: Risiko schwerer Infektionen, zum Beispiel durch EHEC."
+      },
+      "m12_23": {
+        "status": "avoid",
+        "note": "Nicht geeignet: Das Immunsystem ist noch nicht ausgereift, Infektionen können schwer verlaufen."
+      },
+      "m24_35": {
+        "status": "avoid",
+        "note": "Weiterhin nicht geeignet."
+      }
+    },
+    "preparation": [
+      "Auf der Packung nach „aus Rohmilch“ oder „mit Rohmilch hergestellt“ suchen. An der Käsetheke nachfragen.",
+      "Auch andere rohe tierische Lebensmittel meiden: Mett, Teewurst, Salami, roher Fisch und rohes Ei.",
+      "Sicher wird Rohmilchkäse nur, wenn er im Essen vollständig durcherhitzt ist, mindestens 2 Minuten bei 70 °C im Kern."
+    ],
+    "tolerance": [
+      "Mögliche Folgen sind schwere Magen-Darm-Infektionen. Blutigen Durchfall immer sofort ärztlich abklären lassen."
+    ],
+    "tips": [
+      "Alternative: milder Käse aus pasteurisierter Milch, etwa junger Gouda, Frischkäse oder Mozzarella.",
+      "Käse enthält viel Salz, deshalb dünn schneiden."
+    ],
+    "sources": [
+      {
+        "title": "Gibt es Lebensmittel, die für Kleinkinder tabu sind?",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/gibt-es-lebensmittel-die-fuer-kleinkinder-tabu-sind/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Schutz vor Infektionen und Intoxikationen durch Lebensmittel",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/schutz-vor-infektionen-und-intoxikationen-durch-lebensmittel/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Sicher essen mit Kleinkindern",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-familien/fuer-sie-und-ihr-kleinkind/sicher-essen-mit-kleinkindern/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "pilze",
+    "category": "food",
+    "title": "Pilze",
+    "synonyms": [
+      "Champignons",
+      "Champignon",
+      "Pfifferlinge",
+      "Steinpilze",
+      "Waldpilze"
+    ],
+    "keywords": [
+      "Pilzvergiftung",
+      "Zuchtpilze",
+      "Wildpilze"
+    ],
+    "summary": "Frühestens ab etwa einem Jahr, nur Zuchtpilze, gut durchgegart und in kleiner Menge.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Besser noch warten: Pilze sind schwer verdaulich und schlecht zu kauen."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Nur kleine Mengen Zuchtpilze, fein geschnitten und gut durchgegart. Keine Waldpilze."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Kleine Mengen Zuchtpilze, gut durchgegart. Keine selbst gesammelten Pilze."
+      }
+    },
+    "preparation": [
+      "Putzen, sehr klein schneiden und vollständig durchgaren. Nie roh geben.",
+      "Reste schnell abkühlen, in den Kühlschrank stellen und beim Aufwärmen auf mindestens 70 °C erhitzen.",
+      "Selbst gesammelte Pilze sind für kleine Kinder tabu: Verwechslungsgefahr und Schwermetalle."
+    ],
+    "tolerance": [
+      "Pilze enthalten viele schwer verdauliche Ballaststoffe. Mit einem Löffel voll anfangen.",
+      "Bei Verdacht auf eine Pilzvergiftung sofort den Giftnotruf anrufen, bei Bewusstseinsstörung die 112. Pilzreste aufheben."
+    ],
+    "tips": [
+      "Fein gehackt in Tomaten- oder Rahmsoße ohne Salz.",
+      "Leichter verdaulich sind Zucchini, Kürbis oder Karotte."
+    ],
+    "sources": [
+      {
+        "title": "Pilze",
+        "organization": "Gesundheitsportal Österreich (gesundheit.gv.at)",
+        "url": "https://www.gesundheit.gv.at/leben/ernaehrung/saisonkalender/alle/pilze.html",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Giftnotrufzentralen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/giftinformationszentralen-giftnotruf/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Netzwerk Gesund ins Leben (Startseite)",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Eine offizielle deutsche Altersempfehlung für Pilze haben wir nicht gefunden. Die Altersangabe folgt gängigen Elternratgebern und sollte in der Kinderarztpraxis erfragt werden."
+  },
+  {
+    "id": "spinat",
+    "category": "food",
+    "title": "Spinat",
+    "synonyms": [
+      "Blattspinat",
+      "Rahmspinat"
+    ],
+    "keywords": [
+      "Nitrat",
+      "Nitrit",
+      "aufwärmen",
+      "Blausucht",
+      "Gemüse",
+      "Eisen"
+    ],
+    "summary": "Frisch zubereitet in Ordnung. Für kleine Kinder nicht warm halten und nicht aufwärmen.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Frühestens ab dem 7. Monat, frisch gekocht oder aus dem frisch geöffneten Gläschen."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Frisch zubereitet möglich. Nicht warm halten, nicht aufwärmen."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Frisch zubereitet möglich. Bis 3 Jahre nicht aufwärmen."
+      }
+    },
+    "preparation": [
+      "Große Stiele und Blattrippen entfernen und das Kochwasser weggießen: Das senkt den Nitratgehalt.",
+      "Sofort nach dem Kochen essen. Reste nicht für das Kind aufheben.",
+      "Auch Tiefkühlspinat nur einmal frisch erhitzen."
+    ],
+    "tolerance": [
+      "Nitrat kann sich beim Warmhalten und Aufwärmen in Nitrit umwandeln. Nitrit behindert den Sauerstofftransport im Blut.",
+      {
+        "text": "Besonders empfindlich sind Babys im ersten halben Jahr.",
+        "maxMonths": 12
+      }
+    ],
+    "tips": [
+      "Mit Kartoffeln und hart gekochtem Ei kombinieren.",
+      "Nitratärmere Alternativen: Brokkoli, Zucchini oder Erbsen."
+    ],
+    "sources": [
+      {
+        "title": "Spinat: Für Kleinkinder nicht aufwärmen",
+        "organization": "Stiftung Warentest",
+        "url": "https://www.test.de/Spinat-Fuer-Kleinkinder-nicht-aufwaermen-1504150-0/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Spinat aufwärmen: Risiken vermeiden und Nährstoffe bewahren",
+        "organization": "AOK",
+        "url": "https://www.aok.de/pk/magazin/ernaehrung/lebensmittel/spinat-aufwaermen-risiken-vermeiden-und-naehrstoffe-bewahren/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen sind sich nicht ganz einig: Die AOK hält Aufwärmen allgemein für vertretbar, Stiftung Warentest rät bis 3 Jahre davon ab. Hier steht der vorsichtigere Rat."
+  },
+  {
+    "id": "eier",
+    "category": "food",
+    "title": "Eier",
+    "synonyms": [
+      "Ei",
+      "Hühnerei",
+      "Rührei",
+      "Spiegelei",
+      "Frühstücksei"
+    ],
+    "keywords": [
+      "Allergie",
+      "Salmonellen",
+      "Hühnereiallergie",
+      "Mayonnaise",
+      "Tiramisu"
+    ],
+    "summary": "Nur vollständig durchgegart: hart gekocht oder durchgebacken. Rohes und weiches Ei meiden.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Hart gekocht oder durchgebacken möglich. Kein Rührei, kein weiches Ei."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Geeignet, wenn Eiweiß und Dotter fest sind."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Geeignet, wenn Eiweiß und Dotter fest sind."
+      }
+    },
+    "preparation": [
+      "So lange garen, bis auch das Eigelb fest ist.",
+      "Meiden: weiche Eier, flüssiges Rührei, rohen Teig, selbst gemachte Mayonnaise und Tiramisu.",
+      "Hart gekochtes Ei zerdrücken oder klein schneiden, weil es trocken und krümelig ist."
+    ],
+    "tolerance": [
+      "Ei gehört zu den häufigeren Allergieauslösern. Durcherhitztes Ei regelmäßig mit der Beikost zu geben, kann einer Allergie vorbeugen.",
+      "Bei Neurodermitis oder bekannten Allergien vorher ärztlich besprechen.",
+      "Rohe Eier können Salmonellen enthalten."
+    ],
+    "tips": [
+      "Gut in Pfannkuchen, Waffeln ohne Zucker oder Gemüse-Muffins.",
+      "Zerdrückt mit Kartoffel und etwas Rapsöl."
+    ],
+    "sources": [
+      {
+        "title": "Ernährung des Babys bei erhöhtem Allergierisiko",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/allergierisiko/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Schutz vor Infektionen und Intoxikationen durch Lebensmittel",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/schutz-vor-infektionen-und-intoxikationen-durch-lebensmittel/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Sicher essen mit Kleinkindern",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-familien/fuer-sie-und-ihr-kleinkind/sicher-essen-mit-kleinkindern/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Gibt es Lebensmittel, die für Kleinkinder tabu sind?",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/gibt-es-lebensmittel-die-fuer-kleinkinder-tabu-sind/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "fisch",
+    "category": "food",
+    "title": "Fisch",
+    "synonyms": [
+      "Lachs",
+      "Seelachs",
+      "Thunfisch",
+      "Fischstäbchen",
+      "Forelle"
+    ],
+    "keywords": [
+      "Gräten",
+      "Omega-3",
+      "Jod",
+      "Quecksilber",
+      "Sushi",
+      "Räucherlachs"
+    ],
+    "summary": "Ein- bis zweimal pro Woche ideal: durchgegart und ganz ohne Gräten.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Ab Beikostbeginn möglich: durchgegart, grätenfrei, fein zerdrückt."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Sehr empfehlenswert, wenn er durchgegart und sorgfältig entgrätet ist."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Sehr empfehlenswert, wenn er durchgegart und sorgfältig entgrätet ist."
+      }
+    },
+    "preparation": [
+      "Filet mit den Fingern auf Gräten abtasten, durchgaren und zerpflücken.",
+      "Kein roher oder geräucherter Fisch, also kein Sushi und kein Räucherlachs.",
+      "Große Raubfische wie Schwertfisch meiden, Thunfisch höchstens selten: Sie können mehr Quecksilber enthalten."
+    ],
+    "tolerance": [
+      "Fisch ist ein möglicher Allergieauslöser. Ihn vorsorglich zu meiden, schützt aber nicht.",
+      "Fischstäbchen sind oft salzig und fettig, deshalb eher die Ausnahme."
+    ],
+    "tips": [
+      "Fettreicher Fisch wie Lachs liefert wertvolle Omega-3-Fettsäuren.",
+      "Mild mit Kartoffel, Karotte und etwas Rapsöl."
+    ],
+    "sources": [
+      {
+        "title": "Beikost einführen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/beikosteinfuehrung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Ernährung des Babys bei erhöhtem Allergierisiko",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/allergierisiko/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Methylquecksilber: Warum Schwangere und Stillende manche Arten von Fisch meiden sollten",
+        "organization": "Bundesinstitut für Risikobewertung (BfR)",
+        "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/methylquecksilber-warum-schwangere-und-stillende-manche-arten-von-fisch-meiden-sollten/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Sicher essen mit Kleinkindern",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-familien/fuer-sie-und-ihr-kleinkind/sicher-essen-mit-kleinkindern/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "haferflocken",
+    "category": "food",
+    "title": "Haferflocken",
+    "synonyms": [
+      "Hafer",
+      "Porridge",
+      "Haferbrei",
+      "Müsli",
+      "Schmelzflocken"
+    ],
+    "keywords": [
+      "Getreide",
+      "Frühstück",
+      "Brei",
+      "Vollkorn",
+      "Gluten",
+      "Zöliakie"
+    ],
+    "summary": "Zart und gut eingeweicht oder gekocht ein idealer Start in den Tag.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Im Brei geeignet: zarte Flocken aufkochen und quellen lassen."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Geeignet: zarte Flocken weich gekocht oder gut eingeweicht."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Geeignet: weich gekocht oder als ungesüßtes Müsli ohne ganze Nüsse und Rosinen."
+      }
+    },
+    "preparation": [
+      "Zarte Vollkornflocken mit Wasser oder Milch aufkochen und quellen lassen.",
+      {
+        "text": "Kein rohes Getreide und kein Frischkornbrei im ersten Lebensjahr.",
+        "maxMonths": 12
+      },
+      "Nicht trocken geben: Trockene Flocken können in die Luftröhre geraten."
+    ],
+    "tolerance": [
+      "Enthält Gluten oder Spuren davon. Vorsorglich weglassen muss man es nicht.",
+      "Viel Ballaststoff braucht genug zu trinken."
+    ],
+    "tips": [
+      "Mit geriebenem Apfel oder zerdrückter Banane statt Zucker.",
+      "Haferschleim ist ein bewährtes Hausmittel als Schonkost bei Durchfall."
+    ],
+    "sources": [
+      {
+        "title": "Beikost einführen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/beikosteinfuehrung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Ernährung des Babys bei erhöhtem Allergierisiko",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/allergierisiko/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Süßes & Knabbereien für Kinder",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/suesses-knabbereien/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Durchfall bei Babys und Kleinkindern",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/durchfall/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "apfel",
+    "category": "food",
+    "title": "Apfel",
+    "synonyms": [
+      "Äpfel",
+      "Apfelmus",
+      "Apfelschnitze",
+      "Karotte roh",
+      "Möhre roh"
+    ],
+    "keywords": [
+      "Obst",
+      "verschlucken",
+      "ersticken",
+      "Rohkost",
+      "Birne"
+    ],
+    "summary": "Gerieben oder gedünstet ideal. Rohe, harte Stücke sind eine Verschluckgefahr.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Gedünstet und püriert oder sehr fein gerieben."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Fein gerieben oder weich gedünstet. Keine harten rohen Stücke oder Schnitze."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Weiter reiben oder dünsten. Rohe Stücke erst, wenn das Kind mit Backenzähnen sicher kaut."
+      }
+    },
+    "preparation": [
+      "Schälen und reiben oder in Spalten weich dünsten.",
+      "Das gilt genauso für rohe Karotten und andere harte Rohkost.",
+      "Nur im Sitzen und unter Aufsicht essen lassen."
+    ],
+    "tolerance": [
+      "Gut verträglich. Geriebener Apfel gilt als sanfte Kost bei Durchfall.",
+      "Rohes Obst kann bei Pollenallergie im Mund jucken. Gedünstet wird es oft besser vertragen."
+    ],
+    "tips": [
+      "Gerieben in den Haferbrei rühren.",
+      "Ungesüßtes Apfelmark statt gezuckertem Apfelmus kaufen."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe: Verschluckte Gegenstände",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/verschluckte-gegenstaende/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Sicher essen mit Kleinkindern",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-familien/fuer-sie-und-ihr-kleinkind/sicher-essen-mit-kleinkindern/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Beikost einführen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/beikosteinfuehrung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Durchfall bei Babys und Kleinkindern",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/durchfall/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Dass gedünstetes Obst bei Pollenallergie oft besser vertragen wird, ist hier nicht mit einer eigenen Quelle belegt."
+  },
+  {
+    "id": "salz",
+    "category": "food",
+    "title": "Salz",
+    "synonyms": [
+      "Kochsalz",
+      "Jodsalz",
+      "salzig",
+      "gewürzt"
+    ],
+    "keywords": [
+      "würzen",
+      "Brühe",
+      "Nieren",
+      "Wurst",
+      "Chips",
+      "Salzstangen",
+      "Kräuter"
+    ],
+    "summary": "Die Portion fürs Kind vor dem Salzen abnehmen. Wenn Salz, dann wenig und mit Jod.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Brei nicht salzen und keine stark gesalzenen Lebensmittel geben."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Sehr sparsam: Die Kinderportion abnehmen, bevor gesalzen wird."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Sehr sparsam verwenden, Salziges nur gelegentlich."
+      }
+    },
+    "preparation": [
+      "Beim Kochen zuerst die Kinderportion abnehmen, dann würzen.",
+      "Wenn gesalzen wird, dann wenig und mit Jodsalz.",
+      "Viel Salz steckt in Wurst, Käse, Brühe, Fertiggerichten und Knabbereien."
+    ],
+    "tolerance": [
+      "Kinder gewöhnen sich früh an salzigen Geschmack."
+    ],
+    "tips": [
+      "Mit milden Kräutern wie Petersilie, Schnittlauch oder Basilikum würzen.",
+      "Zum Knabbern: weich gedünstete Gemüsesticks oder ein Stück Brot."
+    ],
+    "sources": [
+      {
+        "title": "Essen wie die Großen – Familienkost",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/familienkost/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Gesunde Kinderernährung",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/gesunde-kinderernaehrung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Süßes & Knabbereien für Kinder",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/suesses-knabbereien/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "zucker",
+    "category": "food",
+    "title": "Zucker",
+    "synonyms": [
+      "Süßigkeiten",
+      "Schokolade",
+      "Kekse",
+      "Saft",
+      "Limonade",
+      "Quetschies",
+      "Sirup"
+    ],
+    "keywords": [
+      "Karies",
+      "süß",
+      "Süßstoff",
+      "Naschen",
+      "Quetschbeutel",
+      "Agavendicksaft"
+    ],
+    "summary": "So wenig und so spät wie möglich. Obst ist süß genug.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Kein Zucker und keine gesüßten Getränke oder Breie."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Möglichst selten. Keine gesüßten Getränke."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Nur kleine Mengen als Ausnahme, am besten direkt nach einer Mahlzeit."
+      }
+    },
+    "preparation": [
+      "Keine Säfte, Limonaden oder gesüßten Tees, erst recht nicht aus der Nuckelflasche.",
+      "Zutatenliste prüfen: Auch Sirup, Dicksaft und Fruchtsaftkonzentrat sind Zucker.",
+      "Süßstoffe sind keine Alternative.",
+      "Quetschbeutel nicht als Ersatz für echtes Obst: Sie umspülen die Zähne mit Fruchtzucker."
+    ],
+    "tolerance": [
+      "Zucker fördert Karies und Übergewicht. Häufiges Nuckeln schadet den Zähnen besonders."
+    ],
+    "tips": [
+      "Mit zerdrückter Banane, Birne oder ungesüßtem Apfelmark süßen.",
+      "Naturjoghurt mit frischem Obst statt Fruchtjoghurt."
+    ],
+    "sources": [
+      {
+        "title": "Süßes & Knabbereien für Kinder",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/suesses-knabbereien/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Worauf ist bei einer zahngesunden Kleinkindernährung zu achten?",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/worauf-ist-bei-einer-zahngesunden-kleinkindernaehrung-zu-achten/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Trinken und Getränke",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/trinken-getraenke/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Handlungsempfehlungen: Ernährungsweise",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/ernaehrungsweise/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "fencheltee",
+    "category": "food",
+    "title": "Fencheltee",
+    "synonyms": [
+      "Fenchel-Anis-Kümmel-Tee",
+      "Bäuchleintee",
+      "Babytee",
+      "Kräutertee",
+      "Tee"
+    ],
+    "keywords": [
+      "Estragol",
+      "Blähungen",
+      "Bauchweh",
+      "Anis",
+      "Kamillentee",
+      "Trinken",
+      "Fenchelhonig"
+    ],
+    "summary": "Früher ein Klassiker, heute nicht mehr empfohlen: Vorsorglich erst ab 4 Jahren.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Vorsorglich nicht geben: Fenchel enthält Estragol, das als erbgutschädigend gilt."
+      },
+      "m12_23": {
+        "status": "avoid",
+        "note": "Vorsorglich nicht geben. Empfehlung: kein Fencheltee unter 4 Jahren."
+      },
+      "m24_35": {
+        "status": "avoid",
+        "note": "Vorsorglich nicht geben. Empfehlung: kein Fencheltee unter 4 Jahren."
+      }
+    },
+    "preparation": [
+      "Gilt auch für Fenchelhonig sowie Mischungen mit Fenchel, zum Beispiel viele Baby- und Stilltees.",
+      "Eine einzelne Tasse in der Vergangenheit ist kein Grund zur Panik. Es geht um die vorsorgliche Vermeidung.",
+      "In der Stillzeit ebenfalls möglichst verzichten."
+    ],
+    "tolerance": [
+      "Für Estragol lässt sich derzeit keine sichere Menge festlegen. Die europäische Neubewertung läuft noch."
+    ],
+    "tips": [
+      "Durstlöscher ist Wasser.",
+      {
+        "text": "Zur Abwechslung milde, ungesüßte Früchte- oder Kräutertees, Sorten regelmäßig wechseln.",
+        "minMonths": 12
+      },
+      "Bei Blähungen helfen Bauchmassage im Uhrzeigersinn, Wärme und Herumtragen."
+    ],
+    "sources": [
+      {
+        "title": "Fencheltee: Gesund oder gefährlich?",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/fencheltee-gesund-oder-gefaehrlich-was-verbraucherinnen-wissen-sollten-113652",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Hausmittel für Kinder",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/alltagstipps/im-krankheitsfall/hausmittel-fuer-kinder/",
+        "evidenceType": "erfahrungsheilkunde",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Getränke im ersten Lebensjahr",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/getraenke/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Ältere Ratgeber, auch einzelne Seiten des BIÖG, nennen Fencheltee noch als Hausmittel. Hier steht der aktuelle, vorsichtigere Rat. Die Neubewertung durch die EU-Behörden steht noch aus."
+  }
+]

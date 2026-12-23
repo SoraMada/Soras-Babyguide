@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Babyguide</string>
+    <string name="title_activity_main">Babyguide</string>
+    <string name="package_name">de.babyguide.app</string>
+    <string name="custom_url_scheme">de.babyguide.app</string>
+</resources>

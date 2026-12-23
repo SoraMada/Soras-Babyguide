@@ -1,0 +1,320 @@
+[
+  {
+    "id": "zahnen",
+    "category": "care",
+    "title": "Zahnen",
+    "synonyms": [
+      "Zähne",
+      "Zahnschmerzen",
+      "erster Zahn",
+      "Zähnchen"
+    ],
+    "keywords": [
+      "Beißring",
+      "Zahnungsgel",
+      "Bernsteinkette",
+      "Sabbern",
+      "Zahnungsöl",
+      "Osanit",
+      "Veilchenwurzel",
+      "Milchzähne"
+    ],
+    "summary": "Kühles zum Beißen und viel Nähe helfen. Hohes Fieber kommt nicht vom Zahnen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot, Krampfanfall oder das Kind ist kaum weckbar.",
+        "Bläuliche Haut nach einem Zahnungsgel."
+      ],
+      "doctor": [
+        "Fieber über 38 °C: Das liegt nicht am Zahnen, nach der Ursache suchen lassen.",
+        "Durchfall, Ausschlag oder das Kind trinkt nicht.",
+        "Starke Schmerzen oder eitriges Zahnfleisch.",
+        {
+          "text": "Um den ersten Geburtstag herum noch kein Zahn: beim nächsten Termin ansprechen.",
+          "minMonths": 12
+        }
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Gekühlter Beißring aus dem Kühlschrank, nie aus dem Gefrierfach.",
+      "Kühler, feuchter Waschlappen zum Kauen, unter Aufsicht.",
+      "Zahnfleisch mit sauberem Finger sanft massieren.",
+      "Etwas abgekühlten Kamillentee mit dem Finger auf das Zahnfleisch tupfen.",
+      "Speichel häufig abtupfen und die Haut am Kinn mit fetthaltiger Creme schützen."
+    ],
+    "taboos": [
+      "Keine Bernstein- oder anderen Ketten: Gefahr von Strangulation und Verschlucken.",
+      "Keine Zahnungsgele mit Benzocain, andere betäubende Gele nur nach ärztlichem Rat.",
+      "Keine harte Brotrinde oder rohe Karotte zum Beißen: Verschluckgefahr.",
+      {
+        "text": "Kein Honig vor dem ersten Geburtstag.",
+        "maxMonths": 12
+      },
+      "Kein Nelkenöl oder andere ätherische Öle."
+    ],
+    "homeopathy": {
+      "remedies": [
+        {
+          "name": "Chamomilla",
+          "traditional": "Unruhe und Reizbarkeit beim Zahnen"
+        }
+      ],
+      "note": "Die US-Behörde FDA warnte vor homöopathischen Zahnungstabletten mit Belladonna, weil sie zu viel giftige Tollkirsche enthielten."
+    },
+    "medical": [
+      "Der erste Zahn kommt meist um den 6. Monat, die Spanne ist groß.",
+      "Sabbern, Unruhe und gerötetes Zahnfleisch sind typisch. Mit etwa 2,5 bis 3 Jahren ist das Milchgebiss vollständig.",
+      "Ab dem ersten Zahn putzen."
+    ],
+    "sources": [
+      {
+        "title": "Wann kommen die ersten Zähnchen und wie kann ich meinem Kind helfen?",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/altersgruppen/das-erste-jahr/babypflege/zahnpflege/wann-kommen-die-ersten-zaehnchen-und-wie-kann-ich-meinem-kind-helfen/",
+        "evidenceType": "erfahrungsheilkunde",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Milchzähne – den Durchbruch erleichtern",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/milchzaehne-den-durchbruch-erleichtern/",
+        "evidenceType": "erfahrungsheilkunde",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Zahnentwicklung",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/zahnentwicklung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Bernstein- und andere Ketten beim Zahnen: Strangulationsgefahr",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/bernstein-und-andere-ketten-beim-zahnen-strangulationsgefahr-und-verunreinigung-durch-bakterien/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "FDA warnt vor homöopathischen Zahnungshilfe-Tabletten",
+        "organization": "IWW – ZahnmedizinReport",
+        "url": "https://www.iww.de/zr/allgemeine-zahnheilkunde/nebenwirkungen-zu-hoher-belladonna-gehalt-fda-warnt-vor-homoeopathischen-zahnungshilfe-tabletten-f102969",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Homöopathie bei Kindern: Was Eltern wissen sollten",
+        "organization": "aponet.de (Portal der Apotheken)",
+        "url": "https://www.aponet.de/artikel/homoeopathie-fuer-kinder-19233",
+        "evidenceType": "homoeopathie",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Homöopathische Arzneimittel",
+        "organization": "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)",
+        "url": "https://www.bfarm.de/DE/Aktuelles/Themendossiers/Homoeopathische-Arzneimittel/_node.html",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Homeopathic products and practices (englisch)",
+        "organization": "European Academies’ Science Advisory Council (EASAC)",
+        "url": "https://easac.eu/publications/details/homeopathic-products-and-practices",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Hinweis, einen fehlenden ersten Zahn um den ersten Geburtstag anzusprechen, und die Warnung vor Nelkenöl sind vorsorglich ergänzt. Eine ältere Quelle empfiehlt noch Brotrinde und Karotte. Wegen der Verschluckgefahr raten wir davon ab."
+  },
+  {
+    "id": "windeldermatitis",
+    "category": "care",
+    "title": "Wunder Po",
+    "synonyms": [
+      "Windeldermatitis",
+      "Windelausschlag",
+      "Windelsoor",
+      "wund",
+      "roter Po"
+    ],
+    "keywords": [
+      "Windel",
+      "Zinksalbe",
+      "Wundschutzcreme",
+      "Pilz",
+      "Soor",
+      "Wickeln",
+      "Heilwolle",
+      "Muttermilch",
+      "Hautausschlag"
+    ],
+    "summary": "Oft wickeln, viel Luft und dünn Zinkcreme. Pusteln oder nässende Stellen ärztlich zeigen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Rasch fortschreitender Ausschlag, und das Kind wirkt schwer krank oder benommen."
+      ],
+      "doctor": [
+        "Nach etwa 3 Tagen guter Pflege keine Besserung.",
+        "Pusteln, Schuppen am Rand oder nässende Stellen: Verdacht auf Pilz oder Bakterien.",
+        "Blasen, offene Stellen, starke Schmerzen oder Fieber."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Häufig wickeln, nach jedem Stuhlgang sofort.",
+      "Mit lauwarmem Wasser und weichem Tuch reinigen, Hautfalten sorgfältig trocken tupfen.",
+      "So oft wie möglich ohne Windel strampeln lassen.",
+      "Zinkhaltige Creme dünn auftragen, das hält Nässe fern.",
+      "Ein paar Tropfen Muttermilch auf der Haut trocknen lassen: ein altes Hausmittel, wissenschaftlich nur begrenzt untersucht."
+    ],
+    "taboos": [
+      "Kein Öl zum Reinigen: Es brennt auf wunder Haut und begünstigt Pilze.",
+      "Bei Pilzverdacht keine fettenden Salben.",
+      "Kein Puder: Er kann eingeatmet werden und verklumpt.",
+      "Feuchttücher auf wunder Haut besser weglassen.",
+      "Kein Teebaumöl und keine Kortisoncreme ohne ärztlichen Rat."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Nässe, Reibung und Ammoniak aus dem Urin reizen die Haut. Besonders häufig ist das mit 9 bis 12 Monaten.",
+      "Pilze siedeln sich leicht auf wunder Haut an und brauchen dann ein ärztlich empfohlenes Mittel."
+    ],
+    "sources": [
+      {
+        "title": "Hautprobleme bei Babys",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/hautprobleme/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Windeldermatitis – Windelsoor",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/windeldermatitis-windelsoor/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Das Baby richtig wickeln",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/wickeln/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Drei-Tage-Grenze und die Warnung vor Puder sind gängiger kinderärztlicher Rat, in den verlinkten Seiten aber nicht ausdrücklich genannt."
+  },
+  {
+    "id": "sonnenschutz",
+    "category": "care",
+    "title": "Sonnenschutz",
+    "synonyms": [
+      "Sonne",
+      "Sonnencreme",
+      "Sonnenbrand",
+      "Sonnenstich",
+      "Hitze"
+    ],
+    "keywords": [
+      "LSF 50",
+      "UV-Index",
+      "Sonnenhut",
+      "UV-Kleidung",
+      "Sommer",
+      "Strand",
+      "Hitzschlag",
+      "Urlaub"
+    ],
+    "summary": "Schatten zuerst, dann Kleidung und Hut, dann Creme mit LSF 50+. Babys nie in die pralle Sonne.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Das Kind ist benommen, krampft oder ist nicht richtig ansprechbar: Verdacht auf Hitzschlag.",
+        "Sehr heiße Haut mit hohem Fieber nach Sonne oder Hitze."
+      ],
+      "doctor": [
+        {
+          "text": "Jeder Sonnenbrand im ersten Lebensjahr.",
+          "maxMonths": 12
+        },
+        "Sonnenbrand mit Blasen, starken Schmerzen oder Fieber.",
+        "Erbrechen, steifer Nacken oder auffällige Unruhe nach Sonne.",
+        "Das Kind trinkt nicht oder hat kaum nasse Windeln."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      {
+        "text": "Im ersten Jahr gar nicht in die direkte Sonne. Haut mit Schatten und Kleidung schützen, Sonnencreme möglichst vermeiden.",
+        "maxMonths": 12
+      },
+      "Zwischen 11 und 15 Uhr im Schatten oder drinnen bleiben, ab UV-Index 3 schützen.",
+      "Luftige, dichte Kleidung und Hut mit Nackenschutz.",
+      {
+        "text": "Freie Haut mit wasserfester Kindersonnencreme eincremen: LSF 50+, UV-A und UV-B, etwa 30 Minuten vorher und reichlich. Nach dem Baden wiederholen.",
+        "minMonths": 12
+      },
+      {
+        "text": "Oft Wasser anbieten.",
+        "minMonths": 12
+      },
+      {
+        "text": "Bei Hitze häufiger stillen oder die Flasche anbieten.",
+        "maxMonths": 12
+      }
+    ],
+    "taboos": [
+      "Kinderwagen nicht mit einem Tuch abdecken: Darunter staut sich die Hitze.",
+      "Kind nie im Auto lassen, auch nicht kurz.",
+      "Kein Öl, Quark oder Essig auf Sonnenbrand.",
+      "Kein Sonnenöl und keine ätherischen Öle auf die Haut."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Kinderhaut hat noch kaum eigenen UV-Schutz. Sonnenbrände in der Kindheit erhöhen das Hautkrebsrisiko im späteren Leben.",
+      "Nachcremen verlängert die Schutzzeit nicht, es erhält sie nur."
+    ],
+    "sources": [
+      {
+        "title": "Sonnenschutz",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/sonnenschutz/kinderhaut-schuetzen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Sonnenschutz für Kinder auf einen Blick",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/alltagstipps/sonnenschutz/sonnenschutz-fuer-kinder-auf-einen-blick/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zum Abdecken des Kinderwagens, zum Auto, zu Hausmitteln bei Sonnenbrand, die Arztkriterien nach Sonnenbrand und der Zusammenhang mit Hautkrebs sind gängiger Rat, in den verlinkten Seiten aber nicht ausdrücklich genannt."
+  }
+]
