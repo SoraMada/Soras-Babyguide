@@ -62,6 +62,26 @@ export const foodSchema = z.strictObject({
   tips: z.array(item).min(1),
 })
 
+/**
+ * Lebensmittelgruppe: Jedes Mitglied wird in index.ts zu einem eigenen Eintrag
+ * und erbt alles, was es nicht selbst angibt.
+ */
+export const groupSchema = foodSchema.extend({
+  members: z
+    .array(
+      z.strictObject({
+        name: text,
+        synonyms: z.array(z.string().trim().min(2)).optional(),
+        /** Ersetzt bei diesem Mitglied die Kurzbeschreibung der Gruppe. */
+        note: text.max(200).optional(),
+        ages: foodSchema.shape.ages.partial().optional(),
+        /** zusätzlich zu den Quellen der Gruppe */
+        sources: z.array(source).optional(),
+      }),
+    )
+    .min(1),
+})
+
 const healthFields = {
   ...base,
   /** Erscheint unter dem Filter „Notfall“. */
@@ -90,7 +110,13 @@ export const careSchema = z.strictObject({ category: z.literal('care'), ...healt
 export type Item = z.infer<typeof item>
 export type Source = z.infer<typeof source>
 export type EvidenceType = Source['evidenceType']
-export type Food = z.infer<typeof foodSchema>
+export type FoodGroup = z.infer<typeof groupSchema>
+export type Food = z.infer<typeof foodSchema> & {
+  /** nur bei Mitgliedern einer Gruppe */
+  memberOf?: { id: string; title: string }
+  /** nur bei der Gruppe selbst: Namen der Mitglieder */
+  members?: string[]
+}
 export type FoodStatus = Food['ages']['m0_3']['status']
 export type AgeGroup = keyof Food['ages']
 export type Health = z.infer<typeof healthSchema> | z.infer<typeof careSchema>

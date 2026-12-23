@@ -12,6 +12,8 @@ type Props = {
   state: AiState
   /** true: es gibt einen geprüften Eintrag, auf den sich die Antwort stützt */
   grounded: boolean
+  /** Ganzer Satz erkannt: Die KI ist hier der Hauptweg und steht deutlicher da. */
+  question: boolean
   onAsk: (force?: boolean) => void
   onInfo: () => void
   onSettings: () => void
@@ -42,7 +44,16 @@ function Answer({ answer, grounded }: { answer: AiAnswer; grounded: boolean }) {
   )
 }
 
-export function AiBox({ state, grounded, onAsk, onInfo, onSettings, onPoison }: Props) {
+export function AiBox({ state, grounded, question, onAsk, onInfo, onSettings, onPoison }: Props) {
+  if (state.status === 'idle' && question)
+    return (
+      <div className="space-y-3 rounded-2xl border border-ki/30 bg-ki-soft p-4">
+        <p>Das klingt nach einer ganzen Frage. Die KI kann passende Antworten vorschlagen.</p>
+        <button type="button" onClick={() => onAsk()} className="tap w-full rounded-xl bg-ki px-4 font-semibold text-card">
+          KI fragen
+        </button>
+      </div>
+    )
   if (state.status === 'idle')
     return (
       <button type="button" onClick={() => onAsk()} className="tap rounded-xl border border-ki/40 px-4 font-medium text-ki">
@@ -55,7 +66,7 @@ export function AiBox({ state, grounded, onAsk, onInfo, onSettings, onPoison }: 
     <section className="rounded-2xl border border-ki/30 bg-ki-soft p-4" aria-label="KI-Einordnung" aria-live="polite" aria-busy={state.status === 'loading'}>
       <div className="mb-2 flex min-h-11 items-center justify-between gap-2">
         <h2 className="font-semibold text-ki">
-          {done && !grounded ? 'KI-Antwort (nicht in lokaler Datenbank)' : 'KI-Einordnung'}
+          {question ? 'KI-Antwort (ungeprüft)' : done && !grounded ? 'KI-Antwort (nicht in lokaler Datenbank)' : 'KI-Einordnung'}
         </h2>
         {done && (
           <div className="-mr-2 flex text-ki">

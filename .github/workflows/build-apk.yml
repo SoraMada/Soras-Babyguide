@@ -6,8 +6,13 @@ on:
     tags: ['v*']
   workflow_dispatch:
 
+# Schreibrecht nur für den Schritt „APK veröffentlichen“
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: apk
+  cancel-in-progress: false
 
 jobs:
   apk:
@@ -50,3 +55,19 @@ jobs:
           name: babyguide-apk
           path: babyguide.apk
           if-no-files-found: error
+
+      # Fester Download-Link ohne Anmeldung, auf ihn verweisen die App und die README:
+      # https://github.com/<konto>/<repo>/releases/latest/download/babyguide.apk
+      - name: APK veröffentlichen
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: apk-${{ github.run_number }}
+        run: |
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" babyguide.apk --clobber
+          else
+            gh release create "$TAG" babyguide.apk --target "$GITHUB_SHA" --latest \
+              --title "Babyguide für Android (Version $GITHUB_RUN_NUMBER)" \
+              --notes "babyguide.apk auf dem Android-Handy laden und öffnen. Eine neue Version einfach über die alte installieren."
+          fi

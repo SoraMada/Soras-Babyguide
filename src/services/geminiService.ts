@@ -10,7 +10,13 @@ const KEY = 'babyguide:gemini-key'
 const MODEL = 'babyguide:gemini-model'
 const CACHE = 'babyguide:ki:'
 
-export type AiRequest = { query: string; group: AgeGroup; entry: Entry | null }
+export type AiRequest = {
+  query: string
+  group: AgeGroup
+  entry: Entry | null
+  /** Ganzer Satz: Einträge, aus denen die KI passende vorschlagen darf */
+  catalog?: Entry[]
+}
 export type AiAnswer = {
   text: string
   model: string
@@ -36,8 +42,9 @@ export const saveModel = (model: string) => {
 
 // --- Cache -----------------------------------------------------------------
 
-export const cacheKey = ({ query, group, entry }: AiRequest) =>
-  query.trim().toLowerCase() + '|' + group + '|' + (entry?.id ?? 'none')
+/** Satzzeichen und Leerzeichen zählen nicht, damit dieselbe Frage keine zweite Anfrage kostet. */
+export const cacheKey = ({ query, group, entry, catalog }: AiRequest) =>
+  query.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim() + '|' + group + '|' + (entry?.id ?? (catalog ? 'satz' : 'none'))
 
 function fingerprint(entry: Entry | null): string {
   if (!entry) return ''
@@ -83,6 +90,17 @@ TABUS:
 HOMÖOPATHIE: nur falls traditionell üblich, sonst weglassen
 Bei Lebensmitteln steht unter WARNZEICHEN, woran man Verschlucken oder eine Allergie erkennt, und unter HAUSMITTEL die altersgerechte Zubereitung.`
 
+const FORMAT_QUESTION = `Eltern beschreiben hier etwas in eigenen Worten. Überlege, was am wahrscheinlichsten gemeint ist, und wähle aus der Liste zwischen <eintraege> und </eintraege> höchstens 3 Einträge, die wirklich dazu passen. Antworte mit höchstens 130 Wörtern in genau diesem Format, ohne Markdown:
+EINTRÄGE: die Kennungen vor dem Doppelpunkt, durch Komma getrennt, oder: keine
+EINORDNUNG: ein bis zwei Sätze, was dahinterstecken kann
+WARNZEICHEN:
+- Stichpunkt
+HAUSMITTEL:
+- Stichpunkt, was jetzt konkret hilft
+TABUS:
+- Stichpunkt
+Bei Lebensmitteln steht unter WARNZEICHEN, woran man Verschlucken oder eine Allergie erkennt, und unter HAUSMITTEL die altersgerechte Zubereitung.`
+
 function itemsForGroup(items: Item[], group: AgeGroup): string {
   const { from, to } = AGE_GROUPS[group]
   return items
@@ -125,14 +143,15 @@ export function entryContext(entry: Entry, group: AgeGroup): string {
   return [`Thema: ${entry.title}`, entry.summary, ...body].join('\n\n')
 }
 
-export function buildBody({ query, group, entry }: AiRequest) {
+export function buildBody({ query, group, entry, catalog }: AiRequest) {
   const { label, range } = AGE_GROUPS[group]
   const question = query.trim().slice(0, 200).replace(/[<>]/g, ' ')
   const text = [
     `Alter des Kindes: ${label} (${range})`,
     entry && `<geprueftereintrag>\n${entryContext(entry, group)}\n</geprueftereintrag>`,
+    !entry && catalog && `<eintraege>\n${catalog.map((e) => `${e.id}: ${e.title}`).join('\n')}\n</eintraege>`,
     `<frage>${question}</frage>`,
-    entry ? FORMAT_WITH_ENTRY : FORMAT_FREE,
+    entry ? FORMAT_WITH_ENTRY : catalog ? FORMAT_QUESTION : FORMAT_FREE,
   ]
   return {
     system_instruction: { parts: [{ text: SYSTEM_INSTRUCTION }] },
@@ -233,10 +252,16 @@ const HEADINGS: Record<string, string> = {
 }
 const ORDER = ['Warnzeichen', null, 'Einordnung', 'Hausmittel und Zubereitung', 'Tabus', 'Homöopathie']
 
+const SUGGESTIONS = /^[\s*#-]*EINTR(?:Ä|AE)GE\b[^:\n]*:(.*)$/im
+
+/** Kennungen, die die KI vorschlägt. Ob es sie gibt, prüft der Aufrufer. */
+export const suggestedIds = (text: string) =>
+  [...new Set(SUGGESTIONS.exec(text)?.[1]?.match(/[a-z0-9]+(?:-[a-z0-9]+)*/g) ?? [])].slice(0, 3)
+
 /** Zerlegt die Antwort in Abschnitte. Warnzeichen stehen immer vorn, egal was das Modell liefert. */
 export function toSections(text: string): AiSection[] {
   const sections: AiSection[] = [{ title: null, lines: [] }]
-  for (const raw of text.replace(/\*\*|__|^#+\s*/gm, '').split('\n')) {
+  for (const raw of text.replace(SUGGESTIONS, '').replace(/\*\*|__|^#+\s*/gm, '').split('\n')) {
     const line = raw.trim()
     const heading = /^(EINORDNUNG|WARNZEICHEN|HAUSMITTEL|TABUS|HOMÖOPATHIE)\b[^:]*:\s*(.*)$/i.exec(line)
     if (heading) {

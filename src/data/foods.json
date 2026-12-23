@@ -90,14 +90,12 @@
     "synonyms": [
       "Milch",
       "Vollmilch",
-      "H-Milch"
+      "H-Milch",
+      "fettarme Milch",
+      "Frischmilch"
     ],
     "keywords": [
-      "Joghurt",
-      "Käse",
       "Milchprodukte",
-      "Haferdrink",
-      "Pflanzendrink",
       "Rohmilch",
       "Eisenmangel"
     ],
@@ -269,7 +267,18 @@
       "Walnüsse",
       "Cashews",
       "Nussmus",
-      "Erdnussbutter"
+      "Erdnussbutter",
+      "Nuss",
+      "Erdnuss",
+      "Pistazien",
+      "Paranüsse",
+      "Pekannüsse",
+      "Macadamia",
+      "Mandelmus",
+      "Haselnuss",
+      "Walnuss",
+      "Cashewkerne",
+      "gemahlene Mandeln"
     ],
     "keywords": [
       "verschlucken",
@@ -340,7 +349,6 @@
     "title": "Erdbeeren",
     "synonyms": [
       "Erdbeere",
-      "Himbeeren",
       "Beeren"
     ],
     "keywords": [
@@ -419,12 +427,7 @@
     "keywords": [
       "Käse",
       "EHEC",
-      "Listerien",
-      "Salami",
-      "Teewurst",
-      "Mett",
-      "Rohwurst",
-      "Sushi"
+      "Listerien"
     ],
     "summary": "Nicht für kleine Kinder: Rohmilchprodukte können gefährliche Keime wie EHEC enthalten.",
     "ages": {
@@ -491,7 +494,11 @@
       "Champignon",
       "Pfifferlinge",
       "Steinpilze",
-      "Waldpilze"
+      "Waldpilze",
+      "Austernpilze",
+      "Shiitake",
+      "Kräuterseitling",
+      "Pilz"
     ],
     "keywords": [
       "Pilzvergiftung",
@@ -635,14 +642,17 @@
       "Hühnerei",
       "Rührei",
       "Spiegelei",
-      "Frühstücksei"
+      "Frühstücksei",
+      "Omelett",
+      "hartgekochtes Ei",
+      "Eigelb",
+      "Eiweiß",
+      "Wachteleier"
     ],
     "keywords": [
       "Allergie",
       "Salmonellen",
-      "Hühnereiallergie",
-      "Mayonnaise",
-      "Tiramisu"
+      "Hühnereiallergie"
     ],
     "summary": "Nur vollständig durchgegart: hart gekocht oder durchgebacken. Rohes und weiches Ei meiden.",
     "ages": {
@@ -718,15 +728,29 @@
       "Seelachs",
       "Thunfisch",
       "Fischstäbchen",
-      "Forelle"
+      "Forelle",
+      "Kabeljau",
+      "Dorsch",
+      "Scholle",
+      "Hering",
+      "Makrele",
+      "Sardinen",
+      "Zander",
+      "Karpfen",
+      "Heilbutt",
+      "Rotbarsch",
+      "Pangasius",
+      "Dorade",
+      "Wolfsbarsch",
+      "Schellfisch",
+      "Tilapia",
+      "Schwertfisch"
     ],
     "keywords": [
       "Gräten",
       "Omega-3",
       "Jod",
-      "Quecksilber",
-      "Sushi",
-      "Räucherlachs"
+      "Quecksilber"
     ],
     "summary": "Ein- bis zweimal pro Woche ideal: durchgegart und ganz ohne Gräten.",
     "ages": {
@@ -973,12 +997,7 @@
     ],
     "keywords": [
       "würzen",
-      "Brühe",
-      "Nieren",
-      "Wurst",
-      "Chips",
-      "Salzstangen",
-      "Kräuter"
+      "Nieren"
     ],
     "summary": "Die Portion fürs Kind vor dem Salzen abnehmen. Wenn Salz, dann wenig und mit Jod.",
     "ages": {
@@ -1044,18 +1063,20 @@
       "Süßigkeiten",
       "Schokolade",
       "Kekse",
-      "Saft",
-      "Limonade",
-      "Quetschies",
-      "Sirup"
+      "Sirup",
+      "Rohrzucker",
+      "Ahornsirup",
+      "Dattelsirup",
+      "Kokosblütenzucker",
+      "Reissirup",
+      "Traubenzucker",
+      "Agavendicksaft"
     ],
     "keywords": [
       "Karies",
       "süß",
-      "Süßstoff",
       "Naschen",
-      "Quetschbeutel",
-      "Agavendicksaft"
+      "Quetschbeutel"
     ],
     "summary": "So wenig und so spät wie möglich. Obst ist süß genug.",
     "ages": {
@@ -1128,17 +1149,13 @@
     "synonyms": [
       "Fenchel-Anis-Kümmel-Tee",
       "Bäuchleintee",
-      "Babytee",
-      "Kräutertee",
-      "Tee"
+      "Babytee"
     ],
     "keywords": [
       "Estragol",
       "Blähungen",
       "Bauchweh",
       "Anis",
-      "Kamillentee",
-      "Trinken",
       "Fenchelhonig"
     ],
     "summary": "Früher ein Klassiker, heute nicht mehr empfohlen: Vorsorglich erst ab 4 Jahren.",
@@ -1201,5 +1218,112 @@
     ],
     "needsVerification": true,
     "verificationNote": "Ältere Ratgeber, auch einzelne Seiten des BIÖG, nennen Fencheltee noch als Hausmittel. Hier steht der aktuelle, vorsichtigere Rat. Die Neubewertung durch die EU-Behörden steht noch aus."
+  },
+  {
+    "id": "grundregeln-essen",
+    "category": "food",
+    "title": "Essen einschätzen: Grundregeln",
+    "synonyms": [
+      "darf mein Kind das essen",
+      "unbekanntes Lebensmittel",
+      "Lebensmittel",
+      "Fingerfood",
+      "was darf mein Baby essen",
+      "Ernährung",
+      "verbotene Lebensmittel"
+    ],
+    "keywords": [
+      "Beikost",
+      "Liste",
+      "erlaubt",
+      "verboten",
+      "Rezept"
+    ],
+    "summary": "Fünf schnelle Fragen für jedes Lebensmittel, auch wenn es hier keinen eigenen Eintrag gibt.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "Noch keine Beikost: In den ersten Monaten nur Muttermilch oder Säuglingsmilch."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Erst prüfen: Nur weich und püriert, ohne Salz, Zucker und Honig, nichts Rohes vom Tier."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Erst prüfen: Passt es zu allen fünf Fragen unten, spricht meist nichts dagegen."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Erst prüfen: Passt es zu allen fünf Fragen unten, spricht meist nichts dagegen."
+      }
+    },
+    "preparation": [
+      "Verschluckbar? Hart, rund, glatt oder klebrig: zerdrücken, reiben, klein schneiden oder weglassen.",
+      "Roh vom Tier? Rohes Fleisch, roher Fisch, rohe Eier und Rohmilch sind tabu. Ganz durchgaren.",
+      {
+        "text": "Honig drin? Vor dem ersten Geburtstag nie, auch nicht gebacken.",
+        "maxMonths": 12
+      },
+      "Salzig, süß oder scharf? Je kürzer die Zutatenliste, desto besser. Salz und Zucker möglichst weglassen.",
+      "Alkohol, Koffein oder Süßstoff drin? Dann nicht geben.",
+      "Selbst gesammelt, bitter, angeschimmelt oder unbekannt? Nicht probieren lassen."
+    ],
+    "tolerance": [
+      "Neue Lebensmittel nacheinander und in kleinen Mengen anbieten.",
+      "Häufige Allergene sind Milch, Ei, Weizen, Soja, Erdnuss, Nüsse und Fisch. Vorsorglich weglassen musst du sie nicht.",
+      "Quaddeln, Schwellungen oder Erbrechen kurz nach dem Essen ärztlich abklären. Bei Atemnot sofort 112.",
+      "Etwas Giftiges gegessen? Sofort den Giftnotruf anrufen."
+    ],
+    "tips": [
+      "Bei Fertigprodukten einzelne Zutaten hier suchen.",
+      "Nur im Sitzen und unter Aufsicht essen lassen.",
+      "Bist du unsicher, warte und frag in der Kinderarztpraxis nach."
+    ],
+    "sources": [
+      {
+        "title": "Gibt es Lebensmittel, die für Kleinkinder tabu sind?",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/gibt-es-lebensmittel-die-fuer-kleinkinder-tabu-sind/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Sicher essen mit Kleinkindern",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-familien/fuer-sie-und-ihr-kleinkind/sicher-essen-mit-kleinkindern/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Schutz vor Infektionen und Intoxikationen durch Lebensmittel",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/schutz-vor-infektionen-und-intoxikationen-durch-lebensmittel/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Selten, aber vermeidbar: Fragen und Antworten zum Botulismus",
+        "organization": "Bundesinstitut für Risikobewertung (BfR)",
+        "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/selten-aber-vermeidbar-fragen-und-antworten-zum-botulismus/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Ernährung des Babys bei erhöhtem Allergierisiko",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/allergierisiko/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Beikost einführen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/beikosteinfuehrung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
   }
 ]

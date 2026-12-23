@@ -10,6 +10,12 @@ const normalize = (s: string) =>
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
 
+/** Wortstamm ohne Mehrzahlendung, damit „Kirschkuchen“ die „Kirschen“ findet */
+const stem = (w: string) => w.replace(/(en|n|e)$/, (end) => (w.length - end.length >= 6 ? '' : end))
+
+/** „kaese“ → „kase“, so wie normalize() auch „Käse“ schreibt */
+const plain = (s: string) => s.replace(/([aou])e/g, '$1')
+
 const words = (s: string) => normalize(s).split(/[^a-z0-9]+/).filter(Boolean)
 
 // Füllwörter aus ganzen Fragen („darf mein Baby Honig essen“)
@@ -22,12 +28,56 @@ const STOP = new Set(
   ),
 )
 
+// Typisch für ganze Sätze; bei nur drei Wörtern das Erkennungsmerkmal
+const SENTENCE = /^(ich|er|sie|es|wir|mein|meine|unser|unsere|was|wie|warum|wieso|wann|wo|darf|kann|soll|muss|ist|hat|hilft|baby|kind|nicht|nichts|kein|keine)$/
+
+/** Häufige kurze Grundwörter; andere vierbuchstabige Wortteile („Trotzphase“ → Hase) sind Zufall. */
+const HEADS = new Set(['brot', 'brei', 'reis', 'wein', 'bier', 'kohl', 'obst', 'saft', 'salz', 'mehl'])
+
+/** Zahl der Tippfehler zwischen zwei Wörtern (vertauschte Nachbarn zählen als einer) */
+function typos(a: string, b: string): number {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => Array.from({ length: b.length + 1 }, (_, j) => (i === 0 ? j : j === 0 ? i : 0)))
+  for (let i = 1; i <= a.length; i++)
+    for (let j = 1; j <= b.length; j++) {
+      const same = a[i - 1] === b[j - 1]
+      let v = Math.min(d[i - 1]![j]! + 1, d[i]![j - 1]! + 1, d[i - 1]![j - 1]! + (same ? 0 : 1))
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, d[i - 2]![j - 2]! + 1)
+      d[i]![j] = v
+    }
+  return d[a.length]![b.length]!
+}
+
+/** Beim Weitertippen bleiben die meisten Wörter gleich, nur das letzte ändert sich. */
+function memo(fn: (token: string) => Map<Entry, number>) {
+  const cache = new Map<string, Map<Entry, number>>()
+  return (token: string) => {
+    const known = cache.get(token) ?? fn(token)
+    cache.set(token, known)
+    return known
+  }
+}
+
+const isMember = (e: Entry) => e.category === 'food' && !!e.memberOf
+
 export function createSearch(entries: Entry[]) {
   const index: Word[] = entries.flatMap((entry) => {
     const list = (texts: string[], weight: number) =>
       texts.flatMap((t) => words(t).filter((w) => !STOP.has(w)).map((word) => ({ word, entry, weight })))
-    return [...list([entry.title], 3), ...list(entry.synonyms, 2.4), ...list(entry.keywords, 1)]
+    // „Kirschen“ passt genauer als „Kirschen, Oliven und kleine runde Früchte“
+    return [...list([entry.title], words(entry.title).length === 1 ? 3.1 : 3), ...list(entry.synonyms, 2.4), ...list(entry.keywords, 1)]
   })
+
+  const phrase = (s: string) => words(s).join(' ')
+  const phrases = new Map<string, Map<Entry, number>>()
+  for (const entry of entries) {
+    const add = (s: string, bonus: number) => {
+      const p = phrase(s)
+      const found = phrases.get(p) ?? new Map<Entry, number>()
+      phrases.set(p, found.set(entry, Math.max(bonus, found.get(entry) ?? 0)))
+    }
+    entry.synonyms.forEach((s) => add(s, 2))
+    add(entry.title, 3)
+  }
 
   // Einzelne Wörter statt ganzer Einträge durchsuchen: So lässt sich die
   // Fehlertoleranz an die Wortlänge koppeln („Reis“ darf nicht „Reizhusten“ finden).
@@ -39,33 +89,88 @@ export function createSearch(entries: Entry[]) {
     threshold: 0.25,
   })
 
-  function hits(token: string): Map<Entry, number> {
+  function collect(quality: (word: string) => number): Map<Entry, number> {
     const best = new Map<Entry, number>()
-    const add = (w: Word, quality: number) => {
-      const score = w.weight * quality
-      if (score > (best.get(w.entry) ?? 0)) best.set(w.entry, score)
-    }
     for (const w of index) {
-      if (w.word === token) add(w, 1.5)
-      else if (w.word.startsWith(token)) add(w, 1.1)
-      else if (token.length >= 4 && w.word.includes(token)) add(w, 0.9)
-      else if (w.word.length >= 4 && token.startsWith(w.word)) add(w, 0.7)
-    }
-    if (token.length >= 5 && best.size === 0) {
-      for (const { item, score = 1 } of fuse.search(token)) {
-        // Nur Wörter ähnlicher Länge: sonst passt jedes lange Wort irgendwie.
-        if (Math.abs(item.word.length - token.length) <= 2) add(item, 0.8 - score)
-      }
+      const score = w.weight * quality(w.word)
+      if (score > (best.get(w.entry) ?? 0)) best.set(w.entry, score)
     }
     return best
   }
 
-  return (query: string): Entry[] => {
-    const tokens = [...new Set(words(query))].filter((t) => !STOP.has(t))
-    const total = new Map<Entry, number>()
-    for (const token of tokens) {
-      for (const [entry, score] of hits(token)) total.set(entry, (total.get(entry) ?? 0) + score)
+  /** Wort steht so (oder als Anfang bzw. Teil eines Wortes) in einem Eintrag. */
+  const direct = memo((token) =>
+    collect((word) => {
+      if (word === token) return 1.5
+      if (word.startsWith(token)) return 1.1
+      // Kurze Wörter nur am Ende suchen: „Reis“ steckt auch in „Preiselbeeren“
+      if (token.length >= 5 ? word.includes(token) : token.length === 4 && word.endsWith(token)) return 0.9
+      return 0
+    }),
+  )
+
+  /** Zusammengesetztes Wort: „Spinatlasagne“ findet Spinat und Lasagne. */
+  const compound = (token: string) =>
+    collect((word) => {
+      if (word.length < 5 && !HEADS.has(word)) return 0
+      if (token.startsWith(stem(word))) return 0.95
+      const rest = token.slice(0, -word.length)
+      return token.endsWith(word) && rest.length >= 3 && /[aeiou]/.test(rest) ? 0.7 : 0
+    })
+
+  function fuzzy(token: string): Map<Entry, number> {
+    const best = new Map<Entry, number>()
+    if (token.length < 5) return best
+    for (const { item, score = 1 } of fuse.search(token)) {
+      // Fuse schlägt vor, hier wird nachgezählt: Ein Tippfehler ist erlaubt, bei langen Wörtern zwei.
+      if (typos(token, item.word) > (token.length >= 10 ? 2 : 1)) continue
+      // Bei kurzen Wörtern muss der Anfang stimmen, sonst wird „Warzen“ zu „Würzen“
+      if (token.length <= 6 && token.slice(0, 2) !== item.word.slice(0, 2)) continue
+      const value = item.weight * (0.8 - score)
+      if (value > (best.get(item.entry) ?? 0)) best.set(item.entry, value)
     }
-    return [...total].sort((a, b) => b[1] - a[1]).map(([entry]) => entry)
+    return best
   }
+
+  /** Von genau nach ungenau: Die nächste Stufe läuft nur, wenn die vorige nichts findet. */
+  const hits = memo((token) => {
+    // Tippfehler gehen vor Zerlegen: „Weintraubn“ ist kein Wein.
+    for (const step of [() => direct(token), () => direct(plain(token)), () => fuzzy(token), () => compound(token)]) {
+      const found = step()
+      if (found.size) return found
+    }
+    return new Map()
+  })
+
+  const contentWords = (query: string) => [...new Set(words(query))].filter((t) => !STOP.has(t))
+
+  function find(query: string): Entry[] {
+    const whole = phrase(query)
+    const total = new Map(phrases.get(whole) ?? phrases.get(plain(whole)))
+    // Feste Wendung im Satz: „klingt als wäre Nase zu“ enthält „Nase zu“
+    for (const [p, found] of phrases)
+      if (p !== whole && p.includes(' ') && ` ${whole} `.includes(` ${p} `))
+        for (const [entry, bonus] of found) total.set(entry, Math.max(bonus, total.get(entry) ?? 0))
+    for (const token of contentWords(query))
+      for (const [entry, score] of hits(token)) total.set(entry, (total.get(entry) ?? 0) + score)
+    // Bei Gleichstand das Allgemeinere zuerst: „Käse“ vor „Harzer Käse“
+    return [...total]
+      .sort((a, b) => b[1] - a[1] || +isMember(a[0]) - +isMember(b[0]) || a[0].title.length - b[0].title.length)
+      .map(([entry]) => entry)
+  }
+
+  /**
+   * Unterscheidet ohne KI einen Suchbegriff von einer frei formulierten Frage.
+   * Deckt ein Eintrag alle wichtigen Wörter ab („Darf mein Baby Honig essen?“),
+   * reicht die lokale Suche, und es wird keine KI-Anfrage verbraucht.
+   */
+  function isQuestion(query: string): boolean {
+    const all = words(query)
+    const sentence = all.length >= 4 || (all.length === 3 && (query.includes('?') || all.some((w) => SENTENCE.test(w))))
+    if (!sentence || phrases.has(all.join(' '))) return false
+    const [first, ...rest] = contentWords(query).map(direct)
+    return !first || ![...first.keys()].some((entry) => rest.every((found) => found.has(entry)))
+  }
+
+  return { find, isQuestion }
 }

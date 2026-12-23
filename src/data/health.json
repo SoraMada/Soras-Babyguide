@@ -6,19 +6,15 @@
     "synonyms": [
       "Temperatur",
       "erhöhte Temperatur",
-      "Fieberkrampf",
       "heiß",
       "Glühen"
     ],
     "keywords": [
       "Wadenwickel",
-      "Fieberzäpfchen",
-      "Fiebersaft",
       "Fieberthermometer",
       "Schüttelfrost",
       "39 Grad",
-      "40 Grad",
-      "Dreitagefieber"
+      "40 Grad"
     ],
     "summary": "Ab 38,5 °C, bei Babys unter 3 Monaten schon ab 38 °C. Wichtiger als die Zahl ist, wie es dem Kind geht.",
     "emergency": false,
@@ -158,7 +154,6 @@
     "synonyms": [
       "Reizhusten",
       "Schleim",
-      "Bronchitis",
       "verschleimt"
     ],
     "keywords": [
@@ -313,7 +308,14 @@
       "verstopfte Nase",
       "laufende Nase",
       "Erkältung",
-      "Rotznase"
+      "Rotznase",
+      "Nase zu",
+      "Nase dicht",
+      "Nase verstopft",
+      "schnieft",
+      "Schnodder",
+      "Nasenschleim",
+      "Nase läuft"
     ],
     "keywords": [
       "Nasentropfen",
@@ -541,18 +543,21 @@
     "title": "Durchfall und Erbrechen",
     "synonyms": [
       "Magen-Darm",
-      "Durchfall",
-      "Erbrechen",
-      "Spucken",
       "Brechdurchfall",
       "dünner Stuhl",
-      "Übelkeit"
+      "Magen-Darm-Grippe",
+      "Rotavirus",
+      "Norovirus",
+      "grüner Stuhl",
+      "wässriger Stuhl",
+      "Schleim im Stuhl",
+      "Blut im Stuhl",
+      "Austrocknung",
+      "Dehydrierung",
+      "Salmonellen"
     ],
     "keywords": [
-      "Rotaviren",
-      "Norovirus",
       "Elektrolyte",
-      "Austrocknung",
       "Schonkost",
       "Kotzen",
       "Bauchweh"
@@ -801,16 +806,14 @@
       "Ausschlag",
       "rote Flecken",
       "Pusteln",
-      "Quaddeln",
-      "Pickel"
+      "Pickel",
+      "rote Punkte",
+      "rote Pünktchen",
+      "rote Pusteln"
     ],
     "keywords": [
-      "Neurodermitis",
-      "Milchschorf",
       "Allergie",
       "Glastest",
-      "Dreitagefieber",
-      "Windpocken",
       "Juckreiz",
       "Ekzem"
     ],
@@ -889,7 +892,10 @@
     "synonyms": [
       "Mittelohrentzündung",
       "Ohrenweh",
-      "greift sich ans Ohr"
+      "greift sich ans Ohr",
+      "zieht am Ohr",
+      "zieht sich am Ohr",
+      "fasst sich ans Ohr"
     ],
     "keywords": [
       "Zwiebelsäckchen",
@@ -1200,7 +1206,12 @@
       "verschluckt",
       "Fremdkörper",
       "Erstickungsanfall",
-      "Aspiration"
+      "Aspiration",
+      "Murmel verschluckt",
+      "Münze verschluckt",
+      "Spielzeug verschluckt",
+      "Gräte verschluckt",
+      "Kern verschluckt"
     ],
     "keywords": [
       "Erste Hilfe",
@@ -1319,7 +1330,14 @@
       "Giftnotruf",
       "Vergiftungsverdacht",
       "Putzmittel getrunken",
-      "Tabletten verschluckt"
+      "Tabletten verschluckt",
+      "Seife gegessen",
+      "Sand gegessen",
+      "Pflanze gegessen",
+      "Waschpulver",
+      "Spülmaschinentab",
+      "Tablette verschluckt",
+      "Tabletten"
     ],
     "keywords": [
       "Giftpflanze",
@@ -1329,7 +1347,42 @@
       "Beeren",
       "Spülmaschinentabs",
       "Notfall",
-      "ätherische Öle"
+      "ätherische Öle",
+      "Waschmittel",
+      "Lampenöl",
+      "Grillanzünder",
+      "Nagellackentferner",
+      "Desinfektionsmittel",
+      "Parfüm",
+      "Nikotin",
+      "E-Zigarette",
+      "Medikament",
+      "Pille",
+      "Paracetamol verschluckt",
+      "Maiglöckchen",
+      "Eibe",
+      "Goldregen",
+      "Tollkirsche",
+      "Vogelbeeren",
+      "Kirschlorbeer",
+      "Herbstzeitlose",
+      "Oleander",
+      "Efeu",
+      "Engelstrompete",
+      "Fingerhut",
+      "Thuja",
+      "Weihnachtsstern",
+      "Mistel",
+      "Rattengift",
+      "Klebstoff",
+      "Kosmetik",
+      "Zimmerpflanze",
+      "Blumenerde",
+      "Kot gegessen",
+      "Schnecke gegessen",
+      "Farbe",
+      "Kreide",
+      "Putzmittel"
     ],
     "summary": "Erst den Giftnotruf anrufen, dann handeln. Bei Bewusstlosigkeit oder Atemnot sofort 112.",
     "emergency": true,
@@ -1392,5 +1445,4025 @@
     ],
     "needsVerification": true,
     "verificationNote": "Die Hinweise zu Salzwasser, zu Medizinkohle und zur besonders gefährdeten Altersgruppe sind gängiges Erste-Hilfe-Wissen, in den verlinkten Seiten aber nicht ausdrücklich genannt."
+  },
+  {
+    "id": "erbrechen",
+    "category": "health",
+    "title": "Erbrechen",
+    "synonyms": [
+      "Übergeben",
+      "Brechen",
+      "Spucken",
+      "Kotzen",
+      "Übelkeit",
+      "schlecht"
+    ],
+    "keywords": [
+      "Magen-Darm",
+      "Austrocknung",
+      "Spuckkind"
+    ],
+    "summary": "Meist ein kurzer Infekt. Entscheidend ist, dass dein Kind genug Flüssigkeit behält.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Starke Bauchschmerzen mit hartem Bauch, blutiges oder grünes Erbrechen.",
+        "Erbrechen nach einem Sturz auf den Kopf."
+      ],
+      "doctor": [
+        {
+          "text": "Ein junger Säugling erbricht länger als etwa 4 Stunden oder im Schwall.",
+          "maxMonths": 12
+        },
+        "Zusätzlich Fieber oder Durchfall.",
+        "Zeichen für Austrocknung: trockener Mund, kaum nasse Windeln, auffällige Schläfrigkeit, eingesunkene Augen.",
+        "Wiederholtes Erbrechen am Morgen auf nüchternen Magen.",
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln.",
+        "Das Kind wirkt teilnahmslos, oder dein Gefühl sagt: Hier stimmt etwas nicht."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Alle paar Minuten kleine Schlucke anbieten, Babys öfter und kürzer stillen.",
+      "Essen erst geben, wenn dein Kind wieder möchte, dann leichte Kost.",
+      "Ein kühles Tuch auf die Stirn und viel Nähe."
+    ],
+    "taboos": [
+      "Keine Cola und keine Limonade als Flüssigkeitsersatz.",
+      "Mittel gegen Erbrechen nicht ohne ärztlichen Rat geben.",
+      "Nicht zum Essen drängen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Bei Babys ist Spucken nach dem Trinken häufig und harmlos, solange sie gut zunehmen und zufrieden sind.",
+      "Kleine Kinder trocknen schneller aus als Erwachsene.",
+      "Elektrolytlösungen aus der Apotheke können helfen. Frag vorher in der Praxis nach."
+    ],
+    "sources": [
+      {
+        "title": "Erbrechen bei Kindern",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/erbrechen-von-babys-und-kleinkindern/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Warnzeichen Erbrechen",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/warnzeichen-erbrechen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Noroviren",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/infektionen/erregersteckbriefe/noroviren/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Grünes Erbrechen als Notfallzeichen ist medizinisch üblich, steht aber nicht wörtlich in den verlinkten Quellen."
+  },
+  {
+    "id": "bauchschmerzen",
+    "category": "health",
+    "title": "Bauchschmerzen und Blähungen",
+    "synonyms": [
+      "Bauchweh",
+      "Blähungen",
+      "Bauchkrämpfe",
+      "Magenschmerzen",
+      "Pupsen",
+      "Blähbauch",
+      "Nabelkoliken"
+    ],
+    "keywords": [
+      "Kümmelzäpfchen",
+      "Fliegergriff",
+      "Bäuerchen"
+    ],
+    "summary": "Oft harmlos. Sehr starke, anhaltende oder wiederkehrende Schmerzen gehören abgeklärt.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Stärkste Schmerzen mit brettharter, angespannter Bauchdecke.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Blut im Erbrochenen oder viel Blut im Stuhl."
+      ],
+      "doctor": [
+        "Starke Schmerzen oder Schmerzen länger als eine Stunde.",
+        "Zusätzlich Fieber, Erbrechen, Durchfall oder Blut im Stuhl.",
+        "Schmerzen, die nachts wecken oder immer wiederkommen.",
+        "Schmerzen im rechten Unterbauch.",
+        "Das Kind nimmt ab oder gedeiht nicht."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Den Bauch sanft im Uhrzeigersinn massieren.",
+      "Wärme, zum Beispiel ein angewärmtes, nicht heißes Tuch. Immer zuerst selbst prüfen.",
+      "Im Fliegergriff tragen und nach dem Trinken in Ruhe aufstoßen lassen.",
+      "Kleine Mahlzeiten statt großer."
+    ],
+    "taboos": [
+      "Kein Fencheltee und kein Fenchel-Anis-Kümmel-Tee für kleine Kinder.",
+      "Keine Wärmflasche mit heißem Wasser: Verbrühungsgefahr.",
+      "Bei Verdacht auf Blinddarm keine Wärme und keine Schmerzmittel vor der Untersuchung.",
+      "Medikamente nur nach ärztlicher Rücksprache und genau nach Packungsbeilage."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Kleine Kinder zeigen bei vielen Beschwerden auf den Bauch, auch bei Ohren- oder Halsweh.",
+      "Auch Verstopfung ist eine häufige Ursache."
+    ],
+    "sources": [
+      {
+        "title": "Bauchschmerzen bei Kindern",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/bauchschmerzen/",
+        "evidenceType": "erfahrungsheilkunde",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Blinddarmentzündung",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/blinddarmentzuendung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Fencheltee: Gesund oder gefährlich?",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/fencheltee-gesund-oder-gefaehrlich-was-verbraucherinnen-wissen-sollten-113652",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Eine Quelle nennt Fencheltee als Hausmittel, die Verbraucherzentrale rät bei kleinen Kindern davon ab. Hier gilt der vorsichtigere Rat."
+  },
+  {
+    "id": "harnwegsinfekt",
+    "category": "health",
+    "title": "Harnwegsinfekt",
+    "synonyms": [
+      "Blasenentzündung",
+      "Brennen beim Pinkeln",
+      "Schmerzen beim Pipi",
+      "Nierenbeckenentzündung",
+      "riechender Urin"
+    ],
+    "keywords": [
+      "Blase",
+      "Urin",
+      "Wasserlassen",
+      "häufig Pipi"
+    ],
+    "summary": "Muss immer ärztlich behandelt werden. Bei Babys ist hohes Fieber oft das einzige Zeichen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Hohes Fieber mit sehr schneller Atmung, blasser oder marmorierter Haut."
+      ],
+      "doctor": [
+        "Bei jedem Verdacht noch am selben Tag in die Praxis.",
+        {
+          "text": "Hohes Fieber ohne erkennbaren Grund.",
+          "maxMonths": 24
+        },
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Schmerzen oder Weinen beim Wasserlassen, sehr häufiger Harndrang.",
+        "Blut im Urin.",
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Viel zu trinken anbieten.",
+      "Unterleib und Füße warm halten."
+    ],
+    "taboos": [
+      "Nicht mit Hausmitteln behandeln und abwarten.",
+      "Keine harntreibenden Tees oder Mittel.",
+      "Ein Antibiotikum nicht vorzeitig absetzen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Meist wandern Darmbakterien in die Harnröhre. Unbehandelt können die Nieren Schaden nehmen.",
+      "Die Praxis braucht eine Urinprobe.",
+      "Vorbeugen: beim Wickeln immer von vorn nach hinten wischen."
+    ],
+    "sources": [
+      {
+        "title": "Harnwegsinfekte",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/erkrankungen/harnwegsinfekte/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "kopflaeuse",
+    "category": "health",
+    "title": "Kopfläuse",
+    "synonyms": [
+      "Läuse",
+      "Nissen",
+      "Laus",
+      "Läusekamm"
+    ],
+    "keywords": [
+      "Jucken am Kopf",
+      "Kita",
+      "Kopfhaut"
+    ],
+    "summary": "Lästig, aber kein Zeichen mangelnder Hygiene. Läusemittel und nasses Auskämmen kombinieren.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot, bläuliche Lippen oder Haut. Das wäre eine seltene allergische Reaktion auf ein Mittel."
+      ],
+      "doctor": [
+        "Vor der Behandlung von Babys und Kleinkindern immer in der Praxis nachfragen, welches Mittel passt.",
+        "Die Kopfhaut ist wund, nässt oder eitert.",
+        "Nach zwei Behandlungen sind noch lebende Läuse da."
+      ]
+    },
+    "actions": [
+      "116117"
+    ],
+    "remedies": [
+      "Pflegespülung ins nasse Haar geben und Strähne für Strähne mit dem Läusekamm auskämmen, zwei Wochen lang alle vier Tage.",
+      "Alle in der Familie untersuchen."
+    ],
+    "taboos": [
+      "Kein Föhn und kein offenes Feuer während der Behandlung: Manche Mittel sind brennbar.",
+      "Kein Essig, Benzin, Haustiermittel oder Teebaumöl.",
+      "Die Anwendung nicht verkürzen. Genau nach Packungsbeilage vorgehen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Läusemittel müssen meist nach 8 bis 10 Tagen noch einmal angewendet werden.",
+      "Läuse springen nicht, sie krabbeln von Kopf zu Kopf.",
+      "Kita informieren und fragen, ab wann dein Kind wieder kommen darf."
+    ],
+    "sources": [
+      {
+        "title": "Kopfläuse behandeln",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/kopflaeuse/behandlung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Warnung vor Essig, Teebaumöl und Haustiermitteln folgt allgemeinen Sicherheitsregeln und steht nicht wörtlich in der verlinkten Quelle."
+  },
+  {
+    "id": "wuermer",
+    "category": "health",
+    "title": "Würmer im Stuhl",
+    "synonyms": [
+      "Madenwürmer",
+      "Wurmbefall",
+      "Juckreiz am Po",
+      "weiße Würmchen",
+      "Wurm"
+    ],
+    "keywords": [
+      "Afterjucken",
+      "nachts jucken",
+      "Spulwurm",
+      "Bandwurm"
+    ],
+    "summary": "Kleine weiße Fäden und nächtliches Jucken am Po. Häufig, unangenehm und gut behandelbar.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Bei Verdacht in die Praxis, das Mittel verordnet die Ärztin oder der Arzt.",
+        "Bauchschmerzen, Gewichtsverlust oder Entzündung am Po oder an der Scheide.",
+        "Große oder ungewöhnliche Würmer."
+      ]
+    },
+    "actions": [
+      "116117"
+    ],
+    "remedies": [
+      "Morgens Po waschen, täglich Unterwäsche wechseln, Bettwäsche und Handtücher bei 60 °C waschen.",
+      "Fingernägel kurz halten und vor dem Essen Hände waschen.",
+      "Nachts eng anliegende Unterwäsche gegen das Kratzen."
+    ],
+    "taboos": [
+      "Keine Hausmittel statt Medikament: Sie wirken nicht zuverlässig.",
+      "Kein Knoblauch und keine Öle am Po."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Meist wird die ganze Familie gleichzeitig behandelt.",
+      "Zum Nachweis morgens einen durchsichtigen Klebestreifen auf den After drücken und in die Praxis mitnehmen.",
+      "Würmer sind kein Zeichen mangelnder Sauberkeit."
+    ],
+    "sources": [
+      {
+        "title": "Madenwürmer",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/wuermer/madenwuermer/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "kraetze",
+    "category": "health",
+    "title": "Krätze",
+    "synonyms": [
+      "Skabies",
+      "Krätzmilben",
+      "Milben"
+    ],
+    "keywords": [
+      "Juckreiz nachts",
+      "Gänge in der Haut",
+      "Kita"
+    ],
+    "summary": "Stark juckender Hautausschlag durch Milben. Sehr ansteckend, die Behandlung ist verschreibungspflichtig.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Bei Verdacht zeitnah in die Praxis.",
+        "Starkes Jucken, vor allem nachts, zwischen Fingern, an Handgelenken und Achseln, bei Babys auch an Kopf, Händen und Fußsohlen.",
+        "Aufgekratzte Stellen nässen, eitern oder werden heiß."
+      ]
+    },
+    "actions": [
+      "116117"
+    ],
+    "remedies": [
+      "Fingernägel kurz halten, kühle Luft und weiche Kleidung lindern das Jucken."
+    ],
+    "taboos": [
+      "Keine Selbstbehandlung mit Ölen oder Hausmitteln.",
+      "Bis zur Behandlung kein enger Hautkontakt mit anderen und keine Kita."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Alle engen Kontaktpersonen werden gleichzeitig behandelt.",
+      "Kleidung, Bettwäsche und Handtücher bei mindestens 60 °C waschen.",
+      "Das Jucken kann nach erfolgreicher Behandlung noch einige Wochen anhalten."
+    ],
+    "sources": [
+      {
+        "title": "Krätze",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/kraetze/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Angabe zum Nachjucken nach der Behandlung ist gängiges Fachwissen, die genaue Quellenstelle fehlt noch."
+  },
+  {
+    "id": "insektenstich",
+    "category": "health",
+    "title": "Insektenstich",
+    "synonyms": [
+      "Mückenstich",
+      "Wespenstich",
+      "Bienenstich",
+      "Bremse",
+      "gestochen",
+      "Stich",
+      "Hornisse",
+      "Flohbiss",
+      "Ameisenbiss"
+    ],
+    "keywords": [
+      "Biene",
+      "Wespe",
+      "Mücke",
+      "Stachel",
+      "Schwellung",
+      "Fenistil"
+    ],
+    "summary": "Meist harmlos: kühlen. Bei Stich im Mund oder Atemnot sofort 112.",
+    "emergency": true,
+    "firstSteps": [
+      "Stich im Mund oder Hals: sofort 112, Eis lutschen lassen oder kalte Umschläge um den Hals legen.",
+      "Bienenstachel, falls er noch steckt, vorsichtig herausziehen.",
+      "Die Stelle mit einem eingewickelten Kühlkissen oder nassen Lappen kühlen."
+    ],
+    "redFlags": {
+      "call112": [
+        "Stich im Mund- oder Rachenraum: Erstickungsgefahr.",
+        "Atemnot, Schwellung im Gesicht, Quaddeln am ganzen Körper, Erbrechen oder Kreislaufprobleme.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Die Schwellung wird sehr groß, heiß oder breitet sich weiter aus.",
+        "Der Stich eitert, oder dein Kind bekommt Fieber.",
+        "Viele Stiche auf einmal.",
+        {
+          "text": "Jeder Bienen- oder Wespenstich bei einem Baby.",
+          "maxMonths": 12
+        }
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Rand der Rötung mit einem Stift markieren, dann siehst du, ob sie wächst.",
+      "Kühlen, zum Beispiel mit einem feuchten Tuch, und vom Kratzen ablenken."
+    ],
+    "taboos": [
+      "Kein Eis direkt auf die Haut.",
+      "Keine ätherischen Öle wie Menthol, Kampfer oder Eukalyptus bei kleinen Kindern.",
+      "Nicht aufkratzen oder ausdrücken.",
+      "Insektenschutzmittel nur nach Altersangabe auf der Packung."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Eine örtliche Schwellung und Rötung ist eine normale Reaktion.",
+      "Draußen Essen und Becher abdecken und vor dem Trinken nachsehen.",
+      "Bei bekannter Insektengiftallergie immer das Notfallset dabeihaben."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Insektenstich",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/insektenstiche",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe: Insektenstiche",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/insektenstiche/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Dass Babys nach jedem Bienen- oder Wespenstich vorgestellt werden sollten, ist ein vorsichtiger Rat ohne eigene Quelle."
+  },
+  {
+    "id": "verbrennung",
+    "category": "health",
+    "title": "Verbrennung und Verbrühung",
+    "synonyms": [
+      "verbrannt",
+      "verbrüht",
+      "Brandwunde",
+      "Brandblase",
+      "heißes Wasser",
+      "heißer Tee",
+      "Herdplatte",
+      "Verbrühung"
+    ],
+    "keywords": [
+      "Kaffee über",
+      "Bügeleisen",
+      "Feuer",
+      "kühlen",
+      "Ofen"
+    ],
+    "summary": "Kleine Stellen kurz mit handwarmem Wasser kühlen. Babys und große Flächen nicht kühlen.",
+    "emergency": true,
+    "firstSteps": [
+      "Kind aus der Gefahr bringen und beruhigen.",
+      "Nach Verbrühung sofort alle nassen Sachen ausziehen, auch die Windel. Nach Verbrennung nichts abreißen, was festklebt.",
+      {
+        "text": "Bei Babys nicht kühlen: Sie kühlen zu schnell aus.",
+        "maxMonths": 12
+      },
+      {
+        "text": "Nur kleine Stellen (kleiner als die Handfläche des Kindes) an Armen oder Beinen bis zu 10 Minuten unter handwarmes Wasser halten.",
+        "minMonths": 12
+      },
+      "Locker mit einem sauberen Tuch abdecken und das Kind warm halten."
+    ],
+    "redFlags": {
+      "call112": [
+        "Fläche größer als die Handfläche des Kindes.",
+        "Gesicht, Hals, Hände, Füße, Gelenke oder Genitalbereich betroffen.",
+        "Strom, Explosion oder Rauch in geschlossenen Räumen.",
+        "Weiße, schwarze oder schmerzlose Haut.",
+        "Kind ist blass, kaltschweißig, benommen oder apathisch.",
+        {
+          "text": "Jede Verbrennung oder Verbrühung mit Blasen bei einem Baby.",
+          "maxMonths": 12
+        }
+      ],
+      "doctor": [
+        "Jede Brandwunde mit Blasen.",
+        "Jede Verbrennung bei kleinen Kindern, die nicht nur leicht gerötet ist.",
+        "Die Stelle nässt, eitert oder riecht, oder Fieber kommt dazu."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Kein Eis, kein Eiswasser, keine Kühlkissen.",
+      "Keine Salben, Mehl, Zahnpasta, Öl, Butter oder Puder.",
+      "Brandblasen nicht öffnen.",
+      "Bei größeren Verletzungen nichts zu essen oder zu trinken geben."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Schon Wasser mit 52 °C schädigt Kinderhaut. Eine Tasse Tee kann ein Kleinkind schwer verletzen.",
+      "Das wahre Ausmaß zeigt sich oft erst nach Stunden.",
+      "Kühlen lindert Schmerzen, darf das Kind aber nicht auskühlen."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Verbrühungen",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/verbruehungen",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe bei Kindern: Verbrennung",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/verbrennungen",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe: Verbrennungen",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/verbrennungen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen unterscheiden sich bei der Dauer der Kühlung. Hier gilt der vorsichtigere Rat: kurz, handwarm und nur bei kleinen Stellen."
+  },
+  {
+    "id": "wunden",
+    "category": "health",
+    "title": "Schnitt-, Schürf- und Platzwunden",
+    "synonyms": [
+      "Wunde",
+      "Schnittwunde",
+      "Schürfwunde",
+      "Platzwunde",
+      "Kratzer",
+      "blutet",
+      "aufgeschürftes Knie",
+      "Splitter",
+      "Stichwunde",
+      "geschnitten"
+    ],
+    "keywords": [
+      "Pflaster",
+      "Blut",
+      "Desinfektion",
+      "nähen",
+      "Tetanus"
+    ],
+    "summary": "Blutung stillen, sauber abdecken. Klaffende, tiefe oder schmutzige Wunden ärztlich versorgen lassen.",
+    "emergency": true,
+    "firstSteps": [
+      "Mit einem sauberen Tuch einige Minuten fest auf die Wunde drücken.",
+      "Kleine Wunden mit klarem Wasser spülen, dann mit einem Pflaster abdecken.",
+      "Steckt etwas tief in der Wunde: nicht herausziehen, abpolstern und ins Krankenhaus."
+    ],
+    "redFlags": {
+      "call112": [
+        "Die Blutung spritzt, pulsiert oder hört trotz Druck nicht auf.",
+        "Ein Gegenstand steckt tief in der Wunde.",
+        "Kind ist blass, kaltschweißig oder benommen."
+      ],
+      "doctor": [
+        "Die Wunde klafft, ist tief oder liegt im Gesicht, an Hand oder Gelenk. Sie sollte innerhalb weniger Stunden versorgt werden.",
+        "Schmutz oder Glas lassen sich nicht ausspülen.",
+        "Stich- oder Bisswunde.",
+        "Rötung, Schwellung, Eiter, Pochen oder Fieber in den Tagen danach.",
+        "Unklarer Tetanus-Schutz: Impfpass mitnehmen."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Leichte Schürfwunden nach dem Säubern an der Luft trocknen lassen.",
+      "Ein kühles, sauberes Tuch lindert den Schmerz."
+    ],
+    "taboos": [
+      "Keine Salben, Puder, Mehl oder Hausmittel in frische Wunden.",
+      "Nicht auspusten oder ablecken: Speichel enthält Keime.",
+      "Keine Watte auf die Wunde, sie klebt fest."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Platzwunden am Kopf bluten stark, hören aber oft bald von selbst auf. Danach auf Zeichen einer Gehirnerschütterung achten, siehe „Sturz auf den Kopf“."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Offene Wunden",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/offene-wunden",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe bei Kindern: Stichwunden",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/stichwunden",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe: Schnitt-/Schürfwunden",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/schnitt-schuerfwunden/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Hinweis zu Watte ist eine allgemeine Erste-Hilfe-Regel und steht nicht wörtlich in den verlinkten Quellen."
+  },
+  {
+    "id": "bisswunde",
+    "category": "health",
+    "title": "Hundebiss, Katzenbiss und andere Bisse",
+    "synonyms": [
+      "Bisswunde",
+      "Hundebiss",
+      "Katzenbiss",
+      "gebissen",
+      "Biss",
+      "Kratzer von der Katze",
+      "Menschenbiss",
+      "Schlangenbiss"
+    ],
+    "keywords": [
+      "Hund",
+      "Katze",
+      "Tier",
+      "Tollwut",
+      "Kita beißen",
+      "Hamster"
+    ],
+    "summary": "Jede Bisswunde durch die Haut gehört noch am selben Tag ärztlich versorgt, auch eine kleine.",
+    "emergency": true,
+    "firstSteps": [
+      "Blutung stillen, dann unter fließendem Wasser spülen.",
+      "Desinfizieren und sauber abdecken.",
+      "Sofort in die Praxis oder Notaufnahme, Impfpass mitnehmen."
+    ],
+    "redFlags": {
+      "call112": [
+        "Schwere Verletzung, vor allem an Kopf, Gesicht oder Hals.",
+        "Die Blutung hört trotz Druck nicht auf.",
+        "Schlangenbiss: ruhig halten und 112 rufen.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Jeder Biss, der die Haut verletzt hat, auch von Katzen oder anderen Kindern.",
+        "Rötung, Schwellung, Eiter oder Schmerzen nach Stunden oder Tagen.",
+        "Das Tier ist unbekannt oder nicht gegen Tollwut geimpft."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Nicht abwarten: Bisse entzünden sich schnell, besonders von Katzen.",
+      "Keine Salben oder Hausmittel auf die Wunde.",
+      "Die Wunde nicht aussaugen oder abbinden."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Im Maul von Tieren leben viele Bakterien, die tief ins Gewebe gelangen.",
+      "Tetanus- und Tollwutschutz müssen geprüft werden.",
+      "Kleine Kinder nie mit einem Hund allein lassen, auch nicht mit dem eigenen."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe: Bisswunden",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/bisswunden/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe bei Kindern: Offene Wunden",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/offene-wunden",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zu Schlangenbissen sind allgemeine Erste-Hilfe-Regeln und stehen nicht in den verlinkten Quellen."
+  },
+  {
+    "id": "stromschlag",
+    "category": "health",
+    "title": "Stromschlag",
+    "synonyms": [
+      "Stromunfall",
+      "Steckdose",
+      "Elektrounfall",
+      "Strom",
+      "Kabel angefasst",
+      "in die Steckdose gefasst"
+    ],
+    "keywords": [
+      "Elektrizität",
+      "Kabel",
+      "Notfall"
+    ],
+    "summary": "Erst Strom abschalten, dann helfen. Danach immer ins Krankenhaus, auch ohne Beschwerden.",
+    "emergency": true,
+    "firstSteps": [
+      "Kind nicht anfassen, solange Strom fließt. Sicherung ausschalten oder Stecker ziehen.",
+      "Geht das nicht: mit einem trockenen Holz- oder Plastikgegenstand von der Stromquelle trennen.",
+      "Atmung prüfen. Atmet dein Kind nicht: 112 und sofort wiederbeleben."
+    ],
+    "redFlags": {
+      "call112": [
+        "Bewusstlosigkeit, Atemstillstand oder Krampf.",
+        "Herzrasen, Blässe oder Verwirrtheit.",
+        "Unfall mit Starkstrom, Wasser oder Sturz."
+      ],
+      "doctor": [
+        "Nach jedem Stromschlag sofort ärztlich untersuchen lassen, dazu gehört ein EKG.",
+        "Auch kleine Brandmarken ernst nehmen: Innen kann mehr verletzt sein."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Nicht mit bloßen Händen oder nassen Gegenständen eingreifen.",
+      "Nicht abwarten, weil es dem Kind gut geht: Herzrhythmusstörungen können später auftreten."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Steckdosensicherungen und ein Fehlerstromschalter (FI) schützen."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Stromschlag",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/stromschlag",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe: Elektrounfälle",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/elektrounfaelle/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "ertrinken",
+    "category": "health",
+    "title": "Badeunfall und Ertrinken",
+    "synonyms": [
+      "Badeunfall",
+      "unter Wasser",
+      "Wasser eingeatmet",
+      "ins Wasser gefallen",
+      "Beinahe-Ertrinken",
+      "Wasser verschluckt beim Baden"
+    ],
+    "keywords": [
+      "Pool",
+      "Badewanne",
+      "Teich",
+      "Planschbecken",
+      "Schwimmen"
+    ],
+    "summary": "Kinder ertrinken lautlos und in wenigen Zentimetern Wasser. Nach jedem Badeunfall ins Krankenhaus.",
+    "emergency": true,
+    "firstSteps": [
+      "Kind aus dem Wasser holen, um Hilfe rufen, 112 wählen lassen.",
+      "Atmet es nicht: sofort mit Beatmung und Herzdruckmassage beginnen.",
+      "Atmet es: nasse Kleidung ausziehen, warm einpacken, nicht allein lassen."
+    ],
+    "redFlags": {
+      "call112": [
+        "Das Kind war unter Wasser und atmet nicht, ist bewusstlos oder schläfrig.",
+        "Husten, schnelle Atmung, Blässe oder blaue Lippen nach dem Baden."
+      ],
+      "doctor": [
+        "Nach jedem Untergehen mit Husten oder Würgen sofort ins Krankenhaus, auch wenn es deinem Kind wieder gut geht."
+      ]
+    },
+    "actions": [
+      "112"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Kein Wasser aus dem Kind herausschütteln, das kostet nur Zeit.",
+      "Nicht heiß baden, langsam aufwärmen.",
+      "Kind nie allein am oder im Wasser lassen, auch nicht kurz in der Wanne."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Eingeatmetes Wasser kann noch Stunden später Atemnot auslösen.",
+      "Schwimmhilfen und Badesitze ersetzen keine Aufsicht."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Ertrinken",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/ertrinken",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe: Ertrinken",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/ertrinken/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Dass Badesitze keine Aufsicht ersetzen, ist eine allgemeine Sicherheitsregel und steht nicht wörtlich in den verlinkten Quellen."
+  },
+  {
+    "id": "bewusstlosigkeit",
+    "category": "health",
+    "title": "Bewusstlosigkeit und Ohnmacht",
+    "synonyms": [
+      "bewusstlos",
+      "ohnmächtig",
+      "Ohnmacht",
+      "reagiert nicht",
+      "nicht ansprechbar",
+      "Wiederbelebung",
+      "Reanimation",
+      "atmet nicht",
+      "Kreislaufstillstand"
+    ],
+    "keywords": [
+      "Notfall",
+      "stabile Seitenlage",
+      "Herzdruckmassage",
+      "kippt um"
+    ],
+    "summary": "Reagiert dein Kind nicht: Atmung prüfen und sofort 112 rufen.",
+    "emergency": true,
+    "firstSteps": [
+      "Laut ansprechen und sanft an den Schultern berühren. Nie schütteln.",
+      "Atmung höchstens 10 Sekunden prüfen: sehen, hören, fühlen.",
+      "Atmet es nicht oder nicht normal: 112 auf Lautsprecher. Die Leitstelle leitet dich bei der Wiederbelebung an.",
+      "Atmet es normal: Babys und Kleinkinder auf den Bauch legen, Kopf zur Seite, Mund öffnen, 112 rufen und die Atmung weiter prüfen."
+    ],
+    "redFlags": {
+      "call112": [
+        "Bei jeder Bewusstlosigkeit.",
+        "Das Kind ist ungewöhnlich schläfrig und reagiert kaum."
+      ],
+      "doctor": [
+        "Auch nach einer ganz kurzen Ohnmacht zeitnah untersuchen lassen."
+      ]
+    },
+    "actions": [
+      "112",
+      "gift"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Nichts zu trinken oder zu essen geben.",
+      "Nicht schütteln und nicht mit kaltem Wasser übergießen.",
+      "Kind nicht allein lassen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Mögliche Ursachen sind Sturz, Krampfanfall, Vergiftung, Infektion, Unterzuckerung oder Kreislauf.",
+      "Manche Kleinkinder halten im Zorn die Luft an und werden kurz ohnmächtig. Auch das gehört beim ersten Mal abgeklärt.",
+      "Ein Erste-Hilfe-Kurs für Säuglinge und Kleinkinder lohnt sich."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Bewusstlosigkeit",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/bewusstlosigkeit",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe: Bewusstlosigkeit",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/bewusstlosigkeit/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Hinweise für Notfallsituationen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/notfallsituationen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe: Atembeschwerden",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/atembeschwerden/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Ablauf der Atemkontrolle (höchstens 10 Sekunden) folgt den allgemeinen Wiederbelebungsregeln. Die Seite der Fachgesellschaft ist noch nicht verlinkt."
+  },
+  {
+    "id": "krampfanfall",
+    "category": "health",
+    "title": "Krampfanfall",
+    "synonyms": [
+      "Fieberkrampf",
+      "Krampf",
+      "Epilepsie",
+      "epileptischer Anfall",
+      "zuckt",
+      "krampft",
+      "Zuckungen"
+    ],
+    "keywords": [
+      "Fieber",
+      "Notfall",
+      "Augen verdreht",
+      "steif"
+    ],
+    "summary": "Sieht bedrohlich aus und endet meist nach wenigen Minuten. Beim ersten Mal immer 112.",
+    "emergency": true,
+    "firstSteps": [
+      "Auf die Uhr schauen.",
+      "Gefährliche Gegenstände wegräumen, Kopf weich polstern.",
+      "112 rufen.",
+      "Wenn das Zucken aufhört: auf die Seite drehen und Atmung prüfen."
+    ],
+    "redFlags": {
+      "call112": [
+        "Beim ersten Krampfanfall immer.",
+        "Der Krampf dauert länger als 3 Minuten oder wiederholt sich.",
+        "Atemnot, blaue Lippen, oder das Kind wird danach nicht wieder wach.",
+        "Steifer Nacken oder Flecken, die beim Drücken mit einem Glas nicht verschwinden.",
+        {
+          "text": "Jeder Krampf im ersten Lebenshalbjahr.",
+          "maxMonths": 6
+        }
+      ],
+      "doctor": [
+        "Nach jedem Krampfanfall noch am selben Tag, auch wenn es deinem Kind wieder gut geht."
+      ]
+    },
+    "actions": [
+      "112"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Nicht festhalten und nicht schütteln.",
+      "Nichts in den Mund schieben, nichts zu trinken geben.",
+      "Nicht ins kalte Wasser setzen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Fieberkrämpfe treten bei etwa 3 von 100 Kindern auf, meist zwischen 6 Monaten und 5 Jahren. Sie sind in der Regel folgenlos und keine Epilepsie.",
+      "Fieber senken beugt einem Fieberkrampf nicht sicher vor.",
+      "Ein Video vom Anfall hilft der Ärztin oder dem Arzt, wenn jemand anders sich ums Kind kümmert."
+    ],
+    "sources": [
+      {
+        "title": "Fieber bei Babys und Kindern",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/fieber/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Was ist Epilepsie?",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/epilepsie/was-ist-epilepsie/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Fieber",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/fieber/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Hinweise für Notfallsituationen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/notfallsituationen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Grenzen von 3 Minuten und 6 Monaten sind gängige Notfallregeln, stehen aber nicht wörtlich in allen verlinkten Quellen."
+  },
+  {
+    "id": "prellung-bruch",
+    "category": "health",
+    "title": "Prellung, Verstauchung oder Bruch",
+    "synonyms": [
+      "Knochenbruch",
+      "gebrochen",
+      "Bruch",
+      "verstaucht",
+      "umgeknickt",
+      "blauer Fleck",
+      "Bluterguss",
+      "Prellung",
+      "will nicht auftreten",
+      "Arm hängt",
+      "eingeklemmter Finger",
+      "Finger eingeklemmt"
+    ],
+    "keywords": [
+      "Schwellung",
+      "Gips",
+      "humpelt",
+      "Schlüsselbein",
+      "Radiuskopf"
+    ],
+    "summary": "Kühlen und ruhig halten. Benutzt dein Kind Arm oder Bein nicht, ärztlich abklären lassen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Knochen ist sichtbar, oder Arm oder Bein sind deutlich verformt.",
+        "Verletzung an Kopf, Hals, Rücken oder Becken nach einem schweren Sturz.",
+        "Kind ist blass, kaltschweißig oder benommen.",
+        "Hand oder Fuß wird kalt, blass oder taub."
+      ],
+      "doctor": [
+        "Das Kind belastet das Bein nicht, bewegt den Arm nicht oder krabbelt plötzlich wieder.",
+        "Starke oder zunehmende Schwellung am Gelenk.",
+        "Schmerzen, die am nächsten Tag nicht besser sind.",
+        {
+          "text": "Jeder Verdacht auf einen Bruch oder blaue Flecken ohne Erklärung bei einem Baby.",
+          "maxMonths": 12
+        }
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Mit einem eingewickelten Kühlkissen immer wieder kurz kühlen.",
+      "Hochlagern und schonen.",
+      "Ringe, Schuhe und enge Kleidung früh ausziehen, bevor es anschwillt."
+    ],
+    "taboos": [
+      "Kein Eis direkt auf die Haut.",
+      "Nichts einrenken oder gerade ziehen.",
+      "Die frische Verletzung nicht massieren oder wärmen.",
+      "Medikamente nur nach ärztlicher Rücksprache und genau nach Packungsbeilage."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Nur eine Untersuchung kann Prellung und Bruch sicher unterscheiden. Manche Kinder laufen sogar mit gebrochenem Bein.",
+      "Zieht man kleine Kinder an der Hand hoch, kann der Ellenbogen ausrenken. Der Arm hängt dann schlaff, die Praxis kann ihn schnell einrenken."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Prellung, Verstauchung, Knochenbruch",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/prellung-verstauchung-oder-knochenbruch",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe: Stauchungen, Prellungen & Zerrungen",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/stauchungen-etc/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Hinweis zum ausgerenkten Ellenbogen (Radiuskopf) ist gängiges Fachwissen, steht aber nicht in den verlinkten Quellen."
+  },
+  {
+    "id": "unterkuehlung",
+    "category": "health",
+    "title": "Unterkühlung und Erfrierung",
+    "synonyms": [
+      "Untertemperatur",
+      "unterkühlt",
+      "erfroren",
+      "zu kalt",
+      "durchgefroren",
+      "Kälte",
+      "kalte Hände",
+      "niedrige Temperatur"
+    ],
+    "keywords": [
+      "Winter",
+      "Schnee",
+      "zittern",
+      "35 Grad",
+      "36 Grad"
+    ],
+    "summary": "Unter 36 °C im Po gemessen ist ein Warnzeichen, besonders bei Babys.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist schläfrig, reagiert kaum oder atmet langsam.",
+        "Temperatur unter 35 °C.",
+        "Atemnot, bläuliche Lippen oder Haut."
+      ],
+      "doctor": [
+        "Temperatur unter 36 °C trotz Aufwärmen.",
+        {
+          "text": "Ein Baby fühlt sich kühl an, trinkt schlecht oder ist ungewöhnlich ruhig.",
+          "maxMonths": 12
+        },
+        "Haut an Fingern, Zehen, Nase oder Ohren ist weiß, hart oder gefühllos."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Nasse Kleidung ausziehen, in warme Decken wickeln und am Körper wärmen, am besten Haut an Haut.",
+      {
+        "text": "Ist dein Kind ganz wach, etwas Warmes zu trinken geben.",
+        "minMonths": 4
+      }
+    ],
+    "taboos": [
+      "Nicht heiß baden und keine Wärmflasche direkt auf die Haut.",
+      "Erfrorene Stellen nicht reiben und nicht mit Schnee einreiben."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Babys können noch nicht zittern und kühlen viel schneller aus.",
+      "Kühle Hände und Füße allein sind bei Babys normal. Im Nacken fühlst du, ob ihnen warm ist."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Unterkühlung, Erfrieren",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/unterkuehlung-und-erfrieren",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe: Unterkühlung",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/unterkuehlung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Grenze von 35 °C und der Nackentest sind gängige Regeln, stehen aber nicht wörtlich in den verlinkten Quellen."
+  },
+  {
+    "id": "atemnot",
+    "category": "health",
+    "title": "Atemnot",
+    "synonyms": [
+      "Atembeschwerden",
+      "bekommt keine Luft",
+      "Luftnot",
+      "atmet schwer",
+      "schnelle Atmung",
+      "pfeifende Atmung",
+      "keucht",
+      "röchelt",
+      "Atemaussetzer",
+      "blaue Lippen",
+      "Pfeifen beim Atmen"
+    ],
+    "keywords": [
+      "Asthma",
+      "Notfall",
+      "Bronchien"
+    ],
+    "summary": "Bei sichtbarer Atemnot nicht abwarten: 112.",
+    "emergency": true,
+    "firstSteps": [
+      "112 rufen.",
+      "Aufrecht auf den Arm nehmen, beruhigen, Fenster öffnen.",
+      "Hat sich dein Kind gerade verschluckt: Eintrag „Verschlucken und Ersticken“ öffnen.",
+      "Nichts zu essen oder zu trinken geben, solange es schwer atmet."
+    ],
+    "redFlags": {
+      "call112": [
+        "Blaue oder graue Lippen, Haut oder Nägel.",
+        "Haut zieht sich beim Atmen zwischen oder unter den Rippen ein, die Nasenflügel blähen sich.",
+        "Atempausen, sehr schnelle oder stöhnende Atmung.",
+        "Kind kann vor Luftnot nicht trinken, sprechen oder schreien.",
+        "Plötzliche Atemnot nach Essen, Spielen mit Kleinteilen oder einem Insektenstich."
+      ],
+      "doctor": [
+        "Pfeifende oder rasselnde Atmung, auch ohne deutliche Atemnot.",
+        "Husten mit Fieber und schneller Atmung.",
+        "Bellender Husten, siehe „Pseudokrupp“."
+      ]
+    },
+    "actions": [
+      "112"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Nicht flach hinlegen.",
+      "Nicht in den Rachen greifen.",
+      "Keine ätherischen Öle wie Menthol, Kampfer oder Eukalyptus bei kleinen Kindern."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Häufige Ursachen sind Infekte, Pseudokrupp, Asthma, ein verschluckter Gegenstand oder eine Allergie.",
+      "Eine nur verstopfte Nase klingt bei Babys oft dramatisch. Zieht sich die Haut an den Rippen nicht ein und trinkt es gut, ist das meist harmlos, siehe „Schnupfen“."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe: Atembeschwerden",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/atembeschwerden/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Respiratorisches Synzytial-Virus (RSV)",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/respiratorisches-synzytial-virus-rsv/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Lungenentzündung: Symptome & Krankheitsbild",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/lungenentzuendung-pneumonie/symptome-krankheitsbild/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "asthma",
+    "category": "health",
+    "title": "Asthma",
+    "synonyms": [
+      "Asthmaanfall",
+      "Asthma bronchiale",
+      "Inhalieren",
+      "Inhalator",
+      "spastische Bronchitis",
+      "obstruktive Bronchitis"
+    ],
+    "keywords": [
+      "pfeifen",
+      "Bronchien",
+      "Allergie",
+      "Spray",
+      "Salbutamol"
+    ],
+    "summary": "Anfallsweise enge Bronchien mit pfeifender Ausatmung. Der ärztliche Notfallplan geht vor.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot wird trotz Notfallspray nicht besser.",
+        "Kind kann nicht sprechen, trinken oder ist erschöpft.",
+        "Blaue Lippen oder eingezogene Haut zwischen den Rippen."
+      ],
+      "doctor": [
+        "Pfeifende Atmung zum ersten Mal.",
+        "Nächtlicher Husten, der immer wiederkommt.",
+        "Das Notfallspray wird öfter gebraucht als im Plan steht."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Ruhig bleiben, aufrecht hinsetzen und langsam gemeinsam atmen."
+    ],
+    "taboos": [
+      "Verordnete Sprays nicht eigenmächtig absetzen.",
+      "Kein Rauch in Wohnung und Auto.",
+      "Keine ätherischen Öle wie Menthol, Kampfer oder Eukalyptus bei kleinen Kindern."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Die Bronchien verengen sich und bilden zähen Schleim, vor allem das Ausatmen fällt schwer.",
+      "Viele Kleinkinder pfeifen nur bei Infekten und verlieren das wieder. Das klärt die Praxis."
+    ],
+    "sources": [
+      {
+        "title": "Asthma bronchiale: Symptome & Krankheitsbild",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/asthma-bronchiale/symptome-krankheitsbild/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe: Atembeschwerden",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/atembeschwerden/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Dass viele Kleinkinder das Pfeifen bei Infekten wieder verlieren, ist gängiges Fachwissen ohne eigene Quelle hier."
+  },
+  {
+    "id": "hand-fuss-mund",
+    "category": "health",
+    "title": "Hand-Fuß-Mund-Krankheit",
+    "synonyms": [
+      "Hand Mund Fuß",
+      "HFM",
+      "Hand-Mund-Fuß-Krankheit",
+      "Bläschen im Mund",
+      "Bläschen an Händen"
+    ],
+    "keywords": [
+      "Kita",
+      "Ausschlag",
+      "Handflächen",
+      "Fußsohlen",
+      "Coxsackie"
+    ],
+    "summary": "Fieber, wunder Mund und Bläschen an Händen und Füßen. Meist nach einer Woche vorbei.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Steifer Nacken oder Flecken, die beim Drücken mit einem Glas nicht verschwinden.",
+        "Krampfanfall."
+      ],
+      "doctor": [
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln. Das kommt durch den wunden Mund häufig vor.",
+        "Hohes Fieber oder Fieber länger als drei Tage.",
+        "Starke Kopfschmerzen, wiederholtes Erbrechen oder Zittern.",
+        "Das Kind wirkt teilnahmslos, oder dein Gefühl sagt: Hier stimmt etwas nicht."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Kühle, weiche und milde Kost, zum Beispiel Joghurt, Brei oder Banane.",
+      "Oft kleine Mengen zu trinken anbieten, Babys häufiger stillen oder die Flasche geben."
+    ],
+    "taboos": [
+      "Nichts Saures, Salziges oder Scharfes, das brennt.",
+      "Bläschen nicht aufstechen.",
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms.",
+      "Medikamente nur nach ärztlicher Rücksprache und genau nach Packungsbeilage."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Beginnt mit Fieber, wenig Appetit und Halsweh. Nach ein bis zwei Tagen folgen Bläschen im Mund und Flecken oder Bläschen an Händen und Füßen.",
+      "Sehr ansteckend. Das Virus wird noch Wochen mit dem Stuhl ausgeschieden: Hände gründlich waschen, Handtücher und Trinkgefäße nicht teilen.",
+      "Sie hat nichts mit der Maul- und Klauenseuche der Tiere zu tun.",
+      "Kita informieren und fragen, ab wann dein Kind wieder kommen darf."
+    ],
+    "sources": [
+      {
+        "title": "Hand-Fuß-Mund-Krankheit",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/infektionen/erregersteckbriefe/hand-fuss-mund-krankheit/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "windpocken",
+    "category": "health",
+    "title": "Windpocken",
+    "synonyms": [
+      "Varizellen",
+      "Wasserpocken",
+      "juckende Bläschen"
+    ],
+    "keywords": [
+      "Juckreiz",
+      "Ausschlag",
+      "Gürtelrose",
+      "Impfung"
+    ],
+    "summary": "Juckende Bläschen am ganzen Körper. Meist harmlos, für Neugeborene und Schwangere gefährlich.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot, bläuliche Lippen oder Haut.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Krampfanfall.",
+        "Taumeln, starke Kopfschmerzen oder steifer Nacken."
+      ],
+      "doctor": [
+        "Bei Verdacht in der Praxis anrufen, bevor ihr hingeht: sehr ansteckend.",
+        {
+          "text": "Windpocken bei einem Baby.",
+          "maxMonths": 12
+        },
+        "Haut wird rot, heiß, geschwollen oder eitert.",
+        "Kontakt mit Schwangeren, Neugeborenen oder Menschen mit schwacher Abwehr.",
+        "Hohes Fieber oder Husten."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Fingernägel kurz schneiden, nachts dünne Baumwollhandschuhe.",
+      "Leichte Kleidung und kühle Räume, denn Wärme verstärkt das Jucken.",
+      "Juckreizstillende Lotion aus der Apotheke nach Beratung."
+    ],
+    "taboos": [
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms.",
+      "Bläschen nicht aufkratzen.",
+      "Kein Ibuprofen ohne ärztliche Rücksprache.",
+      "Nicht in die Kita, bis alle Bläschen verkrustet sind."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Ansteckend etwa 10 Tage, bis alle Bläschen verkrustet sind.",
+      "Die Impfung wird mit 11 und 15 Monaten empfohlen."
+    ],
+    "sources": [
+      {
+        "title": "Was sind Windpocken (Varizellen)?",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/windpocken-varizellen/was-sind-windpocken-varizellen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Windpocken: Therapie",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/windpocken-varizellen/therapie/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Impfungen für Kinder (0–12 Jahre)",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/impfen/fuer-kinder-0-12-jahre/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Hinweis zu Ibuprofen ist ein verbreiteter vorsichtiger Rat und steht nicht in den verlinkten Quellen."
+  },
+  {
+    "id": "scharlach",
+    "category": "health",
+    "title": "Scharlach",
+    "synonyms": [
+      "Himbeerzunge",
+      "Streptokokken"
+    ],
+    "keywords": [
+      "Halsschmerzen",
+      "Antibiotikum",
+      "Ausschlag",
+      "Kita"
+    ],
+    "summary": "Plötzliches Fieber, Halsschmerzen, rote Zunge und samtiger Ausschlag. Ärztlich abklären.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot, bläuliche Lippen oder Haut.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Kind kann den Speichel nicht mehr schlucken."
+      ],
+      "doctor": [
+        "Bei jedem Verdacht auf Scharlach.",
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln.",
+        "Nach der Krankheit: dunkler Urin, geschwollenes Gesicht, Gelenk- oder Brustschmerzen."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Weiche, kühle Speisen und viel zu trinken.",
+      "Ruhe und Nähe."
+    ],
+    "taboos": [
+      "Ein verordnetes Antibiotikum nicht vorzeitig absetzen.",
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms.",
+      "Medikamente nur nach ärztlicher Rücksprache und genau nach Packungsbeilage."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Bakterien (Streptokokken) sind die Ursache. Man kann mehrmals daran erkranken.",
+      "Der Ausschlag beginnt oft in der Leiste und spart das Dreieck um den Mund aus.",
+      "Säuglinge erkranken selten.",
+      "Kita informieren und fragen, ab wann dein Kind wieder kommen darf."
+    ],
+    "sources": [
+      {
+        "title": "Scharlach",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/infektionen/erregersteckbriefe/scharlach/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Scharlach",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/scharlach/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "drei-tage-fieber",
+    "category": "health",
+    "title": "Drei-Tage-Fieber",
+    "synonyms": [
+      "Dreitagefieber",
+      "Roseola",
+      "Exanthema subitum",
+      "Ausschlag nach Fieber"
+    ],
+    "keywords": [
+      "Fieber",
+      "Ausschlag am Bauch",
+      "Herpesvirus"
+    ],
+    "summary": "Drei bis vier Tage hohes Fieber, dann plötzlich Ausschlag. Harmlos, wenn das Kind sonst fit ist.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Krampfanfall.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Steifer Nacken oder Flecken, die beim Drücken mit einem Glas nicht verschwinden."
+      ],
+      "doctor": [
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Hohes Fieber ohne erkennbaren Grund: Erst der Ausschlag zeigt, dass es Drei-Tage-Fieber war.",
+        "Fieber länger als drei Tage oder erneutes Fieber.",
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln.",
+        "Vorgewölbte Fontanelle.",
+        "Das Kind wirkt teilnahmslos, oder dein Gefühl sagt: Hier stimmt etwas nicht."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Oft kleine Mengen zu trinken anbieten, Babys häufiger stillen oder die Flasche geben.",
+      "Leicht anziehen und viel Ruhe."
+    ],
+    "taboos": [
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms.",
+      "Medikamente nur nach ärztlicher Rücksprache und genau nach Packungsbeilage.",
+      "Nicht dick einpacken."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Betrifft vor allem Kinder bis 3 Jahre. Fast alle haben es bis dahin durchgemacht, oft unbemerkt.",
+      "Der Ausschlag an Brust, Bauch und Rücken juckt kaum und verschwindet nach zwei bis drei Tagen.",
+      "Siehe auch „Fieber“."
+    ],
+    "sources": [
+      {
+        "title": "Drei-Tage-Fieber",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/drei-tage-fieber/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Fieber bei Babys und Kindern",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/fieber/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "ringelroeteln",
+    "category": "health",
+    "title": "Ringelröteln",
+    "synonyms": [
+      "Ohrfeigenkrankheit",
+      "rote Wangen",
+      "Parvovirus"
+    ],
+    "keywords": [
+      "Ausschlag",
+      "Schwangerschaft",
+      "Kita"
+    ],
+    "summary": "Rote Wangen, dann girlandenförmiger Ausschlag. Für Kinder harmlos, für Schwangere riskant.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot, bläuliche Lippen oder Haut.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Schwangere mit Kontakt sollten sofort ihre Praxis anrufen.",
+        "Dein Kind hat eine Blutkrankheit oder eine schwache Abwehr.",
+        "Auffallende Blässe oder starke Müdigkeit.",
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        }
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Pralle Sonne und Hitze meiden, sie lassen den Ausschlag aufblühen.",
+      "Trockene Haut sanft pflegen."
+    ],
+    "taboos": [
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms.",
+      "Medikamente nur nach ärztlicher Rücksprache und genau nach Packungsbeilage."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Wenn der Ausschlag da ist, sind Kinder meist kaum noch ansteckend.",
+      "Der Ausschlag kann über Wochen kommen und gehen."
+    ],
+    "sources": [
+      {
+        "title": "Ringelröteln (Erythema infectiosum)",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/ringelroeteln-erythema-infectiosum/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Dass Kinder mit Ausschlag kaum noch ansteckend sind, ist gängiges Fachwissen. Die genaue Quellenstelle fehlt noch."
+  },
+  {
+    "id": "masern",
+    "category": "health",
+    "title": "Masern",
+    "synonyms": [
+      "Masernverdacht",
+      "Masernausschlag"
+    ],
+    "keywords": [
+      "Impfung",
+      "MMR",
+      "Koplik",
+      "Ausschlag"
+    ],
+    "summary": "Keine harmlose Kinderkrankheit. Bei Verdacht sofort in der Praxis anrufen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot, bläuliche Lippen oder Haut.",
+        "Krampfanfall.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Steifer Nacken oder starke Kopfschmerzen."
+      ],
+      "doctor": [
+        "Bei jedem Verdacht: erst anrufen, dann hingehen, damit sich niemand im Wartezimmer ansteckt.",
+        "Kontakt zu einem Masernfall und kein vollständiger Impfschutz: sofort melden, eine Impfung kann noch helfen.",
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Abgedunkelter Raum, denn Licht blendet.",
+      "Oft kleine Mengen zu trinken anbieten, Babys häufiger stillen oder die Flasche geben."
+    ],
+    "taboos": [
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms.",
+      "Nicht in die Kita und kein Kontakt zu Babys und Schwangeren.",
+      "Medikamente nur nach ärztlicher Rücksprache und genau nach Packungsbeilage."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Beginnt wie eine starke Erkältung mit Fieber, Husten und roten Augen. Nach einigen Tagen kommt ein großfleckiger Ausschlag.",
+      "Mögliche Folgen sind Lungen- und Gehirnentzündung.",
+      "Die Impfung schützt und ist für die Kita vorgeschrieben."
+    ],
+    "sources": [
+      {
+        "title": "Masern: Symptome & Krankheitsbild",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/masern/symptome-krankheitsbild/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Impfungen für Kinder (0–12 Jahre)",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/impfen/fuer-kinder-0-12-jahre/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "mumps-roeteln",
+    "category": "health",
+    "title": "Mumps und Röteln",
+    "synonyms": [
+      "Mumps",
+      "Röteln",
+      "Ziegenpeter",
+      "dicke Backe",
+      "geschwollene Backen"
+    ],
+    "keywords": [
+      "Impfung",
+      "MMR",
+      "Speicheldrüse",
+      "Schwangerschaft"
+    ],
+    "summary": "Durch die Impfung selten geworden. Röteln sind vor allem für Ungeborene gefährlich.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Steifer Nacken, starke Kopfschmerzen oder wiederholtes Erbrechen.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Bei Verdacht zuerst anrufen, dann hingehen.",
+        "Schmerzhafte Schwellung vor oder unter dem Ohr.",
+        "Kontakt mit einer Schwangeren ohne sicheren Rötelnschutz.",
+        "Schmerzen oder Schwellung am Hoden, starke Bauchschmerzen."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Bei Mumps weiche Kost, die wenig gekaut werden muss, und kühle Umschläge, wenn sie guttun.",
+      "Oft kleine Mengen zu trinken anbieten, Babys häufiger stillen oder die Flasche geben."
+    ],
+    "taboos": [
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms.",
+      "Bei Mumps keine sauren Säfte: Sie regen den Speichel an und tun weh.",
+      "Kein Kontakt zu Schwangeren."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Mumps verläuft bei Kindern unter fünf Jahren oft nur wie eine Erkältung.",
+      "Bei Röteln zeigt sich ein kleinfleckiger Ausschlag, der im Gesicht beginnt und nach 1 bis 3 Tagen verschwindet.",
+      "Beide Impfungen sind in der MMR-Impfung enthalten."
+    ],
+    "sources": [
+      {
+        "title": "Mumps",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/infektionen/erregersteckbriefe/mumps/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Röteln",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/infektionen/erregersteckbriefe/roeteln/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Impfungen für Kinder (0–12 Jahre)",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/impfen/fuer-kinder-0-12-jahre/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zu Säften und Umschlägen bei Mumps sind Erfahrungswissen und stehen nicht in den gelesenen Quellenteilen."
+  },
+  {
+    "id": "mundsoor",
+    "category": "health",
+    "title": "Mundsoor",
+    "synonyms": [
+      "Soor",
+      "weißer Belag im Mund",
+      "weiße Zunge",
+      "Pilz im Mund",
+      "Candida"
+    ],
+    "keywords": [
+      "Stillen",
+      "Schnuller",
+      "Hefepilz",
+      "Brustwarze"
+    ],
+    "summary": "Weißer Belag, der sich nicht abwischen lässt. Häufig bei Babys und gut behandelbar.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Weiße Beläge an Wangen oder Zunge, die sich kaum abwischen lassen.",
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln.",
+        "Zusätzlich wunder, roter Windelbereich mit Pusteln.",
+        "Schmerzende Brustwarzen beim Stillen: beide müssen behandelt werden.",
+        {
+          "text": "Mundsoor bei einem älteren Kind ohne Antibiotika oder Kortison davor.",
+          "minMonths": 12
+        }
+      ]
+    },
+    "actions": [
+      "116117"
+    ],
+    "remedies": [
+      "Sauger, Schnuller und Beißringe täglich auskochen.",
+      "Weiter stillen, dabei auf saubere Hände achten."
+    ],
+    "taboos": [
+      "Belag nicht abkratzen, darunter blutet es leicht.",
+      "Kein Honig, Rosenhonig oder Zitronensaft im Mund.",
+      "Den Schnuller nicht selbst ablecken."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Ein Hefepilz ist die Ursache. Milchreste sehen ähnlich aus, lassen sich aber leicht wegwischen."
+    ],
+    "sources": [
+      {
+        "title": "Mundsoor",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/mundsoor/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Windeldermatitis – Windelsoor",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/windeldermatitis-windelsoor/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Selten, aber vermeidbar: Fragen und Antworten zum Botulismus",
+        "organization": "Bundesinstitut für Risikobewertung (BfR)",
+        "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/selten-aber-vermeidbar-fragen-und-antworten-zum-botulismus/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "halsschmerzen",
+    "category": "health",
+    "title": "Halsschmerzen",
+    "synonyms": [
+      "Halsweh",
+      "Mandelentzündung",
+      "Angina",
+      "Schluckbeschwerden",
+      "roter Hals",
+      "dicke Mandeln",
+      "Heiserkeit",
+      "heiser",
+      "entzündeter Hals"
+    ],
+    "keywords": [
+      "Erkältung",
+      "Tonsillitis",
+      "Streptokokken",
+      "Salbeitee"
+    ],
+    "summary": "Meist ein Virusinfekt, der von selbst abklingt. Kühles und Weiches tut gut.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Speichel läuft aus dem Mund, weil Schlucken nicht mehr geht.",
+        "Atemnot, bläuliche Lippen oder Haut.",
+        "Kloßige Sprache und Mund lässt sich kaum öffnen."
+      ],
+      "doctor": [
+        "Eitrige Beläge oder stark geschwollene Mandeln.",
+        "Hohes Fieber oder Ausschlag dazu.",
+        "Beschwerden länger als drei Tage.",
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Oft kleine Schlucke anbieten, lauwarm oder kühl, wie dein Kind es mag.",
+      "Weiche Kost wie Brei, Suppe oder Joghurt.",
+      "Feuchte Raumluft und ein weiches Halstuch.",
+      {
+        "text": "Ein Löffel Honig pur oder in lauwarmem Getränk kann den Hals beruhigen.",
+        "minMonths": 12
+      }
+    ],
+    "taboos": [
+      "Keine Lutschtabletten oder Bonbons: Verschluckgefahr.",
+      "Kein Gurgeln und keine Sprays bei kleinen Kindern.",
+      {
+        "text": "Kein Honig vor dem ersten Geburtstag.",
+        "maxMonths": 12
+      },
+      "Keine ätherischen Öle wie Menthol, Kampfer oder Eukalyptus bei kleinen Kindern.",
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Antibiotika helfen nur bei Bakterien. Darüber entscheidet die Praxis, manchmal nach einem Schnelltest.",
+      "Für Hausmittel gibt es kaum Belege, sie dürfen aber guttun."
+    ],
+    "sources": [
+      {
+        "title": "Halsschmerzen – Mandelentzündung: Therapie",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/halsschmerzen-mandelentzuendung-angina/therapie/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Was ist eine Mandelentzündung?",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/halsschmerzen-mandelentzuendung-angina/was-ist-eine-mandelentzuendung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Selten, aber vermeidbar: Fragen und Antworten zum Botulismus",
+        "organization": "Bundesinstitut für Risikobewertung (BfR)",
+        "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/selten-aber-vermeidbar-fragen-und-antworten-zum-botulismus/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Honig bei Halsschmerzen ist Erfahrungswissen und steht nicht in den verlinkten Quellen."
+  },
+  {
+    "id": "bronchitis-rsv",
+    "category": "health",
+    "title": "Bronchitis und RSV",
+    "synonyms": [
+      "Bronchitis",
+      "RSV",
+      "Bronchiolitis",
+      "RS-Virus",
+      "Husten mit Schleim",
+      "rasselnder Atem"
+    ],
+    "keywords": [
+      "Winter",
+      "Säugling",
+      "Krankenhaus",
+      "Infekt"
+    ],
+    "summary": "Bei Babys kann RSV ernst werden. Achte auf Atmung und Trinken.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Blaue oder graue Lippen, Atempausen.",
+        "Haut zieht sich unter den Rippen ein, Nasenflügel blähen sich.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Schnelle, pfeifende oder keuchende Atmung.",
+        {
+          "text": "Jeder stärkere Husten bei einem Baby unter 6 Monaten oder einem Frühgeborenen.",
+          "maxMonths": 12
+        },
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln.",
+        "Fieber länger als drei Tage oder Husten länger als zwei Wochen."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Viel zu trinken anbieten, das hält den Schleim flüssig.",
+      "Stoßlüften und für feuchte, nicht überheizte Luft sorgen.",
+      "Mit leicht erhöhtem Oberkörper auf dem Arm ausruhen lassen."
+    ],
+    "taboos": [
+      "Kein Rauch in der Nähe des Kindes.",
+      "Keine ätherischen Öle wie Menthol, Kampfer oder Eukalyptus bei kleinen Kindern.",
+      "Hustenstiller und Schleimlöser nicht ohne ärztlichen Rat.",
+      {
+        "text": "Kein Honig vor dem ersten Geburtstag.",
+        "maxMonths": 12
+      },
+      {
+        "text": "Zum Schlafen nicht mit Kissen hochlagern: Erstickungsgefahr.",
+        "maxMonths": 12
+      }
+    ],
+    "homeopathy": null,
+    "medical": [
+      "RSV-Infekte häufen sich von Oktober bis März. Schnupfen, Husten und Fieber halten meist ein bis zwei Wochen an.",
+      "Antibiotika helfen gegen Viren nicht.",
+      "Für Babys gibt es eine vorbeugende Antikörpergabe. Frag in der Praxis danach."
+    ],
+    "sources": [
+      {
+        "title": "Respiratorisches Synzytial-Virus (RSV)",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/respiratorisches-synzytial-virus-rsv/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Bronchitis",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/bronchitis/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Impfungen für Kinder (0–12 Jahre)",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/impfen/fuer-kinder-0-12-jahre/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Schlafumgebung im ersten Lebensjahr",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "lungenentzuendung",
+    "category": "health",
+    "title": "Lungenentzündung",
+    "synonyms": [
+      "Pneumonie",
+      "Lunge entzündet"
+    ],
+    "keywords": [
+      "Husten",
+      "Fieber",
+      "schnelle Atmung",
+      "Schüttelfrost"
+    ],
+    "summary": "Fieber, Husten und schnelle Atmung zusammen gehören sofort ärztlich abgeklärt.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Blaue Lippen, starke Atemnot oder Atempausen.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Schnelle, flache oder stöhnende Atmung mit Fieber.",
+        "Husten mit Brust- oder Bauchschmerzen.",
+        "Ein Infekt wird nach einigen Tagen plötzlich schlechter.",
+        {
+          "text": "Ein Baby trinkt schlecht, atmet schnell oder wirkt schlapp, auch ohne hohes Fieber.",
+          "maxMonths": 12
+        },
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Als Ergänzung zur Behandlung: viel trinken, Ruhe, frische Luft."
+    ],
+    "taboos": [
+      "Nicht mit Hausmitteln selbst behandeln.",
+      "Ein Antibiotikum nicht vorzeitig absetzen.",
+      "Kein Rauch in der Wohnung.",
+      "Keine ätherischen Öle wie Menthol, Kampfer oder Eukalyptus bei kleinen Kindern."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Viren oder Bakterien können die Ursache sein.",
+      "Bei Babys sind die Zeichen oft undeutlich."
+    ],
+    "sources": [
+      {
+        "title": "Lungenentzündung: Symptome & Krankheitsbild",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/lungenentzuendung-pneumonie/symptome-krankheitsbild/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Was ist eine Lungenentzündung (Pneumonie)?",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/lungenentzuendung-pneumonie/was-ist-eine-lungenentzuendung-pneumonie/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "keuchhusten",
+    "category": "health",
+    "title": "Keuchhusten",
+    "synonyms": [
+      "Pertussis",
+      "Hustenanfälle",
+      "Stickhusten",
+      "juchzendes Einatmen"
+    ],
+    "keywords": [
+      "Impfung",
+      "Husten bis zum Erbrechen",
+      "wochenlang"
+    ],
+    "summary": "Wochenlange Hustenanfälle. Für Babys lebensgefährlich, sie können Atemaussetzer bekommen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atempausen, blaue Lippen oder blasses, schlaffes Baby.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        {
+          "text": "Jeder Verdacht oder Kontakt bei einem Baby: sofort vorstellen.",
+          "maxMonths": 12
+        },
+        "Hustenanfälle mit Juchzen beim Einatmen oder Erbrechen danach.",
+        "Husten länger als zwei Wochen.",
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Mehrere kleine Mahlzeiten und oft etwas zu trinken.",
+      "Ruhige Umgebung und frische Luft.",
+      "Beim Anfall aufrecht halten und beruhigen."
+    ],
+    "taboos": [
+      "Hustensaft bringt kaum etwas und ersetzt keine Behandlung.",
+      "Keine ätherischen Öle wie Menthol, Kampfer oder Eukalyptus bei kleinen Kindern.",
+      "Kein Rauch in der Nähe.",
+      {
+        "text": "Kein Honig vor dem ersten Geburtstag.",
+        "maxMonths": 12
+      }
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Beginnt wie eine Erkältung und ist da schon ansteckend.",
+      "Eine frühe Behandlung mit Antibiotika verkürzt vor allem die Ansteckung.",
+      "Impfung ab 2 Monaten. Auch Eltern und Großeltern sollten geschützt sein."
+    ],
+    "sources": [
+      {
+        "title": "Keuchhusten: Symptome & Krankheitsbild",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/keuchhusten-pertussis/symptome-krankheitsbild/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Keuchhusten: Therapie",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/keuchhusten-pertussis/therapie/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Impfungen für Kinder (0–12 Jahre)",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/impfen/fuer-kinder-0-12-jahre/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Impfbeginn mit 2 Monaten steht im STIKO-Impfkalender, der hier noch nicht direkt verlinkt ist."
+  },
+  {
+    "id": "grippe",
+    "category": "health",
+    "title": "Grippe (Influenza)",
+    "synonyms": [
+      "Influenza",
+      "echte Grippe",
+      "Corona",
+      "Covid",
+      "Gliederschmerzen",
+      "grippaler Infekt"
+    ],
+    "keywords": [
+      "Winter",
+      "Fieber",
+      "Schüttelfrost",
+      "Impfung"
+    ],
+    "summary": "Plötzlich hohes Fieber und starkes Krankheitsgefühl. Bei Babys früh ärztlich abklären.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot, bläuliche Lippen oder Haut.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Krampfanfall.",
+        "Steifer Nacken oder Flecken, die beim Drücken mit einem Glas nicht verschwinden."
+      ],
+      "doctor": [
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        {
+          "text": "Verdacht auf Grippe bei einem Baby.",
+          "maxMonths": 12
+        },
+        "Chronische Krankheit, zum Beispiel an Herz oder Lunge: gleich am ersten Tag melden.",
+        "Fieber länger als drei Tage oder erneuter Anstieg.",
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln.",
+        "Das Kind wirkt teilnahmslos, oder dein Gefühl sagt: Hier stimmt etwas nicht."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Oft kleine Mengen zu trinken anbieten, Babys häufiger stillen oder die Flasche geben.",
+      "Einige Tage Ruhe, leichte Kost und viel Nähe."
+    ],
+    "taboos": [
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms.",
+      "Medikamente nur nach ärztlicher Rücksprache und genau nach Packungsbeilage.",
+      "Antibiotika helfen nicht gegen Viren.",
+      "Keine ätherischen Öle wie Menthol, Kampfer oder Eukalyptus bei kleinen Kindern."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Ein grippaler Infekt (Erkältung) beginnt langsamer und verläuft milder, siehe „Schnupfen“ und „Husten“.",
+      "Auch Corona verläuft bei den meisten Kindern wie ein Infekt. Es gelten dieselben Warnzeichen.",
+      "Hände gründlich waschen, Handtücher und Trinkgefäße nicht teilen."
+    ],
+    "sources": [
+      {
+        "title": "Grippe (Influenza): Therapie",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/grippe-influenza/therapie/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Fieber bei Babys und Kindern",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/fieber/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Zu Corona bei kleinen Kindern ist noch keine eigene Quelle verlinkt."
+  },
+  {
+    "id": "borkenflechte",
+    "category": "health",
+    "title": "Borkenflechte",
+    "synonyms": [
+      "Impetigo",
+      "Grindflechte",
+      "gelbe Krusten",
+      "eitrige Bläschen",
+      "honiggelbe Krusten"
+    ],
+    "keywords": [
+      "ansteckend",
+      "Haut",
+      "Kita",
+      "Gesicht"
+    ],
+    "summary": "Gelbe Krusten, oft um Mund und Nase. Sehr ansteckend und ärztlich zu behandeln.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Bei Verdacht zeitnah in die Praxis.",
+        "Rasche Ausbreitung, Fieber oder geschwollene Lymphknoten.",
+        {
+          "text": "Eitrige Bläschen bei einem Baby.",
+          "maxMonths": 12
+        }
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Fingernägel kurz halten, Stellen locker abdecken.",
+      "Eigenes Handtuch benutzen, Wäsche heiß waschen."
+    ],
+    "taboos": [
+      "Krusten nicht abknibbeln.",
+      "Nicht mit anderen Kindern baden.",
+      "Keine Kita, bis die Praxis es erlaubt.",
+      "Keine alten Salbenreste verwenden."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Bakterien werden durch Berühren und Kratzen verteilt.",
+      "Leichte Formen heilen mit einer Salbe, oft ist ein Antibiotikum nötig."
+    ],
+    "sources": [
+      {
+        "title": "Borkenflechte (Impetigo contagiosa)",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/borkenflechte-impetigo-contagiosa-grindflechte/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "hirnhautentzuendung",
+    "category": "health",
+    "title": "Hirnhautentzündung (Meningitis)",
+    "synonyms": [
+      "Meningitis",
+      "Nackensteife",
+      "steifer Nacken",
+      "Meningokokken",
+      "Sepsis",
+      "Blutvergiftung"
+    ],
+    "keywords": [
+      "Glastest",
+      "Fontanelle",
+      "Notfall",
+      "Fieber",
+      "lichtscheu"
+    ],
+    "summary": "Selten, aber lebensgefährlich. Bei Verdacht nicht abwarten, sondern 112 rufen.",
+    "emergency": true,
+    "firstSteps": [
+      "112 rufen und Verdacht nennen.",
+      "Glastest: ein durchsichtiges Glas auf Flecken drücken. Bleiben sie sichtbar, ist das ein Notfall.",
+      "Kind nicht allein lassen."
+    ],
+    "redFlags": {
+      "call112": [
+        "Fieber mit steifem Nacken, starken Kopfschmerzen oder Lichtscheu.",
+        "Rote oder violette Flecken, die unter dem Glas nicht verblassen.",
+        {
+          "text": "Vorgewölbte Fontanelle, schrilles Schreien, Berührungsempfindlichkeit oder Trinkverweigerung bei einem kranken Baby.",
+          "maxMonths": 18
+        },
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Krampfanfall.",
+        "Sehr schnelle Atmung, blasse oder bläuliche Haut, kalte Hände und Füße bei Fieber (Verdacht auf Sepsis)."
+      ],
+      "doctor": [
+        "Kontakt zu jemandem mit Meningokokken-Erkrankung: am selben Tag anrufen.",
+        "Dein Kind wirkt schwer krank, ohne dass du es erklären kannst."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Nicht bis zum nächsten Morgen abwarten.",
+      "Keine Hausmittel bei diesen Zeichen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Die Zeichen können sich binnen weniger Stunden entwickeln.",
+      "Bei Babys fehlt der steife Nacken oft.",
+      "Mehrere empfohlene Impfungen schützen vor häufigen Erregern."
+    ],
+    "sources": [
+      {
+        "title": "Hirnhautentzündung (Meningitis)",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/hirnhautentzuendung-meningitis/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Meningokokken-Meningitis: Diagnose (Glas-Test)",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/meningokokken-meningitis/diagnose/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Impfungen für Kinder (0–12 Jahre)",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/impfen/fuer-kinder-0-12-jahre/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "blinddarm",
+    "category": "health",
+    "title": "Blinddarmentzündung",
+    "synonyms": [
+      "Blinddarm",
+      "Appendizitis",
+      "Schmerzen rechts unten"
+    ],
+    "keywords": [
+      "Bauchschmerzen",
+      "Operation",
+      "Notfall"
+    ],
+    "summary": "Schmerzen, die vom Nabel nach rechts unten wandern. Bei kleinen Kindern selten, aber dringend.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Bretthart gespannter Bauch und sehr krankes Kind.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Bauchschmerzen, die zunehmen und nach rechts unten wandern: sofort vorstellen.",
+        "Schmerzen beim Gehen, Hüpfen oder Husten.",
+        "Bauchschmerzen mit Erbrechen und Fieber."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Vor der Untersuchung keine Schmerzmittel, sie verschleiern die Zeichen.",
+      "Keine Wärmflasche.",
+      "Nichts zu essen geben, bis klar ist, ob operiert wird."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Am häufigsten zwischen 10 und 15 Jahren, in den ersten beiden Lebensjahren selten. Dann ist sie aber schwerer zu erkennen."
+    ],
+    "sources": [
+      {
+        "title": "Blinddarmentzündung",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/blinddarmentzuendung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Bauchschmerzen bei Kindern",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/bauchschmerzen/",
+        "evidenceType": "erfahrungsheilkunde",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Verzicht auf Wärme und Essen ist eine übliche Vorsichtsregel und steht nicht wörtlich in den verlinkten Quellen."
+  },
+  {
+    "id": "neurodermitis",
+    "category": "health",
+    "title": "Neurodermitis und trockene Haut",
+    "synonyms": [
+      "Ekzem",
+      "atopisches Ekzem",
+      "trockene Haut",
+      "juckende Haut",
+      "Juckreiz",
+      "raue Haut",
+      "Hauterkrankung",
+      "Ekzem in der Armbeuge"
+    ],
+    "keywords": [
+      "Creme",
+      "Cortison",
+      "eincremen",
+      "Allergie",
+      "Kratzen"
+    ],
+    "summary": "Trockene, juckende Haut in Schüben. Tägliches Eincremen ist die wichtigste Pflege.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot, bläuliche Lippen oder Haut."
+      ],
+      "doctor": [
+        "Juckender, wiederkehrender Ausschlag zum ersten Mal.",
+        "Haut nässt, eitert oder hat gelbe Krusten.",
+        "Viele schmerzhafte Bläschen, vor allem mit Fieber: am selben Tag vorstellen.",
+        "Dein Kind schläft wegen des Juckens schlecht."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Täglich mit einer parfümfreien Pflege eincremen, auch wenn die Haut gut aussieht.",
+      "Kurz und lauwarm baden, danach gleich eincremen.",
+      "Weiche Baumwolle statt Wolle, Fingernägel kurz halten.",
+      "Juckende Stellen kühlen, zum Beispiel mit einem feuchten Tuch."
+    ],
+    "taboos": [
+      "Keine Diät ohne ärztliche Diagnose.",
+      {
+        "text": "Keine Cremes mit Harnstoff (Urea) bei Babys.",
+        "maxMonths": 12
+      },
+      "Keine Pflege mit Duftstoffen oder ätherischen Ölen.",
+      "Kortisoncreme nur wie verordnet verwenden, aber auch nicht aus Angst weglassen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Eine gestörte Hautbarriere ist die Ursache, keine mangelnde Pflege.",
+      "Bei vielen Kindern wird es mit den Jahren deutlich besser.",
+      "Ein Teil der Kinder hat zusätzlich eine Lebensmittelallergie."
+    ],
+    "sources": [
+      {
+        "title": "Was ist eine Neurodermitis?",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/neurodermitis-atopisches-ekzem/was-ist-eine-neurodermitis/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Neurodermitis: Therapie",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/neurodermitis-atopisches-ekzem/therapie/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Hautprobleme bei Babys",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/hautprobleme/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Ernährung des Babys bei erhöhtem Allergierisiko",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/allergierisiko/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zu Kortison und Bläschen mit Fieber sind gängiges Fachwissen und stehen nicht wörtlich in den gelesenen Quellenteilen."
+  },
+  {
+    "id": "kopfschmerzen",
+    "category": "health",
+    "title": "Kopfschmerzen",
+    "synonyms": [
+      "Kopfweh",
+      "Migräne",
+      "Kopf tut weh",
+      "fasst sich an den Kopf"
+    ],
+    "keywords": [
+      "Schmerzen",
+      "Müdigkeit",
+      "Fieber"
+    ],
+    "summary": "Bei kleinen Kindern immer ernst nehmen. Starke oder häufige Schmerzen abklären lassen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Fieber mit steifem Nacken oder Lichtscheu.",
+        "Kopfschmerzen nach einem Sturz mit Erbrechen oder Schläfrigkeit.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Krampfanfall."
+      ],
+      "doctor": [
+        "Starke, häufige oder zunehmende Kopfschmerzen.",
+        "Schmerzen, die nachts wecken, oder Erbrechen am Morgen.",
+        "Sehstörungen, Schielen oder unsicherer Gang.",
+        {
+          "text": "Verdacht auf Kopfschmerzen bei einem Kind unter 3 Jahren.",
+          "maxMonths": 36
+        }
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Ruhiger, abgedunkelter Raum und etwas zu trinken.",
+      "Ein kühles Tuch auf die Stirn, wenn es angenehm ist.",
+      "Auf Schlaf, frische Luft und regelmäßige Mahlzeiten achten."
+    ],
+    "taboos": [
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms.",
+      "Medikamente nur nach ärztlicher Rücksprache und genau nach Packungsbeilage.",
+      "Kein Pfefferminzöl auf Stirn oder Schläfen: Atemnotgefahr bei kleinen Kindern."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Häufige Auslöser sind Infekte, zu wenig Trinken, Schlafmangel, Lärm und Hitze.",
+      "Kleine Kinder können Kopfschmerzen oft nicht benennen. Sie sind quengelig, blass oder legen sich hin."
+    ],
+    "sources": [
+      {
+        "title": "Kopfschmerzen bei Kindern",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/kopfschmerzen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Ätherische Öle eignen sich nicht als Heilmittel bei kleinen Kindern",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/aetherische-oele-eignen-sich-nicht-als-heilmittel-bei-kleinen-kindern/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "mundfaeule-herpes",
+    "category": "health",
+    "title": "Mundfäule und Herpes",
+    "synonyms": [
+      "Mundfäule",
+      "Herpes",
+      "Lippenherpes",
+      "Fieberblase",
+      "Fieberbläschen",
+      "Aphthen",
+      "Zahnfleisch entzündet",
+      "wunder Mund"
+    ],
+    "keywords": [
+      "Bläschen",
+      "Lippe",
+      "Küssen",
+      "Neugeborene"
+    ],
+    "summary": "Schmerzhafte Bläschen im Mund mit Fieber. Trinken ist das Wichtigste.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Krampfanfall."
+      ],
+      "doctor": [
+        {
+          "text": "Jeder Verdacht auf Herpes bei einem Neugeborenen oder jungen Baby: sofort vorstellen.",
+          "maxMonths": 4
+        },
+        "Viele Bläschen im Mund mit hohem Fieber.",
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln.",
+        "Bläschen am Auge.",
+        "Bläschen auf Neurodermitis-Haut."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Kühle, milde und weiche Speisen, zum Trinken ein Strohhalm oder Löffel.",
+      "Oft kleine Mengen zu trinken anbieten, Babys häufiger stillen oder die Flasche geben."
+    ],
+    "taboos": [
+      "Mit Lippenherpes Babys nicht küssen und Schnuller nicht ablecken.",
+      "Nichts Saures, Salziges oder Scharfes.",
+      "Bläschen nicht aufdrücken.",
+      {
+        "text": "Keine betäubenden Gele ohne ärztlichen Rat.",
+        "maxMonths": 36
+      }
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Die erste Ansteckung mit dem Herpesvirus verläuft oft unbemerkt, manchmal als Mundfäule.",
+      "Lippenbläschen heilen meist in 7 bis 10 Tagen.",
+      "Für Neugeborene kann Herpes lebensgefährlich sein."
+    ],
+    "sources": [
+      {
+        "title": "Herpes simplex: Symptome & Krankheitsbild",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/herpes-simplex/symptome-krankheitsbild/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Hirnhautentzündung (Meningitis)",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/hirnhautentzuendung-meningitis/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Das Kussverbot und das Risiko für Neugeborene sind gängiges Fachwissen. Eine eigene Quelle dafür ist noch nicht verlinkt."
+  },
+  {
+    "id": "allergische-reaktion",
+    "category": "health",
+    "title": "Allergische Reaktion",
+    "synonyms": [
+      "Allergie",
+      "Anaphylaxie",
+      "allergischer Schock",
+      "Nesselsucht",
+      "Quaddeln",
+      "geschwollenes Gesicht",
+      "geschwollene Lippen",
+      "Lebensmittelallergie",
+      "Nussallergie",
+      "Milchallergie",
+      "Kuhmilchallergie"
+    ],
+    "keywords": [
+      "Notfallset",
+      "Ausschlag nach dem Essen",
+      "Erdnuss",
+      "Unverträglichkeit",
+      "Laktoseintoleranz"
+    ],
+    "summary": "Quaddeln allein sind meist nicht gefährlich. Mit Atemnot oder Schwäche ist es ein Notfall.",
+    "emergency": true,
+    "firstSteps": [
+      "Auslöser stoppen: Essen aus dem Mund nehmen, Stachel entfernen.",
+      "Falls verordnet: Notfallset nach Plan anwenden, zuerst den Autoinjektor.",
+      "Bei Atemnot aufrecht halten, bei Kreislaufschwäche hinlegen und Beine hoch.",
+      "112 rufen, sobald mehr als die Haut betroffen ist."
+    ],
+    "redFlags": {
+      "call112": [
+        "Atemnot, Pfeifen, heisere Stimme oder Schwellung an Zunge und Hals.",
+        "Blässe, Schwäche oder Ohnmacht.",
+        "Quaddeln zusammen mit Erbrechen oder Atembeschwerden.",
+        "Schwellung im Gesicht, die schnell zunimmt."
+      ],
+      "doctor": [
+        "Quaddeln, Schwellung oder Erbrechen kurz nach einem Lebensmittel, auch wenn alles wieder gut ist.",
+        "Wiederkehrender Durchfall, Ausschlag oder schlechtes Gedeihen.",
+        "Verdacht auf eine Medikamentenallergie: Mittel nicht weitergeben und anrufen."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Juckende Quaddeln ohne weitere Zeichen mit einem feuchten Tuch kühlen und dein Kind gut beobachten."
+    ],
+    "taboos": [
+      "Auslöser nicht zu Hause noch einmal testen.",
+      "Lebensmittel nicht auf Verdacht dauerhaft streichen.",
+      "Medikamente nur nach ärztlicher Rücksprache und genau nach Packungsbeilage."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Am häufigsten sind bei kleinen Kindern Kuhmilch, Ei, Soja, Weizen, Erdnuss und Nüsse.",
+      "Milch- und Ei-Allergien verschwinden oft bis zum Schulalter.",
+      "Fotos vom Ausschlag und eine Liste der Speisen helfen bei der Suche."
+    ],
+    "sources": [
+      {
+        "title": "Lebensmittelallergie: Symptome & Krankheitsbild",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/lebensmittelallergie-nahrungsmittelallergie/symptome-krankheitsbild/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Was ist eine Lebensmittelallergie?",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/lebensmittelallergie-nahrungsmittelallergie/was-ist-eine-lebensmittelallergie-nahrungsmittelallergie/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe: Insektenstiche",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/erste-hilfe/sofortmassnahmen/insektenstiche/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Ernährung des Babys bei erhöhtem Allergierisiko",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/allergierisiko/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Lagerung und die Reihenfolge beim Notfallset sind gängige Notfallregeln. Es gilt immer dein ärztlicher Notfallplan."
+  },
+  {
+    "id": "nasenbluten",
+    "category": "health",
+    "title": "Nasenbluten",
+    "synonyms": [
+      "Nase blutet",
+      "blutige Nase",
+      "Blut aus der Nase"
+    ],
+    "keywords": [
+      "Nase gestoßen",
+      "trockene Luft",
+      "bohren"
+    ],
+    "summary": "Meist harmlos: Kopf nach vorn, Nasenflügel zusammendrücken.",
+    "emergency": false,
+    "firstSteps": [
+      "Aufrecht hinsetzen, Kopf leicht nach vorn.",
+      "Die weichen Nasenflügel einige Minuten am Stück zusammendrücken.",
+      "Ein kaltes, feuchtes Tuch in den Nacken legen."
+    ],
+    "redFlags": {
+      "call112": [
+        "Sehr starke Blutung, oder dein Kind wird blass und schlapp.",
+        "Nasenbluten nach einem schweren Sturz auf den Kopf."
+      ],
+      "doctor": [
+        "Blutung hört nach etwa 15 Minuten Drücken nicht auf.",
+        "Die Nase ist geschwollen oder schief.",
+        "Häufiges Nasenbluten oder viele blaue Flecken.",
+        "Einseitiger, übel riechender Ausfluss: Da könnte etwas in der Nase stecken.",
+        {
+          "text": "Nasenbluten bei einem Baby.",
+          "maxMonths": 12
+        }
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Trockene Räume lüften und die Luft befeuchten.",
+      "Kochsalz-Nasentropfen oder etwas Nasensalbe pflegen trockene Schleimhaut."
+    ],
+    "taboos": [
+      "Kopf nicht in den Nacken legen: Blut läuft in den Rachen.",
+      "Nichts in die Nase stopfen.",
+      "Danach einige Stunden nicht schnäuzen oder bohren."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Kleine Gefäße vorn in der Nase platzen leicht, etwa bei Schnupfen, trockener Luft oder beim Bohren."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Nasenbluten",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/nasenbluten",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Fremdkörper in Ohr oder Nase",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/fremdkoerper-in-ohr-oder-nase/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die 15-Minuten-Grenze stammt aus einer BVKJ-Meldung, die noch nicht einzeln verlinkt ist. Andere Angaben reichen bis 30 Minuten."
+  },
+  {
+    "id": "bindehautentzuendung",
+    "category": "health",
+    "title": "Rote oder verklebte Augen",
+    "synonyms": [
+      "Bindehautentzündung",
+      "Konjunktivitis",
+      "verklebtes Auge",
+      "eitriges Auge",
+      "rotes Auge",
+      "Augenentzündung",
+      "tränendes Auge",
+      "Gerstenkorn",
+      "entzündetes Auge"
+    ],
+    "keywords": [
+      "Augentropfen",
+      "Eiter",
+      "Kita",
+      "Tränenkanal"
+    ],
+    "summary": "Bei Schnupfen häufig und meist nach einer Woche vorbei. Bei Neugeborenen sofort abklären.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Verätzung oder spitzer Gegenstand im Auge: spülen beziehungsweise abdecken und 112."
+      ],
+      "doctor": [
+        {
+          "text": "Eitriges oder rotes Auge in den ersten 4 Wochen: noch am selben Tag.",
+          "maxMonths": 1
+        },
+        "Lider stark geschwollen und rot, Fieber dazu.",
+        "Schmerzen, Lichtscheu oder schlechtes Sehen.",
+        "Gelber Eiter oder keine Besserung nach zwei bis drei Tagen.",
+        "Bläschen am Lid."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Krusten mit einem weichen Tuch und abgekochtem, abgekühltem Wasser lösen, von außen nach innen. Für jedes Auge ein frisches Tuch.",
+      "Hände gründlich waschen, Handtücher und Trinkgefäße nicht teilen.",
+      "Eine kühle Kompresse lindert das Brennen."
+    ],
+    "taboos": [
+      "Kein Kamillentee und keine Muttermilch ins Auge.",
+      "Keine alten oder fremden Augentropfen verwenden.",
+      "Nicht reiben lassen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Bei verklebten Augen am Morgen sind oft Bakterien beteiligt, bei klarem Tränen eher Viren oder eine Allergie.",
+      "Antibiotische Tropfen sind nicht immer nötig. In einer Studie heilten 83 von 100 Kindern auch ohne nach einer Woche.",
+      "Bei Babys ist häufig nur der Tränenkanal noch verengt.",
+      "Kita informieren und fragen, ab wann dein Kind wieder kommen darf."
+    ],
+    "sources": [
+      {
+        "title": "Kleine Kinder leiden häufig unter entzündeten Augen",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/kleine-kinder-leiden-haeufig-unter-entzuendeten-augen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Bindehautentzündung: Nur in Ausnahmefällen Antibiotika?",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/bindehautentzuendung-nur-in-ausnahmefaellen-antibiotika/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe bei Kindern: Fremdkörper in Auge, Nase oder Ohr",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/fremdkoerper-in-auge-nase-oder-ohr",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zu Neugeborenen, Kamille, Muttermilch und Tränenkanal sind gängiges Fachwissen. Eigene Quellen fehlen noch."
+  },
+  {
+    "id": "hitzschlag",
+    "category": "health",
+    "title": "Hitzschlag und Sonnenstich",
+    "synonyms": [
+      "Sonnenstich",
+      "Hitzschlag",
+      "Hitze",
+      "Überhitzung",
+      "überhitzt",
+      "im heißen Auto",
+      "zu heiß"
+    ],
+    "keywords": [
+      "Sommer",
+      "Sonne",
+      "roter Kopf",
+      "heißes Auto",
+      "schwitzt",
+      "Schwitzen"
+    ],
+    "summary": "Heißer Kopf, Erbrechen, Benommenheit: sofort in den Schatten und kühlen. Hitzschlag ist ein Notfall.",
+    "emergency": true,
+    "firstSteps": [
+      "Sofort in den Schatten oder einen kühlen Raum bringen.",
+      "Kleidung lockern oder ausziehen, Kopf leicht erhöht lagern.",
+      "Mit feuchten, lauwarmen Tüchern an Stirn, Nacken, Armen und Beinen kühlen.",
+      "Ist dein Kind ganz wach: kleine Schlucke zu trinken geben."
+    ],
+    "redFlags": {
+      "call112": [
+        "Heiße, trockene Haut und hohe Temperatur.",
+        "Verwirrt, benommen, bewusstlos oder Krampfanfall.",
+        "Steifer Nacken.",
+        "Kind war in einem heißen Auto eingeschlossen."
+      ],
+      "doctor": [
+        "Kopfschmerzen, Übelkeit oder Erbrechen nach der Sonne.",
+        {
+          "text": "Jeder Verdacht auf Überhitzung oder Sonnenbrand bei einem Baby.",
+          "maxMonths": 12
+        },
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Kein Eiswasser und kein kaltes Bad.",
+      "Nie allein im Auto lassen, auch nicht für Minuten.",
+      "Kein Tuch über den Kinderwagen hängen: Darunter staut sich die Hitze.",
+      "Bei Benommenheit nichts zu trinken geben."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Beim Sonnenstich ist nur der Kopf überhitzt, beim Hitzschlag der ganze Körper.",
+      "Kleine Kinder schwitzen weniger und überhitzen schneller.",
+      "Zwischen 10 und 17 Uhr kühle Orte suchen und oft trinken."
+    ],
+    "sources": [
+      {
+        "title": "Was tun bei Sonnenbrand, Hitzschlag und Sonnenstich",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/sonnenschutz/risiko-sonne/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Hitzeschutz",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/sonnenschutz/hitzeschutz/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Sonnenschutz",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/sonnenschutz/kinderhaut-schuetzen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Hinweis zum Tuch über dem Kinderwagen ist eine verbreitete Sicherheitsregel, die in den gelesenen Quellenteilen nicht vorkam."
+  },
+  {
+    "id": "fremdkoerper",
+    "category": "health",
+    "title": "Etwas in Nase, Ohr oder Auge",
+    "synonyms": [
+      "Perle in der Nase",
+      "Fremdkörper im Ohr",
+      "Fremdkörper in der Nase",
+      "Sand im Auge",
+      "etwas im Auge",
+      "Erbse in der Nase",
+      "Wattestäbchen im Ohr",
+      "Ohrenschmalz"
+    ],
+    "keywords": [
+      "Perle",
+      "Kleinteile",
+      "Nase riecht",
+      "Krümel",
+      "Wimper"
+    ],
+    "summary": "Nicht selbst herausfischen. In der Praxis geht es schnell und ohne Verletzung.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot oder plötzlicher Husten: Der Gegenstand könnte in die Luftröhre gerutscht sein.",
+        "Ein spitzer Gegenstand steckt im Auge: nicht entfernen, abdecken.",
+        "Ätzende Flüssigkeit im Auge: sofort mit viel Wasser spülen."
+      ],
+      "doctor": [
+        "Jeder Fremdkörper in Nase oder Ohr.",
+        "Knopfzelle oder Magnet in Nase oder Ohr: sofort ins Krankenhaus.",
+        "Das Auge schmerzt, ist rot oder tränt nach dem Ausspülen weiter.",
+        "Einseitiger, riechender Ausfluss aus Nase oder Ohr."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Sand oder Krümel im Auge mit klarem, lauwarmem Wasser von der Nase weg nach außen ausspülen.",
+      "Kind ablenken und die Hände vom Auge fernhalten."
+    ],
+    "taboos": [
+      "Nicht mit Pinzette oder Wattestäbchen stochern.",
+      "Ohrenschmalz nicht mit Wattestäbchen entfernen.",
+      "Nicht am Auge reiben."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Typische Zeichen in der Nase sind einseitiger Ausfluss, Nasenbluten und Mundatmung, im Ohr Schmerzen und schlechtes Hören."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Fremdkörper in Auge, Nase oder Ohr",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/fremdkoerper-in-auge-nase-oder-ohr",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Fremdkörper in Ohr oder Nase",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/fremdkoerper-in-ohr-oder-nase/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe bei Kindern: Verätzung",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/veraetzungen",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Dringlichkeit bei Knopfzellen in Nase oder Ohr ist gängiges Fachwissen, steht aber nicht wörtlich in den verlinkten Quellen."
+  },
+  {
+    "id": "veraetzung",
+    "category": "health",
+    "title": "Verätzung",
+    "synonyms": [
+      "verätzt",
+      "Säure",
+      "Lauge",
+      "Rohrreiniger",
+      "Entkalker",
+      "Abflussreiniger",
+      "Chlor",
+      "Putzmittel im Auge",
+      "Reiniger auf der Haut"
+    ],
+    "keywords": [
+      "Chemie",
+      "Augen spülen",
+      "Haushalt",
+      "Giftnotruf"
+    ],
+    "summary": "Sofort mit viel Wasser spülen und 112 rufen.",
+    "emergency": true,
+    "firstSteps": [
+      "Auge: sofort mit viel lauwarmem Wasser spülen, das gesunde Auge schützen.",
+      "Haut: Kleidung ausziehen und lange mit Wasser abduschen.",
+      "Mund: ausspülen und ein paar Schlucke Wasser trinken lassen.",
+      "112 rufen und die Packung bereithalten."
+    ],
+    "redFlags": {
+      "call112": [
+        "Bei jeder Verätzung von Auge, Mund, Speiseröhre oder größeren Hautflächen.",
+        "Atemnot, bläuliche Lippen oder Haut.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Auch kleine Verätzungen der Haut noch am selben Tag zeigen."
+      ]
+    },
+    "actions": [
+      "112",
+      "gift"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Kein Erbrechen auslösen: Die Speiseröhre wird sonst ein zweites Mal verätzt.",
+      "Keine Milch geben.",
+      "Nicht mit Säure gegen Lauge „neutralisieren“."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Schon wenige Tropfen Rohrreiniger oder Entkalker können schwer verletzen.",
+      "Reiniger immer in der Originalflasche und außer Reichweite aufbewahren."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Verätzung",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/veraetzungen",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Im Vergiftungsfall handeln",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/alltagstipps/sicher-im-alltag/im-vergiftungsfall/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Giftnotrufzentralen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/giftinformationszentralen-giftnotruf/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "zahnunfall",
+    "category": "health",
+    "title": "Zahnunfall",
+    "synonyms": [
+      "Zahn ausgeschlagen",
+      "Zahn abgebrochen",
+      "Zahn wackelt nach Sturz",
+      "auf den Mund gefallen",
+      "Zahnverletzung",
+      "Lippe aufgeschlagen",
+      "Lippe blutet"
+    ],
+    "keywords": [
+      "Milchzahn",
+      "Sturz",
+      "Zahnarzt",
+      "Kiefer"
+    ],
+    "summary": "Zahn oder Bruchstück suchen, feucht aufbewahren und gleich in die Zahnarztpraxis.",
+    "emergency": false,
+    "firstSteps": [
+      "Mit einem sauberen, feuchten Tuch auf die blutende Stelle drücken.",
+      "Zahn oder Stück suchen, nur an der Krone anfassen.",
+      "In Milch, Wasser oder einer Zahnrettungsbox transportieren."
+    ],
+    "redFlags": {
+      "call112": [
+        "Zahn wurde vermutlich eingeatmet: Husten oder Atemnot.",
+        "Bewusstlosigkeit, Erbrechen oder Schläfrigkeit nach dem Sturz.",
+        "Starke Blutung, die nicht aufhört."
+      ],
+      "doctor": [
+        "Jeder gelockerte, verschobene, abgebrochene oder fehlende Zahn, auch ein Milchzahn: noch am selben Tag.",
+        "Mund lässt sich nicht richtig öffnen oder schließen.",
+        "Klaffende Wunde an Lippe oder Zunge.",
+        "Zahn wird später grau, oder das Zahnfleisch schwillt an."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Lippe von außen kühlen.",
+      "Einige Tage weiche Kost."
+    ],
+    "taboos": [
+      "Zahn nicht sauber schrubben oder desinfizieren.",
+      "Einen Milchzahn nicht selbst zurückstecken: Das kann den bleibenden Zahn schädigen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Fast immer verletzen sich die oberen Schneidezähne.",
+      "Danach auch auf Zeichen einer Gehirnerschütterung achten, siehe „Sturz auf den Kopf“."
+    ],
+    "sources": [
+      {
+        "title": "Erste Hilfe bei Kindern: Zahn-, Kieferverletzung",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/zahn-und-kieferverletzungen",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe bei Kindern: Kopfverletzung",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/kopfverletzungen",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Dass Milchzähne nicht zurückgesteckt werden sollen, ist zahnärztlicher Standard. Eine eigene Quelle ist noch nicht verlinkt."
+  },
+  {
+    "id": "heuschnupfen",
+    "category": "health",
+    "title": "Heuschnupfen",
+    "synonyms": [
+      "Pollenallergie",
+      "Pollen",
+      "juckende Augen",
+      "Niesen",
+      "Hausstaubmilben",
+      "Tierhaarallergie"
+    ],
+    "keywords": [
+      "Allergie",
+      "Frühling",
+      "Gräser",
+      "Birke",
+      "Asthma"
+    ],
+    "summary": "Niesen, klare Laufnase und juckende Augen zur Pollenzeit. Unter 3 Jahren selten.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot, bläuliche Lippen oder Haut."
+      ],
+      "doctor": [
+        "Beschwerden kommen jedes Jahr zur gleichen Zeit oder halten länger als zwei Wochen an.",
+        "Pfeifende Atmung, nächtlicher Husten oder Atemnot."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Abends Haare und Gesicht waschen, Kleidung nicht im Schlafzimmer ausziehen.",
+      "Nase mit Kochsalzlösung pflegen."
+    ],
+    "taboos": [
+      "Allergiemittel nur nach ärztlicher Rücksprache.",
+      "Nicht rauchen, auch nicht auf dem Balkon neben dem Kind.",
+      "Keine ätherischen Öle wie Menthol, Kampfer oder Eukalyptus bei kleinen Kindern."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Bei kleinen Kindern steckt hinter einer Laufnase fast immer ein Infekt.",
+      "Unbehandelt kann sich später Asthma entwickeln."
+    ],
+    "sources": [
+      {
+        "title": "Heuschnupfen (Pollenallergie)",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/heuschnupfen-pollenallergie/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Alltagstipps zu Haaren und Kleidung sind übliche Empfehlungen, die in den gelesenen Quellenteilen nicht vorkamen."
+  },
+  {
+    "id": "zoeliakie",
+    "category": "health",
+    "title": "Zöliakie und Glutenunverträglichkeit",
+    "synonyms": [
+      "Zöliakie",
+      "Glutenunverträglichkeit",
+      "Gluten",
+      "glutenfrei",
+      "Glutenallergie",
+      "Weizenunverträglichkeit"
+    ],
+    "keywords": [
+      "Blähbauch",
+      "Gedeihstörung",
+      "Weizen",
+      "Durchfall"
+    ],
+    "summary": "Aufgeblähter Bauch, Durchfall, schlechtes Gedeihen? Erst testen lassen, dann umstellen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Anhaltender Durchfall, großer Blähbauch oder dein Kind nimmt nicht zu.",
+        "Eltern oder Geschwister haben Zöliakie.",
+        "Dein Kind ist oft quengelig, blass oder appetitlos."
+      ]
+    },
+    "actions": [
+      "116117"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Gluten nicht auf Verdacht weglassen: Der Bluttest wird sonst unzuverlässig.",
+      "Nach gesicherter Diagnose sind auch kleinste Mengen Gluten tabu."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Etwa 1 von 100 Menschen ist betroffen.",
+      "Gluten steckt in Weizen, Dinkel, Roggen und Gerste, also auch in Grieß, Semola, Couscous und Bulgur.",
+      "Beschwerden beginnen oft 3 bis 6 Monate nach den ersten Getreidebreien."
+    ],
+    "sources": [
+      {
+        "title": "Zöliakie",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/zoeliakie/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Ernährung des Babys bei erhöhtem Allergierisiko",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/allergierisiko/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Dass Gluten vor dem Test nicht weggelassen werden soll, ist Leitlinienstandard. Die genaue Stelle ist noch nicht verlinkt."
+  },
+  {
+    "id": "leistenbruch",
+    "category": "health",
+    "title": "Leistenbruch",
+    "synonyms": [
+      "Beule in der Leiste",
+      "Knubbel in der Leiste",
+      "Schwellung am Hoden",
+      "dicker Hoden"
+    ],
+    "keywords": [
+      "Leiste",
+      "Hoden",
+      "Operation",
+      "Bruch"
+    ],
+    "summary": "Weiche Beule in der Leiste beim Schreien oder Pressen. Wird sie hart und schmerzt, ist es dringend.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Beule ist hart, rot und schmerzhaft, dazu Erbrechen oder ein sehr krankes Kind: sofort in die Kinderklinik oder 112.",
+        "Plötzliche starke Schmerzen oder Schwellung am Hoden."
+      ],
+      "doctor": [
+        "Jede neue Beule in Leiste, Hodensack oder Schamlippe zeitnah zeigen, auch wenn sie wieder verschwindet.",
+        "Die Beule geht in Ruhe nicht mehr zurück: sofort vorstellen.",
+        "Dein Baby schreit untröstlich und trinkt nicht."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [],
+    "taboos": [
+      "Beule nicht mit Kraft zurückdrücken.",
+      "Nicht abwarten, wenn sie schmerzt: Darm kann eingeklemmt sein.",
+      "Kein Bruchband oder Pflaster ohne ärztlichen Rat."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Etwa 5 von 100 Kindern sind betroffen, meist Jungen und Frühgeborene.",
+      "Fast immer wird operiert. Das ist ein Routineeingriff und verhindert das Einklemmen."
+    ],
+    "sources": [
+      {
+        "title": "Leistenbruch",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/leistenbruch-inguinalhernie-lat-hernia-inguinalis/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Hinweis zu plötzlichen Hodenschmerzen (mögliche Hodendrehung) ist gängiges Fachwissen und steht nicht in der verlinkten Quelle."
+  },
+  {
+    "id": "vorhaut-hoden",
+    "category": "health",
+    "title": "Vorhaut und Hodenhochstand",
+    "synonyms": [
+      "Vorhaut",
+      "Vorhautverengung",
+      "Phimose",
+      "Hodenhochstand",
+      "Penis",
+      "Hoden nicht tastbar",
+      "Intimpflege Junge",
+      "Vorhautentzündung"
+    ],
+    "keywords": [
+      "Eichel",
+      "Junge",
+      "Beschneidung",
+      "verklebt"
+    ],
+    "summary": "Eine enge Vorhaut ist bei kleinen Jungen normal. Fehlt ein Hoden im Säckchen, abklären lassen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Die zurückgezogene Vorhaut klemmt, die Eichel schwillt an: sofort in die Klinik.",
+        "Plötzliche starke Hodenschmerzen."
+      ],
+      "doctor": [
+        "Penis ist rot, geschwollen, eitert oder schmerzt beim Pinkeln.",
+        "Es kommt kaum oder kein Urin.",
+        "Ein Hoden ist nicht im Hodensack zu tasten.",
+        "Weißliche Verhärtung an der Vorhaut."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Außen mit klarem Wasser waschen, das genügt."
+    ],
+    "taboos": [
+      "Vorhaut niemals gewaltsam zurückschieben: Es entstehen Risse und Narben.",
+      "Keine Seife unter der Vorhaut."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Bei 96 von 100 neugeborenen Jungen ist die Vorhaut noch verklebt. Das löst sich meist im Lauf der Kindheit.",
+      "Weißliche Krümel unter der Vorhaut sind harmlos.",
+      "Ein Hodenhochstand soll bis zum ersten Geburtstag behandelt sein. Er wird bei den U-Untersuchungen geprüft."
+    ],
+    "sources": [
+      {
+        "title": "Vorhautverengung (Phimose)",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/vorhautverengung-phimose/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Was ist ein Hodenhochstand?",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/hodenhochstand-maldescensus-testis/was-ist-ein-hodenhochstand-maldescensus-testis/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Pflegehinweise und der Hinweis zu Hodenschmerzen sind gängiges Fachwissen und stehen nicht wörtlich in den gelesenen Quellenteilen."
+  },
+  {
+    "id": "neugeborenengelbsucht",
+    "category": "health",
+    "title": "Gelbsucht beim Neugeborenen",
+    "synonyms": [
+      "Gelbsucht",
+      "gelbe Haut",
+      "gelbe Augen",
+      "Ikterus",
+      "Bilirubin",
+      "Neugeborenengelbsucht"
+    ],
+    "keywords": [
+      "Neugeborenes",
+      "Lichttherapie",
+      "Leber"
+    ],
+    "summary": "In den ersten Lebenstagen häufig und meist harmlos. Trinkschwäche und Schläfrigkeit sind Warnzeichen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Schrilles Schreien, Überstrecken oder Krampfanfall."
+      ],
+      "doctor": [
+        "Gelbfärbung schon am ersten Lebenstag.",
+        "Die Haut wird deutlich gelber oder die Gelbfärbung erreicht Arme und Beine.",
+        {
+          "text": "Dein Baby ist sehr schläfrig oder trinkt schlecht: sofort vorstellen.",
+          "maxMonths": 3
+        },
+        "Heller, entfärbter Stuhl.",
+        "Gelbfärbung länger als zwei Wochen.",
+        {
+          "text": "Gelbe Haut oder Augen bei einem älteren Kind: am selben Tag.",
+          "minMonths": 1
+        }
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Häufig stillen oder die Flasche geben. Trinken hilft, den Farbstoff auszuscheiden."
+    ],
+    "taboos": [
+      "Nicht in die pralle Sonne legen.",
+      "Kein Wasser und keinen Tee zufüttern.",
+      "Kontrolltermine nicht ausfallen lassen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Mehr als die Hälfte aller Neugeborenen wird gelb. Beginn meist am 2. oder 3. Tag, Höhepunkt um den 5. Tag, nach 10 bis 14 Tagen ist es vorbei.",
+      "Zu hohe Werte können das Gehirn schädigen, eine Lichttherapie verhindert das."
+    ],
+    "sources": [
+      {
+        "title": "Neugeborenen-Gelbsucht",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/neugeborenen-gelbsucht-neugeborenen-ikterus/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Warnzeichen wie Schläfrigkeit, heller Stuhl und die Hinweise zu Sonne und Zufüttern sind gängiges Fachwissen und stehen nicht wörtlich in der verlinkten Quelle."
+  },
+  {
+    "id": "fiebermittel",
+    "category": "health",
+    "title": "Fiebersaft, Zäpfchen und Schmerzmittel",
+    "synonyms": [
+      "Ibuprofen",
+      "Paracetamol",
+      "Fiebersaft",
+      "Schmerzmittel",
+      "Zäpfchen",
+      "Nurofen",
+      "Medikament",
+      "Medikamente",
+      "Medizin",
+      "Aspirin",
+      "Antibiotikum",
+      "Dosierung"
+    ],
+    "keywords": [
+      "Saft",
+      "Tabletten",
+      "Hausapotheke",
+      "Schmerzen"
+    ],
+    "summary": "Die Menge richtet sich nach dem Gewicht. Hier stehen bewusst keine Dosierungen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Nach dem Mittel Atemnot, Schwellung im Gesicht oder Kreislaufschwäche.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Zu viel gegeben, doppelt gegeben oder selbst genommen: sofort den Giftnotruf anrufen, auch ohne Beschwerden.",
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Du weißt die richtige Menge nicht: Praxis oder Apotheke fragen.",
+        "Dein Kind trinkt kaum, erbricht oder hat Durchfall: vor jedem Mittel nachfragen.",
+        "Fieber oder Schmerzen kommen nach zwei bis drei Tagen immer wieder."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117",
+      "gift"
+    ],
+    "remedies": [
+      "Fieber muss nicht grundsätzlich gesenkt werden. Entscheidend ist, wie es deinem Kind geht.",
+      "Uhrzeit und Mittel aufschreiben, damit niemand doppelt gibt."
+    ],
+    "taboos": [
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms.",
+      "Keine Mittel für Erwachsene, auch nicht geteilt.",
+      "Mittel nicht auf eigene Faust kombinieren oder abwechseln.",
+      "Kein Teelöffel zum Abmessen, sondern die beiliegende Dosierhilfe.",
+      "Keine alten Antibiotikareste geben und verordnete nicht vorzeitig absetzen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Welches Mittel ab welchem Alter und Gewicht passt, steht in der Packungsbeilage. Die Kinderarztpraxis legt es im Zweifel fest.",
+      "Alle Medikamente verschlossen und außer Reichweite aufbewahren."
+    ],
+    "sources": [
+      {
+        "title": "Fieber bei Babys und Kindern",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/fieber/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Im Vergiftungsfall handeln",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/alltagstipps/sicher-im-alltag/im-vergiftungsfall/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Giftnotrufzentralen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/giftinformationszentralen-giftnotruf/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zu Kombination, Dosierhilfe und Vorsicht bei Flüssigkeitsmangel sind gängige Regeln der Arzneimittelsicherheit. Eine eigene Quelle ist noch nicht verlinkt."
+  },
+  {
+    "id": "grundregeln-beschwerden",
+    "category": "health",
+    "title": "Beschwerden einschätzen: Grundregeln",
+    "synonyms": [
+      "krank",
+      "wann zum Arzt",
+      "Arztbesuch",
+      "Notaufnahme",
+      "Warnzeichen",
+      "Kind ist krank",
+      "komisch",
+      "stimmt was nicht",
+      "Schmerzen",
+      "Krankheit"
+    ],
+    "keywords": [
+      "Symptom",
+      "Kinderarzt",
+      "abklären",
+      "unsicher"
+    ],
+    "summary": "Gilt für jede Beschwerde, auch wenn es dazu keinen eigenen Eintrag gibt.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Schwere Atemnot, blaue oder graue Lippen.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Krampfanfall oder plötzliches Zusammenbrechen.",
+        "Steifer Nacken oder Flecken, die beim Drücken mit einem Glas nicht verschwinden.",
+        "Schwere Verletzung, starke Blutung oder heftiger Schlag auf den Kopf.",
+        "Sehr schnelle Atmung, blasse, kalte Haut und starkes Krankheitsgefühl (Verdacht auf Sepsis)."
+      ],
+      "doctor": [
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln.",
+        "Blut in Stuhl oder Urin.",
+        "Hautausschlag, der sich schnell ausbreitet oder mit Fieber auftritt.",
+        "Angestrengte Atmung oder bellender Husten.",
+        "Beschwerden werden schlimmer oder sind nach zwei bis drei Tagen nicht besser.",
+        {
+          "text": "Bei Babys lieber einmal zu früh als zu spät anrufen.",
+          "maxMonths": 12
+        },
+        "Das Kind wirkt teilnahmslos, oder dein Gefühl sagt: Hier stimmt etwas nicht."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117",
+      "gift"
+    ],
+    "remedies": [
+      "Oft kleine Mengen zu trinken anbieten.",
+      "Ruhe, Nähe und leichte Kleidung.",
+      "Aufschreiben, seit wann, wie stark und was dein Kind getrunken hat. Das hilft am Telefon."
+    ],
+    "taboos": [
+      "Keine Medikamente für Erwachsene und kein ASS (Aspirin).",
+      "Keine ätherischen Öle wie Menthol, Kampfer oder Eukalyptus bei kleinen Kindern.",
+      {
+        "text": "Kein Honig vor dem ersten Geburtstag.",
+        "maxMonths": 12
+      },
+      "Nicht aus Höflichkeit warten: Praxis und 116117 sind genau dafür da."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Wie es deinem Kind geht, ist wichtiger als ein einzelnes Zeichen: Trinkt es, spielt es, reagiert es auf dich?",
+      "Nachts, am Wochenende und an Feiertagen hilft der ärztliche Bereitschaftsdienst unter 116117."
+    ],
+    "sources": [
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Fieber bei Babys und Kindern",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/fieber/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Hinweise für Notfallsituationen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/notfallsituationen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Giftnotrufzentralen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/giftinformationszentralen-giftnotruf/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
   }
 ]

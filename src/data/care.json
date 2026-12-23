@@ -4,7 +4,6 @@
     "category": "care",
     "title": "Zahnen",
     "synonyms": [
-      "Zähne",
       "Zahnschmerzen",
       "erster Zahn",
       "Zähnchen"
@@ -224,9 +223,7 @@
     "synonyms": [
       "Sonne",
       "Sonnencreme",
-      "Sonnenbrand",
-      "Sonnenstich",
-      "Hitze"
+      "Sonnenbrand"
     ],
     "keywords": [
       "LSF 50",
@@ -235,7 +232,6 @@
       "UV-Kleidung",
       "Sommer",
       "Strand",
-      "Hitzschlag",
       "Urlaub"
     ],
     "summary": "Schatten zuerst, dann Kleidung und Hut, dann Creme mit LSF 50+. Babys nie in die pralle Sonne.",
@@ -316,5 +312,1273 @@
     ],
     "needsVerification": true,
     "verificationNote": "Die Hinweise zum Abdecken des Kinderwagens, zum Auto, zu Hausmitteln bei Sonnenbrand, die Arztkriterien nach Sonnenbrand und der Zusammenhang mit Hautkrebs sind gängiger Rat, in den verlinkten Seiten aber nicht ausdrücklich genannt."
+  },
+  {
+    "id": "sicherer-schlaf",
+    "category": "care",
+    "title": "Sicherer Babyschlaf",
+    "synonyms": [
+      "Schlafsack",
+      "Schlafumgebung",
+      "Bauchlage",
+      "Rückenlage",
+      "plötzlicher Kindstod",
+      "SIDS",
+      "Babybett",
+      "Familienbett",
+      "Kopfkissen",
+      "Bettdecke",
+      "Nestchen"
+    ],
+    "keywords": [
+      "schlafen",
+      "Bett",
+      "Kissen",
+      "Raumtemperatur",
+      "Matratze"
+    ],
+    "summary": "Im ersten Jahr immer in Rückenlage, im Schlafsack und im eigenen, leeren Bett.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Baby atmet nicht, ist blau, schlaff oder nicht weckbar: sofort 112 und wiederbeleben."
+      ],
+      "doctor": [
+        "Atempausen im Schlaf.",
+        "Starkes Schwitzen, lautes Schnarchen oder sehr schlechtes Trinken.",
+        "Der Hinterkopf wird flach, oder dein Baby schaut immer nur zu einer Seite."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Rauchfreie Wohnung und kühles Schlafzimmer.",
+      "Schlafsack in passender Größe, darunter leichte Kleidung.",
+      "Tagsüber wach und unter Aufsicht oft auf den Bauch legen."
+    ],
+    "taboos": [
+      {
+        "text": "Nicht in Bauch- oder Seitenlage schlafen legen.",
+        "maxMonths": 12
+      },
+      {
+        "text": "Keine Kissen, Decken, Nestchen, Felle oder Kuscheltiere im Bett.",
+        "maxMonths": 12
+      },
+      "Nicht zusammen auf dem Sofa einschlafen.",
+      "Nicht dauerhaft in Autositz, Wippe oder Kinderwagen schlafen lassen.",
+      "Keine Ketten, Bänder oder Mützen zum Schlafen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Dreht sich dein Baby von selbst sicher in beide Richtungen, musst du es nachts nicht ständig zurückdrehen.",
+      "Am sichersten schläft es im eigenen Bett im Elternschlafzimmer."
+    ],
+    "sources": [
+      {
+        "title": "Schlafumgebung im ersten Lebensjahr",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Hinweise für Notfallsituationen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/notfallsituationen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zu Sofa, Elternschlafzimmer und selbstständigem Drehen sind gängige Empfehlungen, die in den gelesenen Quellenteilen nicht einzeln belegt sind."
+  },
+  {
+    "id": "schlafprobleme",
+    "category": "care",
+    "title": "Einschlafen und Durchschlafen",
+    "synonyms": [
+      "schläft nicht",
+      "schläft schlecht",
+      "schläft nicht durch",
+      "Einschlafprobleme",
+      "Schlafprobleme",
+      "schlafen",
+      "wacht nachts auf",
+      "wacht ständig auf",
+      "Albtraum",
+      "Nachtschreck",
+      "Mittagsschlaf",
+      "müde",
+      "übermüdet"
+    ],
+    "keywords": [
+      "Nacht",
+      "Ritual",
+      "Schlaf",
+      "Melatonin",
+      "Weinen",
+      "Schlaftraining",
+      "Schnarchen",
+      "schnarcht"
+    ],
+    "summary": "Nächtliches Aufwachen ist bei kleinen Kindern normal. Feste Abläufe helfen am meisten.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Dein Kind schnarcht laut, hat Atempausen oder schwitzt stark.",
+        "Es schläft plötzlich viel mehr als sonst und ist schwer zu wecken: sofort vorstellen.",
+        "Schmerzen, Fieber oder schlechtes Gedeihen dazu.",
+        "Ihr seid am Ende eurer Kräfte: Praxis, Hebamme oder Schreiambulanz helfen."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Jeden Abend derselbe ruhige Ablauf, zum Beispiel waschen, vorlesen, singen.",
+      "Auf Müdigkeitszeichen achten und regelmäßige Schlafzeiten einhalten.",
+      "Tagsüber viel Bewegung und Tageslicht.",
+      "In der letzten Stunde kein Bildschirm und kein Toben.",
+      {
+        "text": "Kuscheltier oder Schmusetuch als Begleiter.",
+        "minMonths": 12
+      }
+    ],
+    "taboos": [
+      "Keine Schlafmittel, Beruhigungstropfen oder Melatonin ohne ärztlichen Rat.",
+      "Niemals Mohn oder Mohnmilch geben: Lebensgefahr.",
+      "Keine Flasche mit Milch, Saft oder Tee zum Dauernuckeln.",
+      "Dein Kind niemals schütteln. Wenn du nicht mehr kannst, leg es sicher ab und atme draußen durch."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "In den ersten Monaten muss sich der Tag-Nacht-Rhythmus erst einspielen.",
+      "Sind körperliche Ursachen ausgeschlossen, helfen meist veränderte Schlafgewohnheiten.",
+      "Für das erste Jahr siehe auch „Sicherer Babyschlaf“."
+    ],
+    "sources": [
+      {
+        "title": "Schlafprobleme bei Babys",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/schlafen/schlafprobleme/schlafprobleme-baby/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Einschlaftipps",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/schlafen/1-6-jahre/einschlaftipps/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Gesunde Zähne von Anfang an",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/gesunde-zaehne/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Bundesinstitut für Risikobewertung (Startseite)",
+        "organization": "Bundesinstitut für Risikobewertung (BfR)",
+        "url": "https://www.bfr.bund.de",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Warnung vor Mohn beruht auf einer BfR-Mitteilung von 2005, deren alte Adresse nicht mehr direkt erreichbar ist."
+  },
+  {
+    "id": "schreien",
+    "category": "care",
+    "title": "Schreibaby und viel Weinen",
+    "synonyms": [
+      "schreit",
+      "weint",
+      "Schreibaby",
+      "schreit ständig",
+      "lässt sich nicht beruhigen",
+      "Dreimonatskoliken",
+      "Koliken",
+      "quengelig",
+      "Regulationsstörung",
+      "schreit ohne Grund"
+    ],
+    "keywords": [
+      "beruhigen",
+      "Tragen",
+      "Schreiambulanz",
+      "erschöpft"
+    ],
+    "summary": "Viel Schreien ist in den ersten Monaten häufig und nicht eure Schuld. Ihr dürft euch Hilfe holen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Schrilles, ungewohntes Schreien mit Fieber, Blässe oder vorgewölbter Fontanelle.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Ihr habt euer Baby geschüttelt oder es ist gestürzt."
+      ],
+      "doctor": [
+        "Das Schreien ist neu, anders als sonst oder hört nicht auf.",
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Zusätzlich Erbrechen, Blut im Stuhl oder schlechtes Trinken.",
+        "Ein dicker, harter Knoten in der Leiste.",
+        "Mehr als 3 Stunden Schreien am Tag an mindestens 3 Tagen pro Woche.",
+        "Du hast Angst, die Beherrschung zu verlieren."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Körperkontakt: tragen, auch wenn dein Baby gerade ruhig ist.",
+      "Gleichmäßig wiegen, summen oder ein leises Hintergrundgeräusch.",
+      "Eine Methode eine Weile beibehalten, statt schnell zu wechseln.",
+      "Hunger, Windel, Wärme und Müdigkeit der Reihe nach prüfen.",
+      "Eine sanfte Bauchmassage kann entspannen."
+    ],
+    "taboos": [
+      "Niemals schütteln: Das kann in Sekunden zu Hirnschäden oder zum Tod führen.",
+      "Kein Fencheltee und keine Beruhigungsmittel auf eigene Faust.",
+      "Wenn du nicht mehr kannst: Baby sicher ins Bett legen, Raum kurz verlassen, jemanden anrufen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Bis zum dritten Monat schreien etwa 16 von 100 Babys übermäßig, danach wird es deutlich weniger.",
+      "Luft im Bauch ist meist Folge, nicht Ursache des Schreiens.",
+      "Schreiambulanzen und Frühe Hilfen beraten kostenlos oder über die Krankenkasse."
+    ],
+    "sources": [
+      {
+        "title": "Was ist ein Schreibaby?",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/schreibaby-regulationsstoerung-veraltet-dreimonatskoliken/was-ist-ein-schreibaby/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Schreibaby: Therapie",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/schreibaby-regulationsstoerung-veraltet-dreimonatskoliken/therapie/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Fencheltee: Gesund oder gefährlich?",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/fencheltee-gesund-oder-gefaehrlich-was-verbraucherinnen-wissen-sollten-113652",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Warnungen zu Schütteltrauma und Leistenknoten sind gängiges Fachwissen. Eigene Quellen sind noch nicht verlinkt."
+  },
+  {
+    "id": "zaehneputzen",
+    "category": "care",
+    "title": "Zähne putzen, Fluorid und Vitamin D",
+    "synonyms": [
+      "Zahnpasta",
+      "Zahnpflege",
+      "Fluorid",
+      "Vitamin D",
+      "D-Fluoretten",
+      "Karies",
+      "Zahnbürste",
+      "Zähne putzen",
+      "braune Zähne",
+      "will nicht Zähne putzen"
+    ],
+    "keywords": [
+      "Zahnarzt",
+      "Fluoridtabletten",
+      "Rachitis",
+      "Tablette"
+    ],
+    "summary": "Ab dem ersten Zahn putzen. Fluorid und Vitamin D mit der Kinderarztpraxis absprechen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot, bläuliche Lippen oder Haut."
+      ],
+      "doctor": [
+        "Weiße, gelbe oder braune Flecken auf den Zähnen: zur Zahnarztpraxis.",
+        "Zahnschmerzen, dicke Backe oder Fistel am Zahnfleisch.",
+        "Unklar, ob dein Kind Fluorid als Tablette oder aus der Zahnpasta bekommt: in der Praxis nachfragen.",
+        "Dein Kind hat viel Zahnpasta oder mehrere Tabletten geschluckt: Giftnotruf."
+      ]
+    },
+    "actions": [
+      "116117",
+      "gift"
+    ],
+    "remedies": [
+      "Weiche Kinderzahnbürste, morgens und abends.",
+      "Lieder, Vormachen und Nachputzen durch euch: Kinder können das noch nicht allein."
+    ],
+    "taboos": [
+      "Fluorid nicht doppelt geben, also nicht als Tablette und zusätzlich reichlich in der Zahnpasta.",
+      "Schnuller und Löffel nicht ablecken: So wandern Kariesbakterien zum Kind.",
+      "Keine Flasche mit Süßem zum Nuckeln.",
+      "Tabletten kindersicher aufbewahren."
+    ],
+    "homeopathy": null,
+    "medical": [
+      {
+        "text": "Bis zum 1. Geburtstag: Vitamin D täglich nach ärztlicher Empfehlung. Zahnpasta höchstens in Reiskorngröße, passend zur Fluoridtablette abgestimmt.",
+        "maxMonths": 12
+      },
+      {
+        "text": "Ab 1 Jahr: zweimal täglich eine reiskorngroße Menge Kinderzahnpasta mit Fluorid. Ab 2 Jahren eine erbsengroße.",
+        "minMonths": 12
+      },
+      "Milchzähne sind wichtig: Sie halten Platz für die bleibenden Zähne."
+    ],
+    "sources": [
+      {
+        "title": "Gesunde Zähne von Anfang an",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/gesunde-zaehne/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Zahnentwicklung",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/risiken-vorbeugen/zahngesundheit/zahnentwicklung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Worauf ist bei einer zahngesunden Kleinkindernährung zu achten?",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/nachgefragt/worauf-ist-bei-einer-zahngesunden-kleinkindernaehrung-zu-achten/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "nabelpflege",
+    "category": "care",
+    "title": "Nabelpflege",
+    "synonyms": [
+      "Nabel",
+      "Nabelschnur",
+      "Nabelrest",
+      "Bauchnabel",
+      "Nabelbruch",
+      "Nabel nässt",
+      "Nabel blutet"
+    ],
+    "keywords": [
+      "Neugeborenes",
+      "Hebamme",
+      "Klemme"
+    ],
+    "summary": "Sauber, trocken, luftig. Der Rest fällt meist in den ersten zwei Wochen ab.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Starke Blutung am Nabel, die auf Druck nicht aufhört."
+      ],
+      "doctor": [
+        "Rötung, Schwellung, Eiter oder schlechter Geruch am Nabel.",
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Nabel nässt noch lange nach dem Abfallen.",
+        "Harte, schmerzhafte Vorwölbung am Nabel: sofort vorstellen."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Einmal täglich mit abgekochtem, handwarmem Wasser reinigen und sanft trocken tupfen.",
+      "Windel unterhalb des Nabels umschlagen.",
+      "Vor jeder Pflege Hände waschen."
+    ],
+    "taboos": [
+      "Nicht am Nabelrest ziehen.",
+      "Kein Öl, keine Creme und keinen Puder ohne Rat der Hebamme.",
+      "Keine Münze und kein Pflaster auf einen Nabelbruch kleben."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Der Rest trocknet ein, wird schwarz und fällt ab. Ein paar Tropfen Blut dabei sind normal.",
+      "Eine weiche, schmerzlose Vorwölbung (Nabelbruch) bildet sich meist von selbst zurück."
+    ],
+    "sources": [
+      {
+        "title": "Die Nabelpflege des Babys",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/nabelpflege/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zum Nabelbruch und zu Blutstropfen sind gängiges Fachwissen und stehen nicht in der verlinkten Quelle."
+  },
+  {
+    "id": "baden",
+    "category": "care",
+    "title": "Baden und Hautpflege",
+    "synonyms": [
+      "Badewasser",
+      "Baby baden",
+      "Babypflege",
+      "Haare waschen",
+      "Wassertemperatur",
+      "eincremen",
+      "Feuchttücher",
+      "Babyöl",
+      "Shampoo",
+      "Seife",
+      "Nägel schneiden"
+    ],
+    "keywords": [
+      "Wanne",
+      "Temperatur",
+      "Badezusatz",
+      "waschen"
+    ],
+    "summary": "Ein- bis zweimal pro Woche genügt, bei 36 bis 37 °C und kurz.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind war unter Wasser und hustet, atmet schwer oder ist schläfrig.",
+        "Verbrühung durch heißes Wasser, siehe „Verbrennung und Verbrühung“."
+      ],
+      "doctor": [
+        "Haut ist entzündet, nässt oder juckt stark.",
+        "Dein Kind hat Shampoo oder Badezusatz getrunken und hustet oder erbricht: Giftnotruf."
+      ]
+    },
+    "actions": [
+      "112",
+      "gift"
+    ],
+    "remedies": [
+      "Klares Wasser reicht. Bei trockener Haut ein paar Tropfen rückfettendes Babyöl am Ende.",
+      "5 bis 10 Minuten genügen, danach gut abtrocknen, auch in den Hautfalten.",
+      "Raum auf mindestens 23 °C heizen."
+    ],
+    "taboos": [
+      "Kind keine Sekunde allein in der Wanne lassen.",
+      "Kein heißes Wasser nachlaufen lassen, während dein Kind darin sitzt.",
+      "Kein Schaumbad mit Duftstoffen, keine ätherischen Öle im Badewasser.",
+      "Keine Wattestäbchen in Nase oder Ohren."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Zu häufiges Baden trocknet die Haut aus.",
+      "Temperatur immer mit dem Thermometer prüfen, bevor dein Kind in die Wanne kommt."
+    ],
+    "sources": [
+      {
+        "title": "Das Baby baden",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/baden/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Ätherische Öle eignen sich nicht als Heilmittel bei kleinen Kindern",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/aetherische-oele-eignen-sich-nicht-als-heilmittel-bei-kleinen-kindern/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Erste Hilfe bei Kindern: Ertrinken",
+        "organization": "Bundesarbeitsgemeinschaft Mehr Sicherheit für Kinder",
+        "url": "https://www.kindersicherheit.de/kindersicherheit/erste-hilfe/ertrinken",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": false
+  },
+  {
+    "id": "kopfgneis-milchschorf",
+    "category": "care",
+    "title": "Kopfgneis, Milchschorf und Babyakne",
+    "synonyms": [
+      "Milchschorf",
+      "Kopfgneis",
+      "Schuppen",
+      "Babyakne",
+      "Neugeborenenakne",
+      "Kruste auf dem Kopf",
+      "schuppige Kopfhaut",
+      "Hitzepickel",
+      "Pickelchen im Gesicht"
+    ],
+    "keywords": [
+      "Kopfhaut",
+      "Öl",
+      "Bürste",
+      "Krusten"
+    ],
+    "summary": "Fettige Schuppen auf dem Kopf sind meist harmlos. Juckt es stark, ist es eher Milchschorf.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Die Stellen jucken, nässen oder breiten sich auf Gesicht und Arme aus.",
+        "Gelbe Krusten oder Eiter.",
+        {
+          "text": "Bläschen oder Eiterpickel bei einem Neugeborenen, vor allem mit Fieber oder Trinkschwäche: sofort.",
+          "maxMonths": 2
+        }
+      ]
+    },
+    "actions": [
+      "116117"
+    ],
+    "remedies": [
+      "Bei Kopfgneis Schuppen mit Baby- oder Olivenöl einweichen, am besten über Nacht, und sanft ausbürsten.",
+      "Bei Milchschorf rückfettend eincremen, Überwärmung meiden, weiche Baumwolle tragen.",
+      "Babyakne in Ruhe lassen und nur mit Wasser waschen."
+    ],
+    "taboos": [
+      "Schuppen nicht abkratzen: Narbengefahr.",
+      "Pickel nicht ausdrücken.",
+      "Keine Pickelcremes oder Kortisonsalben ohne ärztlichen Rat."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Kopfgneis kommt von übermäßiger Talgbildung und verschwindet meist im ersten Lebensjahr.",
+      "Milchschorf beginnt meist erst ab dem dritten Monat und kann ein erstes Zeichen von Neurodermitis sein.",
+      "Babyakne heilt nach Wochen von selbst ab."
+    ],
+    "sources": [
+      {
+        "title": "Hautprobleme bei Babys",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/entwicklung/0-12-monate/babys-pflege/hautprobleme/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Was ist eine Neurodermitis?",
+        "organization": "Berufsverband der Kinder- und Jugendärzt*innen (BVKJ)",
+        "url": "https://www.kinderaerzte-im-netz.de/krankheiten/neurodermitis-atopisches-ekzem/was-ist-eine-neurodermitis/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zu Babyakne und zu Bläschen bei Neugeborenen sind gängiges Fachwissen. Eine eigene Quelle fehlt noch."
+  },
+  {
+    "id": "impfung",
+    "category": "care",
+    "title": "Impfung und Impfreaktion",
+    "synonyms": [
+      "Impfen",
+      "Impfreaktion",
+      "Impffieber",
+      "Fieber nach Impfung",
+      "Impfkalender",
+      "STIKO",
+      "geimpft",
+      "geschwollene Einstichstelle",
+      "Sechsfachimpfung",
+      "MMR"
+    ],
+    "keywords": [
+      "Spritze",
+      "Einstichstelle",
+      "Rotavirus",
+      "Meningokokken"
+    ],
+    "summary": "Rötung, leichtes Fieber und Müdigkeit sind normal und nach wenigen Tagen vorbei.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Atemnot, Schwellung im Gesicht, Quaddeln am Körper oder Kreislaufschwäche kurz nach der Impfung.",
+        "Krampfanfall.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Hohes Fieber oder Fieber länger als zwei Tage.",
+        "Schrilles, stundenlanges Schreien.",
+        "Die Einstichstelle wird sehr dick, heiß oder eitert.",
+        {
+          "text": "Nach der Rotavirus-Impfung: starkes Erbrechen, Blut im Stuhl oder Schreien mit angezogenen Beinen.",
+          "maxMonths": 12
+        }
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Viel Nähe und Ruhe, öfter stillen oder zu trinken anbieten.",
+      "Einstichstelle mit einem kühlen, feuchten Tuch kühlen."
+    ],
+    "taboos": [
+      "Schmerz- oder Fiebermittel nicht vorsorglich geben, außer die Praxis empfiehlt es.",
+      "Einstichstelle nicht massieren.",
+      "Kein ASS (Aspirin): Gefahr des lebensbedrohlichen Reye-Syndroms."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Die Reaktionen zeigen, dass die Abwehr arbeitet. Schwere Nebenwirkungen sind selten.",
+      "Nach der Masern-Mumps-Röteln-Impfung können Fieber und Ausschlag erst nach ein bis zwei Wochen auftreten.",
+      "Welche Impfung wann empfohlen ist, steht im Impfkalender der STIKO."
+    ],
+    "sources": [
+      {
+        "title": "Impfungen für Kinder (0–12 Jahre)",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/impfen/fuer-kinder-0-12-jahre/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Sicherheit von Impfungen",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG) – infektionsschutz.de",
+        "url": "https://www.infektionsschutz.de/impfen/wissenswertes-zum-impfen/sicherheit-von-impfungen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Arztbesuch zwingend",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Zeitangabe zur MMR-Impfung, der Hinweis zur Rotavirus-Impfung und der Rat zu Fiebermitteln sind gängiges Fachwissen und noch nicht einzeln verlinkt."
+  },
+  {
+    "id": "schielen-sehen",
+    "category": "care",
+    "title": "Schielen und Sehen",
+    "synonyms": [
+      "schielt",
+      "Schielen",
+      "Silberblick",
+      "sieht schlecht",
+      "Sehschwäche",
+      "Brille",
+      "weiße Pupille"
+    ],
+    "keywords": [
+      "Augen",
+      "Augenarzt",
+      "kurzsichtig"
+    ],
+    "summary": "In den ersten Monaten schielen viele Babys kurz. Ständiges Schielen immer abklären lassen.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Plötzliches Schielen nach einem Sturz oder mit Kopfschmerzen, Erbrechen oder Schläfrigkeit."
+      ],
+      "doctor": [
+        "Ein Auge schielt ständig.",
+        {
+          "text": "Schielen, auch nur zeitweise, nach dem ersten Lebenshalbjahr.",
+          "minMonths": 6
+        },
+        "Weißer statt roter Schimmer in der Pupille auf Blitzfotos: sofort vorstellen.",
+        "Dein Kind schaut Gesichtern nicht nach, hält den Kopf schief oder stolpert auffallend oft."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Viel Zeit im Freien ist gut für die Augen."
+    ],
+    "taboos": [
+      "Nicht abwarten, ob es sich auswächst: Ein Auge kann dauerhaft schwach bleiben."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Neugeborene sehen noch unscharf. Mit einem Jahr erreichen Kinder etwa die halbe Sehschärfe Erwachsener.",
+      "Die Augen werden bei den U-Untersuchungen geprüft."
+    ],
+    "sources": [
+      {
+        "title": "Die Entwicklung des Sehvermögens",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sehvermoegen/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Warnzeichen beim Schielen und die weiße Pupille sind gängiges Fachwissen und stehen nicht in der verlinkten Quelle."
+  },
+  {
+    "id": "laufen-lernen",
+    "category": "care",
+    "title": "Krabbeln, Sitzen und Laufen lernen",
+    "synonyms": [
+      "laufen",
+      "Laufen lernen",
+      "krabbeln",
+      "krabbelt nicht",
+      "läuft noch nicht",
+      "sitzen",
+      "drehen",
+      "robben",
+      "Lauflernhilfe",
+      "Gehfrei",
+      "erste Schritte",
+      "Kinderschuhe"
+    ],
+    "keywords": [
+      "Motorik",
+      "Entwicklung",
+      "Meilenstein",
+      "Physiotherapie"
+    ],
+    "summary": "Die Spanne ist groß: Freies Gehen beginnt zwischen 9 und 18 Monaten.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Plötzliche Lähmung oder Schwäche an Arm oder Bein."
+      ],
+      "doctor": [
+        "Dein Kind sitzt mit 10 Monaten noch nicht frei.",
+        "Es geht mit 20 Monaten noch nicht sicher.",
+        "Es verlernt etwas, das es schon konnte.",
+        "Es benutzt eine Körperseite deutlich weniger oder wirkt sehr schlaff oder steif.",
+        "Es will plötzlich nicht mehr auftreten."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Viel freie Zeit am Boden, barfuß oder mit rutschfesten Socken.",
+      "Wohnung sichern: Treppen, Kanten, Steckdosen, Kabel."
+    ],
+    "taboos": [
+      "Keine Lauflernhilfen („Gehfrei“): Sie helfen nicht und verursachen schwere Unfälle.",
+      "Kind nicht hinsetzen oder an den Händen führen, bevor es das selbst kann."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Manche Kinder krabbeln nie und laufen trotzdem ganz normal.",
+      "Während das Laufen geübt wird, macht die Sprache oft eine Pause.",
+      "Im Zweifel bei der nächsten U-Untersuchung ansprechen."
+    ],
+    "sources": [
+      {
+        "title": "Die Bewegungsentwicklung beim Kind",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/motorische-entwicklung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Warnzeichen Rückschritt, Einseitigkeit und auffällige Muskelspannung sind gängiges Fachwissen und stehen nicht wörtlich in der verlinkten Quelle."
+  },
+  {
+    "id": "sprechen-lernen",
+    "category": "care",
+    "title": "Sprechen lernen und Hören",
+    "synonyms": [
+      "sprechen",
+      "spricht nicht",
+      "redet nicht",
+      "Sprachentwicklung",
+      "erste Worte",
+      "stottern",
+      "stottert",
+      "Late Talker",
+      "hört schlecht",
+      "hört nicht",
+      "zweisprachig"
+    ],
+    "keywords": [
+      "Wortschatz",
+      "Logopädie",
+      "Ohren",
+      "Entwicklung"
+    ],
+    "summary": "Erste Wörter kommen meist zwischen 12 und 18 Monaten, bei manchen Kindern später.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Plötzlicher Sprachverlust, hängender Mundwinkel oder Schwäche einer Körperseite."
+      ],
+      "doctor": [
+        "Dein Kind reagiert nicht auf Geräusche oder seinen Namen.",
+        "Ein Baby hört auf zu brabbeln.",
+        "Mit 2 Jahren spricht es deutlich weniger als andere Kinder.",
+        "Es verliert Wörter, die es schon konnte."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Im Alltag viel erzählen, singen und Bilderbücher anschauen.",
+      "Ausreden lassen und richtig wiederholen statt verbessern."
+    ],
+    "taboos": [
+      "Nicht nachsprechen lassen oder abfragen.",
+      "Bildschirme ersetzen kein Gespräch."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Mit 20 Monaten sind 50 bis 200 gesprochene Wörter üblich.",
+      "Schlechtes Hören, auch nach Mittelohrentzündungen, bremst das Sprechen. Das lässt sich einfach prüfen."
+    ],
+    "sources": [
+      {
+        "title": "Grundzüge der Sprachentwicklung",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/sprachentwicklung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zu Hörproblemen und zum Umgang mit Fehlern sind gängiges Fachwissen und stehen nicht wörtlich in den gelesenen Quellenteilen."
+  },
+  {
+    "id": "trocken-werden",
+    "category": "care",
+    "title": "Trocken werden",
+    "synonyms": [
+      "Töpfchen",
+      "Töpfchentraining",
+      "sauber werden",
+      "windelfrei",
+      "Toilette",
+      "Einnässen",
+      "nässt ein",
+      "Bettnässen",
+      "Windel abgewöhnen"
+    ],
+    "keywords": [
+      "Blase",
+      "Pipi",
+      "Klo",
+      "Entwicklung"
+    ],
+    "summary": "Kommt mit der Reife von selbst, oft im zweiten und dritten Lebensjahr. Druck bremst eher.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        "Dein Kind war länger trocken und nässt plötzlich wieder ein, vor allem mit großem Durst.",
+        "Schmerzen beim Wasserlassen oder Fieber.",
+        "Es hält Stuhl zurück oder hat harten, schmerzhaften Stuhl."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Auf Zeichen achten: Interesse an der Toilette, Ankündigen einer vollen Windel.",
+      "Standfestes Töpfchen oder Toilettensitz mit Hocker, Kleidung, die sich leicht ausziehen lässt.",
+      "Loben und bei Missgeschicken gelassen bleiben."
+    ],
+    "taboos": [
+      "Kein ständiges Hinsetzen, kein Schimpfen und kein Beschämen.",
+      "Abends nicht das Trinken verbieten, das hilft nicht."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Nachts dauert es länger. Bis fünf Jahre ist gelegentliches Bettnässen normal.",
+      "Frühes Training beschleunigt nichts."
+    ],
+    "sources": [
+      {
+        "title": "Trocken- und Sauberwerden",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/trocken-und-sauberwerden/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Hinweis auf großen Durst als Warnzeichen (möglicher Diabetes) ist gängiges Fachwissen und steht nicht in den gelesenen Quellenteilen."
+  },
+  {
+    "id": "trotzphase",
+    "category": "care",
+    "title": "Trotzphase, Wut und Beißen",
+    "synonyms": [
+      "Trotz",
+      "Trotzphase",
+      "Wutanfall",
+      "Autonomiephase",
+      "Trotzanfall",
+      "schlagen",
+      "haut",
+      "beißt andere Kinder",
+      "bockig",
+      "wütend"
+    ],
+    "keywords": [
+      "Gefühle",
+      "Erziehung",
+      "Grenzen",
+      "schreien"
+    ],
+    "summary": "Heftige Gefühle gehören dazu, vor allem im dritten Lebensjahr. Ruhig bleiben hilft am meisten.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind hält im Zorn die Luft an und wird bewusstlos oder krampft."
+      ],
+      "doctor": [
+        "Dein Kind verletzt sich oder andere immer wieder.",
+        "Wutanfälle bestimmen den ganzen Tag, und ihr seid erschöpft.",
+        "Luftanhalten mit blauen Lippen zum ersten Mal."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Dabeibleiben, ruhig sprechen, Gefahren wegräumen.",
+      "Wenige, klare Grenzen, die immer gelten.",
+      "Ablenken oder zwei einfache Möglichkeiten zur Wahl geben.",
+      "Hunger und Müdigkeit vorbeugen."
+    ],
+    "taboos": [
+      "Nicht schlagen, schütteln oder einsperren.",
+      "Keinen Machtkampf beginnen.",
+      "Süßes nicht als Trost oder Belohnung einsetzen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Dein Kind entdeckt den eigenen Willen, kann starke Gefühle aber noch nicht selbst steuern.",
+      "Wo andere verletzt werden, braucht es ruhig und klar eine Grenze.",
+      "Bei Überforderung helfen Praxis, Familienberatung und Frühe Hilfen."
+    ],
+    "sources": [
+      {
+        "title": "Emotionale Entwicklung des Kindes",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/entwicklung/entwicklungsschritte/emotionale-entwicklung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Süßes & Knabbereien für Kinder",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/suesses-knabbereien/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zum Luftanhalten und einzelne Alltagstipps sind gängiges Fachwissen und stehen nicht wörtlich in den verlinkten Quellen."
+  },
+  {
+    "id": "bildschirm",
+    "category": "care",
+    "title": "Fernsehen, Handy und Tablet",
+    "synonyms": [
+      "Fernsehen",
+      "Fernseher",
+      "Handy",
+      "Tablet",
+      "Bildschirmzeit",
+      "YouTube",
+      "Medien",
+      "Smartphone",
+      "Video"
+    ],
+    "keywords": [
+      "Medienkonsum",
+      "Schlaf",
+      "Serie",
+      "Toniebox"
+    ],
+    "summary": "Bis zum dritten Geburtstag am besten gar keine Bildschirme.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Krampfanfall bei flackernden Bildern oder zu anderer Zeit."
+      ],
+      "doctor": [
+        "Dein Kind schläft dauerhaft schlecht, spricht kaum oder reagiert wenig auf dich."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Gemeinsam spielen, vorlesen, singen und nach draußen gehen.",
+      "Beim Essen und in der letzten Stunde vor dem Schlafen alle Bildschirme aus.",
+      "Das eigene Handy öfter weglegen: Kinder machen nach, was sie sehen."
+    ],
+    "taboos": [
+      "Keine Bildschirme zum Beruhigen, Füttern oder Einschlafen.",
+      "Kein Fernseher im Hintergrund oder im Kinderzimmer."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Kleine Kinder lernen mit allen Sinnen, Bildschirme sprechen nur Augen und Ohren an.",
+      "Ein kurzer Videoanruf mit den Großeltern ist etwas anderes als Dauerberieselung."
+    ],
+    "sources": [
+      {
+        "title": "Medienerziehung",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/medien/mediennutzung/medienerziehung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Wie Medien Kindern schaden können",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/medien/mediennutzung/medien-gefahren/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Einschlaftipps",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/schlafen/1-6-jahre/einschlaftipps/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Der Hinweis zu Videoanrufen ist eine übliche Einschätzung und steht nicht in den verlinkten Quellen."
+  },
+  {
+    "id": "isst-schlecht",
+    "category": "care",
+    "title": "Isst schlecht oder will nicht essen",
+    "synonyms": [
+      "isst nichts",
+      "isst nicht",
+      "isst schlecht",
+      "will nicht essen",
+      "kein Appetit",
+      "Appetitlosigkeit",
+      "verweigert Brei",
+      "Brei verweigern",
+      "wählerisch",
+      "isst zu wenig",
+      "spuckt Essen aus"
+    ],
+    "keywords": [
+      "Hunger",
+      "Gewicht",
+      "Mäkeln",
+      "Picky Eater",
+      "mag nicht"
+    ],
+    "summary": "Appetit schwankt stark und ist bei Infekten oft weg. Wichtiger ist, dass dein Kind trinkt.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal.",
+        "Plötzliches Würgen, Speicheln oder Atemnot: Es könnte etwas verschluckt haben."
+      ],
+      "doctor": [
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln.",
+        {
+          "text": "Ein junges Baby lässt mehrere Milchmahlzeiten aus: am selben Tag.",
+          "maxMonths": 6
+        },
+        "Dein Kind nimmt ab oder über längere Zeit nicht zu.",
+        "Zusätzlich Fieber, Erbrechen, Durchfall oder Schmerzen beim Schlucken.",
+        "Es ist auffallend blass, müde oder teilnahmslos."
+      ]
+    },
+    "actions": [
+      "116117",
+      "112"
+    ],
+    "remedies": [
+      "Du bestimmst, was es wann gibt. Dein Kind bestimmt, ob und wie viel es isst.",
+      "Gemeinsam und ohne Ablenkung essen, kleine Portionen anbieten.",
+      "Neues immer wieder ohne Druck auf den Tisch stellen, oft braucht es viele Anläufe.",
+      {
+        "text": "Verweigert dein Baby Brei, ein paar Tage warten und es dann erneut versuchen.",
+        "maxMonths": 12
+      },
+      "Zwischen den Mahlzeiten nur Wasser statt Milch, Saft oder Snacks."
+    ],
+    "taboos": [
+      "Nicht zwingen, überreden oder mit Süßem belohnen.",
+      "Nicht vor dem Fernseher oder Handy füttern.",
+      "Keine Appetitmittel oder Vitamine auf eigene Faust."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Nach dem ersten Geburtstag wachsen Kinder langsamer und brauchen im Verhältnis weniger.",
+      "Zahnen, Infekte und Müdigkeit drücken den Appetit für einige Tage.",
+      "Viel Milch macht satt: Mehr als etwa 300 ml am Tag sind nach dem ersten Geburtstag nicht nötig."
+    ],
+    "sources": [
+      {
+        "title": "Empfehlungen zur Säuglingsernährung",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/saeuglingsernaehrung/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Essen wie die Großen – Familienkost",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/0-12-monate/familienkost/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Handlungsempfehlungen: Ernährungsweise",
+        "organization": "Netzwerk Gesund ins Leben (BZfE)",
+        "url": "https://www.gesund-ins-leben.de/fuer-fachkreise/ernaehrung-und-bewegung-fuer-kleinkinder/handlungsempfehlungen/ernaehrung/ernaehrungsweise/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Süßes & Knabbereien für Kinder",
+        "organization": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+        "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/suesses-knabbereien/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Warnzeichen und der Hinweis zum langsameren Wachstum sind gängiges Fachwissen und stehen nicht wörtlich in den verlinkten Quellen."
+  },
+  {
+    "id": "globuli",
+    "category": "care",
+    "title": "Globuli und Homöopathie",
+    "synonyms": [
+      "Globuli",
+      "Homöopathie",
+      "homöopathisch",
+      "Schüßler-Salze",
+      "Bachblüten",
+      "Osanit"
+    ],
+    "keywords": [
+      "alternativ",
+      "Naturheilkunde",
+      "Placebo",
+      "Zahnungskügelchen"
+    ],
+    "summary": "Eine Wirkung über den Placebo-Effekt hinaus ist nicht belegt. Nie statt einer Behandlung geben.",
+    "emergency": false,
+    "firstSteps": [],
+    "redFlags": {
+      "call112": [
+        "Bei jedem Notfall sofort 112, nicht erst Globuli ausprobieren.",
+        "Kind ist kaum weckbar, benommen oder reagiert nicht normal."
+      ],
+      "doctor": [
+        {
+          "text": "Unter 3 Monaten: schon ab 38 °C sofort ärztlich vorstellen, auch nachts.",
+          "maxMonths": 3
+        },
+        "Beschwerden werden schlimmer oder sind nach zwei bis drei Tagen nicht besser.",
+        "Das Kind trinkt nicht oder hat deutlich weniger nasse Windeln.",
+        "Verdacht auf eine ernste Krankheit wie Lungen-, Mittelohr- oder Harnwegsentzündung."
+      ]
+    },
+    "actions": [
+      "112",
+      "116117"
+    ],
+    "remedies": [
+      "Zuwendung, Ruhe und Zeit helfen bei vielen leichten Beschwerden von selbst."
+    ],
+    "taboos": [
+      "Verordnete Medikamente oder Impfungen nicht durch Homöopathie ersetzen.",
+      "Tropfen können Alkohol enthalten: Zutaten prüfen.",
+      "Keine niedrig verdünnten Mittel aus Giftpflanzen."
+    ],
+    "homeopathy": null,
+    "medical": [
+      "Homöopathische Mittel sind in Deutschland meist nur registriert. Dafür muss keine Wirksamkeit nachgewiesen werden.",
+      "Bei manchen Beschwerden zeigt die App traditionelle Mittel getrennt und eingeklappt an. Das ist keine Empfehlung."
+    ],
+    "sources": [
+      {
+        "title": "Homöopathische Arzneimittel",
+        "organization": "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)",
+        "url": "https://www.bfarm.de/DE/Aktuelles/Themendossiers/Homoeopathische-Arzneimittel/_node.html",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Homeopathic products and practices (englisch)",
+        "organization": "European Academies’ Science Advisory Council (EASAC)",
+        "url": "https://easac.eu/publications/details/homeopathic-products-and-practices",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Hinweise zu Alkohol und niedrigen Verdünnungen sind gängige Arzneimittelsicherheit und stehen nicht wörtlich in den gelesenen Quellenteilen."
   }
 ]

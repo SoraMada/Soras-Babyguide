@@ -66,6 +66,9 @@ export function Sources({ entry }: { entry: Entry }) {
           </li>
         ))}
       </ul>
+      {entry.category === 'food' && entry.memberOf && (
+        <p className="text-soft">Die Quellen gelten für die Gruppe „{entry.memberOf.title}“. Dass „{entry.title}“ dazugehört, haben wir selbst zugeordnet.</p>
+      )}
       {entry.verificationNote && (
         <div className="rounded-xl bg-wait-soft p-4">
           <h3 className="font-semibold text-wait">Noch offen</h3>

@@ -1,12 +1,15 @@
 import { describe, expect, it } from 'vitest'
 import { z } from 'zod'
+import { entries } from '../src/data'
 import foods from '../src/data/foods.json'
+import groups from '../src/data/groups.json'
 import health from '../src/data/health.json'
 import care from '../src/data/care.json'
-import { careSchema, foodSchema, healthSchema, type Entry, type Food, type Health } from '../src/data/schema'
+import { careSchema, foodSchema, groupSchema, healthSchema, type Food, type Health } from '../src/data/schema'
 
 const files = [
   ['foods.json', foods, foodSchema],
+  ['groups.json', groups, groupSchema],
   ['health.json', health, healthSchema],
   ['care.json', care, careSchema],
 ] as const
@@ -18,43 +21,63 @@ describe.each(files)('%s', (_name, data, schema) => {
   })
 })
 
-const all = [...foods, ...health, ...care] as unknown as Entry[]
+// Einschließlich der einzelnen Mitglieder der Lebensmittelgruppen
+const all = entries
+const allFoods = all.filter((e): e is Food => e.category === 'food')
 
 it('hat eindeutige ids', () => {
   const ids = all.map((e) => e.id)
   expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([])
 })
 
-describe.each(all.map((e) => [e.id, e] as const))('%s', (_id, entry) => {
-  it('nennt keine Medikamentendosierungen', () => {
-    expect(JSON.stringify(entry)).not.toMatch(/\d\s*(mg|µg|mcg|I\.?E\.?)\b|\/\s*kg\b|pro Kilogramm/i)
+// Eine Prüfung über alle Einträge: Bei über 600 wäre ein Test pro Eintrag und Regel nur Rauschen.
+const failing = (ok: (e: (typeof all)[number]) => boolean) => all.filter((e) => !ok(e)).map((e) => e.id)
+
+describe('Alle Einträge', () => {
+  it('nennen keine Medikamentendosierungen', () => {
+    expect(failing((e) => !/\d\s*(mg|µg|mcg|I\.?E\.?)\b|\/\s*kg\b|pro Kilogramm/i.test(JSON.stringify(e)))).toEqual([])
   })
 
-  it('erklärt, was bei needsVerification noch offen ist', () => {
-    if (entry.needsVerification) expect(entry.verificationNote).toBeTruthy()
+  it('erklären, was bei needsVerification noch offen ist', () => {
+    expect(failing((e) => !e.needsVerification || !!e.verificationNote)).toEqual([])
   })
 
-  it('verlinkt keine Quelle doppelt', () => {
-    const urls = entry.sources.map((s) => s.url)
-    expect(new Set(urls).size).toBe(urls.length)
+  it('verlinken keine Quelle doppelt', () => {
+    expect(failing((e) => new Set(e.sources.map((s) => s.url)).size === e.sources.length)).toEqual([])
   })
 
-  it('hat keine Quelle mit Prüfdatum in der Zukunft', () => {
+  it('haben keine Quelle mit Prüfdatum in der Zukunft', () => {
     const today = new Date(Date.now() + 864e5).toISOString().slice(0, 10)
-    for (const s of entry.sources) expect(s.lastChecked <= today).toBe(true)
+    expect(failing((e) => e.sources.every((s) => s.lastChecked <= today))).toEqual([])
   })
 
-  it('belegt Homöopathie und die Einordnung dazu getrennt', () => {
-    const types = entry.sources.map((s) => s.evidenceType)
-    expect(types).toContain('evidenzbasiert')
-    const usesHomeopathy = entry.category !== 'food' && entry.homeopathy !== null
-    expect(types.includes('homoeopathie')).toBe(usesHomeopathy)
+  it('belegen Homöopathie und die Einordnung dazu getrennt', () => {
+    expect(
+      failing((e) => {
+        const types = e.sources.map((s) => s.evidenceType)
+        const usesHomeopathy = e.category !== 'food' && e.homeopathy !== null
+        return types.includes('evidenzbasiert') && types.includes('homoeopathie') === usesHomeopathy
+      }),
+    ).toEqual([])
+  })
+
+  it('verweisen nur auf Einträge, die es gibt', () => {
+    const titles = all.map((e) => e.title)
+    const missing = all.flatMap((e) =>
+      [...JSON.stringify(e).matchAll(/(?:Eintrag|siehe(?: auch)?) „([^“]+)“(?: und „([^“]+)“)?/gi)].flatMap((m) =>
+        [m[1], m[2]].filter((t) => t && !titles.some((title) => title.startsWith(t))).map((t) => `${e.id}: ${t}`),
+      ),
+    )
+    expect(missing).toEqual([])
   })
 })
 
 // Sicherheitskritische Aussagen, die nie versehentlich kippen dürfen.
 describe('Sicherheitsregeln', () => {
-  const food = (id: string) => (foods as unknown as Food[]).find((f) => f.id === id)!
+  const food = (id: string) => allFoods.find((f) => f.id === id)!
+  const inGroup = (id: string) => allFoods.filter((f) => f.id === id || f.memberOf?.id === id)
+  const allowed = (list: Food[], bad: string[]) =>
+    list.flatMap((f) => Object.entries(f.ages).filter(([, r]) => bad.includes(r.status)).map(([age]) => `${f.id} ${age}`))
   const topic = (id: string) => ([...health, ...care] as unknown as Health[]).find((h) => h.id === id)!
 
   it('Honig ist vor dem ersten Geburtstag tabu', () => {
@@ -63,7 +86,8 @@ describe('Sicherheitsregeln', () => {
   })
 
   it('vor dem Beikostalter ist nichts freigegeben', () => {
-    for (const f of foods as unknown as Food[]) expect([f.id, f.ages.m0_3.status]).toEqual([f.id, 'avoid'])
+    const milk = inGroup('saeuglingsmilch')
+    expect(allFoods.filter((f) => f.ages.m0_3.status !== 'avoid' && !milk.includes(f)).map((f) => f.id)).toEqual([])
   })
 
   it('Rohmilchkäse und Fencheltee sind in jeder Altersstufe rot', () => {
@@ -72,8 +96,20 @@ describe('Sicherheitsregeln', () => {
   })
 
   it('Verschluckbares ist nie uneingeschränkt grün', () => {
-    for (const id of ['weintrauben', 'nuesse', 'apfel'])
-      for (const r of Object.values(food(id).ages)) expect(r.status).not.toBe('ok')
+    const risky = [...['weintrauben', 'nuesse', 'apfel'].map(food), ...['kleine-fruechte', 'trockenobst', 'samen-kerne', 'wurst'].flatMap(inGroup)]
+    expect(allowed(risky, ['ok'])).toEqual([])
+  })
+
+  it('Giftiges, Rohes, Alkohol, Koffein und Erstickungsgefahr sind in jedem Alter rot', () => {
+    // Gegart, erhitzt oder ohne Koffein gelten eigene Regeln
+    const except = ['speck', 'mayonnaise', 'mehl', 'koffeinfreier-kaffee']
+    const never = ['rohes-fleisch', 'roher-fisch', 'rohes-ei', 'roher-teig', 'obstkerne', 'alkohol', 'koffein', 'bonbons-gruppe', 'suessstoffe', 'algen']
+    expect(allowed(never.flatMap(inGroup).filter((f) => !except.includes(f.id)), ['ok', 'limited'])).toEqual([])
+    expect(except.filter((id) => !food(id))).toEqual([])
+  })
+
+  it('Honig-Regel gilt auch in den Grundregeln', () => {
+    expect(JSON.stringify(food('grundregeln-essen'))).toMatch(/Honig drin\? Vor dem ersten Geburtstag nie/)
   })
 
   it('Honig als Hausmittel erscheint erst ab 12 Monaten', () => {
@@ -85,7 +121,7 @@ describe('Sicherheitsregeln', () => {
   })
 
   it('akute Notfälle bieten keine Homöopathie an', () => {
-    for (const id of ['pseudokrupp', 'verschlucken', 'vergiftung']) {
+    for (const id of ['pseudokrupp', 'verschlucken', 'vergiftung', 'atemnot', 'bewusstlosigkeit', 'krampfanfall', 'hirnhautentzuendung', 'verbrennung', 'ertrinken']) {
       expect(topic(id).homeopathy).toBeNull()
       expect(topic(id).emergency).toBe(true)
     }

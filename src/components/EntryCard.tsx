@@ -30,6 +30,7 @@ function FoodBody({ entry, months }: { entry: Food; months: number }) {
         </p>
         <p className="mt-1">{note}</p>
       </div>
+      {entry.memberOf && <p className="text-sm text-soft">Einschätzung für die Gruppe „{entry.memberOf.title}“</p>}
       <Section title="Zubereitung und Sicherheit">
         <Bullets items={textsFor(entry.preparation, months)} />
       </Section>
@@ -39,6 +40,12 @@ function FoodBody({ entry, months }: { entry: Food; months: number }) {
       <Section title="Natürliche und sanfte Tipps">
         <Bullets items={textsFor(entry.tips, months)} />
       </Section>
+      {entry.members && (
+        <Section title="Gehört dazu">
+          <p>{entry.members.join(', ')}</p>
+          <p className="mt-2 text-sm text-soft">Für einzelne davon gelten andere Regeln. Am besten direkt danach suchen.</p>
+        </Section>
+      )}
     </>
   )
 }

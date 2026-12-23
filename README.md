@@ -5,6 +5,8 @@ Eine sehr schlichte Nachschlage-App für Eltern von Babys und Kleinkindern: Esse
 Die App ersetzt keine ärztliche Beratung. Im Notfall gilt die 112.
 
 - Beim ersten Start fragt sie das Alter des Kindes ab. Es bleibt auf dem Gerät und zählt automatisch weiter.
+- Die Suche kennt über 600 Lebensmittel, Beschwerden und Pflegethemen. Fehlt etwas, zeigt sie Grundregeln, mit denen man es selbst einschätzen kann.
+- **[Android-App herunterladen (APK)](https://github.com/SoraMada/Soras-Babyguide/releases/latest/download/babyguide.apk)**
 - Jeder Eintrag nennt seine Quellen über den Info-Knopf oben rechts in der Karte.
 - Die KI-Einordnung ist freiwillig und braucht einen eigenen Gemini-Key.
 
@@ -38,11 +40,12 @@ Auf dem Handy lässt sich die Seite über das Browser-Menü zum Startbildschirm 
 
 ## Android-App
 
-### Automatisch über GitHub
+### Herunterladen und installieren
 
-1. Unter **Actions** den letzten erfolgreichen Lauf „Android APK“ öffnen.
-2. Unten bei **Artifacts** `babyguide-apk` herunterladen (nur angemeldet möglich) und entpacken.
-3. `babyguide.apk` auf das Handy übertragen, öffnen und die Installation aus dieser Quelle erlauben.
+1. Auf dem Android-Handy [babyguide.apk](https://github.com/SoraMada/Soras-Babyguide/releases/latest/download/babyguide.apk) laden. Derselbe Link steht unten auf der Startseite der Website.
+2. Die Datei öffnen und die Installation aus dieser Quelle erlauben.
+
+Jeder Push auf `main` baut über den Lauf „Android APK“ eine neue Version und veröffentlicht sie unter **Releases**. Für ein eigenes Repository `APK_URL` in `src/App.tsx` und die Links hier anpassen.
 
 Es ist eine Debug-APK zum eigenen Gebrauch, nicht für den Play Store. Ihr Signaturschlüssel liegt im Cache von GitHub Actions und verfällt, wenn etwa eine Woche lang kein Lauf stattfindet. Lässt sich eine neue APK deshalb nicht über die alte installieren, die alte zuerst deinstallieren. Alter, Key und gespeicherte KI-Antworten müssen dann neu eingegeben werden.
 
@@ -64,14 +67,14 @@ Unter Windows heißt der letzte Befehl `.\gradlew.bat assembleDebug`. Die APK li
 2. In der App oben rechts auf das Zahnrad (⚙️) tippen, den Key einfügen und **Speichern** wählen.
 3. Mit **Verbindung testen** prüfen. Ein ganz neuer Key braucht manchmal eine Minute.
 
-Die KI wird nur auf Knopfdruck oder mit Enter im Suchfeld gefragt, nie beim Tippen. Antworten werden auf dem Gerät gespeichert, dieselbe Suche kostet also keinen zweiten Aufruf.
+Die KI wird nie beim Tippen gefragt. Einzelne Begriffe und Sätze, die ein Eintrag schon beantwortet („Darf mein Baby Honig essen?“), erledigt die eigene Suche. Nur bei frei formulierten Sätzen („klingt als wäre Nase zu“) startet Enter eine KI-Anfrage. Sie schlägt dann auch passende geprüfte Einträge vor. Sonst geht es nur über den Knopf. Antworten werden auf dem Gerät gespeichert, dieselbe Suche kostet also keinen zweiten Aufruf.
 
 Das Modell ist frei wählbar. Eine Antwort darf höchstens 550 Tokens lang sein. Modelle, die vor der Antwort lange „nachdenken“, können damit abgeschnittene oder leere Antworten liefern.
 
 ### Vorher lesen
 
 - **Key:** Er liegt unverschlüsselt im Browser-Speicher des Geräts und wird nur an Google gesendet. Er gehört niemals in den Quellcode oder das Repository. Alle Seiten unter derselben Adresse `<name>.github.io` teilen sich diesen Speicher. Veröffentliche dort also nur eigene, vertrauenswürdige Projekte.
-- **Daten:** An Google gehen die Suchanfrage, die Altersgruppe und gegebenenfalls der passende Eintrag. Bitte keine Namen oder persönlichen Angaben eingeben.
+- **Daten:** An Google gehen die Suchanfrage, die Altersgruppe und gegebenenfalls der passende Eintrag oder die Liste der Eintragstitel. Bitte keine Namen oder persönlichen Angaben eingeben.
 - **Bedingungen von Google:** Laut den [Nutzungsbedingungen der Gemini API](https://aistudio.google.com/docs/terms) (Stand 23. Dezember 2026) gilt ein Mindestalter von 18 Jahren, und der Dienst darf nicht für medizinische Beratung genutzt werden. Wer eine App für andere in der EU, der Schweiz oder Großbritannien bereitstellt, darf dafür nur die bezahlten Dienste verwenden. Kläre das, bevor du die App mit KI-Funktion weitergibst.
 
 ## Inhalte

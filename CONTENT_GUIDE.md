@@ -1,6 +1,6 @@
 # Inhalte pflegen
 
-Einträge liegen in `src/data/foods.json`, `health.json` und `care.json`. Das genaue Format steht in `src/data/schema.ts`. `npm test` prüft es und dazu die wichtigsten Sicherheitsregeln.
+Einträge liegen in `src/data/foods.json`, `groups.json`, `health.json` und `care.json`. Das genaue Format steht in `src/data/schema.ts`. `npm test` prüft es und dazu die wichtigsten Sicherheitsregeln.
 
 ## Neuer Eintrag
 
@@ -8,6 +8,18 @@ Einträge liegen in `src/data/foods.json`, `health.json` und `care.json`. Das ge
 2. Quellen **zuerst** öffnen und lesen, dann den Text in eigenen Worten schreiben.
 3. `synonyms` füllen: so, wie müde Eltern tippen („roter Po“, „vom Wickeltisch gefallen“). Tippfehler fängt die Suche selbst ab.
 4. `npm test` und `npm run check:links` ausführen.
+
+## Lebensmittelgruppen
+
+`groups.json` fasst Lebensmittel zusammen, für die dasselbe gilt. Aus jedem Mitglied (`members`) wird in der App ein eigener Eintrag, der alles von der Gruppe erbt. Ein weiteres Lebensmittel braucht deshalb oft nur eine Zeile:
+
+```json
+{ "name": "Semola", "synonyms": ["Hartweizenmehl"], "note": "Italienisch für Grieß oder Mehl aus Hartweizen …" }
+```
+
+Weicht es bei einem Alter ab, dort `ages` angeben, zum Beispiel `{ "m12_23": { "status": "avoid", "note": "…" } }`. Gilt für ein Lebensmittel deutlich mehr als die Gruppe sagt, einen eigenen Eintrag in `foods.json` anlegen.
+
+Die Einträge `grundregeln-essen` und `grundregeln-beschwerden` erscheinen, wenn die Suche nichts findet. Ihre `id` nicht ändern.
 
 ## Quellen
 
