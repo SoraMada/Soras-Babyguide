@@ -3,6 +3,7 @@ import { z } from 'zod'
 import { entries } from '../src/data'
 import foods from '../src/data/foods.json'
 import groups from '../src/data/groups.json'
+import ingredients from '../src/data/ingredients.json'
 import health from '../src/data/health.json'
 import care from '../src/data/care.json'
 import { careSchema, foodSchema, groupSchema, healthSchema, type Food, type Health } from '../src/data/schema'
@@ -10,6 +11,7 @@ import { careSchema, foodSchema, groupSchema, healthSchema, type Food, type Heal
 const files = [
   ['foods.json', foods, foodSchema],
   ['groups.json', groups, groupSchema],
+  ['ingredients.json', ingredients, groupSchema],
   ['health.json', health, healthSchema],
   ['care.json', care, careSchema],
 ] as const
@@ -106,6 +108,12 @@ describe('Sicherheitsregeln', () => {
     const never = ['rohes-fleisch', 'roher-fisch', 'rohes-ei', 'roher-teig', 'obstkerne', 'alkohol', 'koffein', 'bonbons-gruppe', 'suessstoffe', 'algen']
     expect(allowed(never.flatMap(inGroup).filter((f) => !except.includes(f.id)), ['ok', 'limited'])).toEqual([])
     expect(except.filter((id) => !food(id))).toEqual([])
+  })
+
+  it('Künstliche Farbstoffe, Slush-Eis und Konjak sind in jedem Alter rot, Pökelsalz und Konservierungsstoffe fürs Baby', () => {
+    expect(allowed([...inGroup('azofarbstoffe'), food('slush-eis'), food('konjak-e-425')], ['ok', 'limited'])).toEqual([])
+    const baby = ['konservierungsstoffe', 'nitritpoekelsalz-gruppe', 'geschmacksverstaerker', 'phosphate', 'kritische-antioxidationsmittel', 'suessstoffe'].flatMap(inGroup)
+    expect(baby.filter((f) => f.ages.m4_11.status !== 'avoid').map((f) => f.id)).toEqual([])
   })
 
   it('Honig-Regel gilt auch in den Grundregeln', () => {

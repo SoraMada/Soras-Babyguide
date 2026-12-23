@@ -16,7 +16,11 @@ const stem = (w: string) => w.replace(/(en|n|e)$/, (end) => (w.length - end.leng
 /** „kaese“ → „kase“, so wie normalize() auch „Käse“ schreibt */
 const plain = (s: string) => s.replace(/([aou])e/g, '$1')
 
-const words = (s: string) => normalize(s).split(/[^a-z0-9]+/).filter(Boolean)
+/** „E 160 a“, „E-160a(ii)“ und „E160a“ sind dasselbe Wort; allein eingetippt reicht auch „160a“. */
+const joinENumbers = (s: string) => s.replace(/\be[\s-]*(\d{3,4})(?:\s?([a-f])(?![a-z]))?(?:\s?\(?[iv]+\)?(?![a-z]))?/g, 'e$1$2').replace(/^\s*(\d{3,4}[a-f]?)\s*$/, 'e$1')
+const E_NUMBER = /^e\d{3,4}[a-z]*$/
+
+const words = (s: string) => joinENumbers(normalize(s)).split(/[^a-z0-9]+/).filter(Boolean)
 
 // Füllwörter aus ganzen Fragen („darf mein Baby Honig essen“)
 const STOP = new Set(
@@ -54,6 +58,54 @@ function memo(fn: (token: string) => Map<Entry, number>) {
     const known = cache.get(token) ?? fn(token)
     cache.set(token, known)
     return known
+  }
+}
+
+// Beschreiben eine Zutat nur näher („gemahlene Haselnüsse“)
+const MODIFIER =
+  /^(bio|frisch|getrocknet|gemahlen|gerostet|gehackt|gekocht|nativ|extra|raffiniert|jodiert|fein|ganz|entrahmt|fettarm|pasteurisiert|konzentriert|zugesetzt|rein|europaisch)(e|es|er|en|em)?$/
+
+/** Zutaten, die in vielen Zusammensetzungen vorkommen („Meersalz“, „Reissirup“) */
+const ENDINGS: [RegExp, string][] = [
+  [/zucker$/, 'zucker'],
+  [/(sirup|dicksaft|saftkonzentrat)$/, 'zuckerarten'],
+  [/salz$/, 'salz'],
+  [/aroma$/, 'aromen'],
+]
+
+/**
+ * Ordnet eine Zutat von der Packung einem Eintrag zu. Bewusst viel strenger als
+ * die Suche: Lieber kein Treffer als eine geprüfte Bewertung für den falschen Stoff.
+ */
+export function createMatcher(entries: Entry[]) {
+  const names = new Map<string, Entry>()
+  const singular = (p: string) => p.replace(/(?<=\w{4})(en|er|n|e|s)$/, '')
+  // Zutaten zuerst: „Weizenmehl“ im Keks ist nicht der rohe Teig.
+  // Tropfen und Kapseln werden anders bewertet als zugesetztes Eisen im Brei.
+  const other = (e: Entry) => e.category === 'food' && ([e.id, e.memberOf?.id].includes('nahrungsergaenzung') || e.id === 'grundregeln-essen')
+  const ordered = entries.filter((e) => !other(e)).sort((a, b) => +('ingredient' in b) - +('ingredient' in a))
+  for (const entry of ordered)
+    if (entry.category === 'food')
+      for (const name of [entry.title, ...entry.synonyms]) {
+        const all = words(name.replace(/ als (Zutat|Zusatz)$/, ''))
+        const text = all.filter((w) => !E_NUMBER.test(w)).join(' ')
+        for (const key of [...all.filter((w) => E_NUMBER.test(w)), text, singular(text)]) if (key && !names.has(key)) names.set(key, entry)
+      }
+
+  return (ingredient: string): Entry | null => {
+    const number = words(ingredient).find((w) => E_NUMBER.test(w))
+    if (number) return names.get(number) ?? null
+    // „Lecithine (Soja)“: Die Klammer nennt nur die Herkunft.
+    const all = words(ingredient.replace(/\(.*?\)/g, ' '))
+    const core = all.filter((w) => !MODIFIER.test(w))
+    for (const list of [words(ingredient), all, core]) {
+      const p = list.join(' ')
+      const found = names.get(p) ?? names.get(singular(p)) ?? names.get(plain(p))
+      if (found) return found
+    }
+    // Honig zählt überall im Namen, weil er vor dem ersten Geburtstag gefährlich ist.
+    const id = core.some((w) => /honig(?!melon)/.test(w)) ? 'honig' : ENDINGS.find(([pattern]) => pattern.test(core.at(-1) ?? ''))?.[1]
+    return entries.find((e) => e.id === id) ?? null
   }
 }
 
@@ -134,6 +186,11 @@ export function createSearch(entries: Entry[]) {
 
   /** Von genau nach ungenau: Die nächste Stufe läuft nur, wenn die vorige nichts findet. */
   const hits = memo((token) => {
+    // Eine andere Ziffer ist ein anderer Stoff, deshalb hier keine Fehlertoleranz.
+    if (E_NUMBER.test(token)) {
+      const found = direct(token)
+      return found.size ? found : direct(token.replace(/[a-z]+$/, ''))
+    }
     // Tippfehler gehen vor Zerlegen: „Weintraubn“ ist kein Wein.
     for (const step of [() => direct(token), () => direct(plain(token)), () => fuzzy(token), () => compound(token)]) {
       const found = step()
@@ -142,7 +199,11 @@ export function createSearch(entries: Entry[]) {
     return new Map()
   })
 
-  const contentWords = (query: string) => [...new Set(words(query))].filter((t) => !STOP.has(t))
+  const contentWords = (query: string) => {
+    const list = [...new Set(words(query))].filter((t) => !STOP.has(t))
+    // Einzelne Buchstaben („E-Nummern“) würden sonst jeden Wortanfang treffen.
+    return list.some((t) => t.length > 1) ? list.filter((t) => t.length > 1) : list
+  }
 
   function find(query: string): Entry[] {
     const whole = phrase(query)

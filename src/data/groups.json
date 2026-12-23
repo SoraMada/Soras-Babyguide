@@ -6574,7 +6574,10 @@
     "synonyms": [
       "Süßstoff",
       "zuckerfrei",
-      "Zuckerersatz"
+      "Zuckerersatz",
+      "Süßungsmittel",
+      "mit Süßungsmittel",
+      "mit Süßungsmitteln"
     ],
     "keywords": [
       "Light",
@@ -6624,6 +6627,20 @@
         "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/1-6-jahre/trinken-getraenke/",
         "evidenceType": "evidenzbasiert",
         "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Süßigkeiten und Snacks für Kinder",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/suessigkeiten-und-snacks-fuer-kinder-6003",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Süß ohne Zucker: Was ist über Süßungsmittel bekannt?",
+        "organization": "Bundesinstitut für Risikobewertung (BfR)",
+        "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/suessungsmittel-in-lebensmitteln-ausgewaehlte-fragen-und-antworten/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
       }
     ],
     "needsVerification": false,
@@ -6640,29 +6657,117 @@
         "name": "Xylit",
         "synonyms": [
           "Birkenzucker",
-          "Xylitol"
+          "Xylitol",
+          "E 967"
         ]
       },
       {
         "name": "Stevia",
         "synonyms": [
-          "Steviolglycoside"
+          "Steviolglycoside",
+          "E 960",
+          "E 960a",
+          "E 960c",
+          "Steviolglykoside",
+          "Steviaextrakt"
         ]
       },
       {
-        "name": "Erythrit"
+        "name": "Erythrit",
+        "synonyms": [
+          "E 968",
+          "Erythritol"
+        ]
       },
       {
-        "name": "Aspartam"
+        "name": "Aspartam",
+        "synonyms": [
+          "E 951",
+          "enthält eine Phenylalaninquelle",
+          "E 962",
+          "Aspartam-Acesulfam-Salz"
+        ]
       },
       {
-        "name": "Saccharin"
+        "name": "Saccharin",
+        "synonyms": [
+          "E 954",
+          "Saccharin-Natrium"
+        ]
       },
       {
-        "name": "Sorbit"
+        "name": "Sorbit",
+        "synonyms": [
+          "E 420",
+          "Sorbitsirup",
+          "Sorbitol"
+        ]
       },
       {
-        "name": "Sucralose"
+        "name": "Sucralose",
+        "synonyms": [
+          "E 955"
+        ]
+      },
+      {
+        "name": "Acesulfam",
+        "synonyms": [
+          "E 950",
+          "Acesulfam K",
+          "Acesulfam-K"
+        ]
+      },
+      {
+        "name": "Cyclamat",
+        "synonyms": [
+          "E 952",
+          "Natriumcyclamat"
+        ]
+      },
+      {
+        "name": "Maltit",
+        "synonyms": [
+          "E 965",
+          "Maltitsirup",
+          "Maltitol"
+        ]
+      },
+      {
+        "name": "Isomalt",
+        "synonyms": [
+          "E 953"
+        ]
+      },
+      {
+        "name": "Mannit",
+        "synonyms": [
+          "E 421",
+          "Mannitol"
+        ]
+      },
+      {
+        "name": "Lactit",
+        "synonyms": [
+          "E 966",
+          "E 964",
+          "Polyglycitolsirup"
+        ]
+      },
+      {
+        "name": "Thaumatin",
+        "synonyms": [
+          "E 957"
+        ]
+      },
+      {
+        "name": "Neotam",
+        "synonyms": [
+          "E 961",
+          "E 969",
+          "Advantam",
+          "E 959",
+          "Neohesperidin"
+        ]
       }
     ]
   },

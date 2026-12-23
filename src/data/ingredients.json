@@ -1,0 +1,3351 @@
+[
+  {
+    "id": "zusatzstoffe-unkritisch",
+    "category": "food",
+    "title": "Vitamin C, Lecithin und andere unkritische Zusatzstoffe",
+    "synonyms": [
+      "Antioxidationsmittel",
+      "Antioxidans"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Schützen vor Verderb und sind in Grenzen sogar in Babynahrung erlaubt.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      }
+    },
+    "preparation": [
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin.",
+      "Unkritisch heißt nicht gesund: Entscheidend ist, was sonst im Produkt steckt."
+    ],
+    "tolerance": [
+      "Lecithin kann aus Soja oder Ei stammen. Bei einer Allergie steht der Hinweis hervorgehoben auf der Packung."
+    ],
+    "tips": [
+      "Je kürzer die Zutatenliste, desto besser."
+    ],
+    "sources": [
+      {
+        "title": "Antioxidationsmittel – ein wirklich guter Schutz?",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/antioxidationsmittel-ein-wirklich-guter-schutz",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Farbstoffe in Lebensmitteln – das wird uns zu bunt!",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/farbstoffe-lebensmitteln-das-wird-uns-zu-bunt",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Lebensmittel-Kennzeichnung: Was muss drauf stehen?",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/lebensmittelkennzeichnung-was-muss-drauf-stehen-5430",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Ascorbinsäure E 300",
+        "synonyms": [
+          "Vitamin C als Zusatz",
+          "Ascorbinsäure",
+          "E 301",
+          "Natriumascorbat",
+          "E 302",
+          "Calciumascorbat",
+          "L-Ascorbinsäure"
+        ],
+        "note": "Das ist Vitamin C. Es verhindert, dass Lebensmittel braun werden."
+      },
+      {
+        "name": "Ascorbylpalmitat E 304",
+        "synonyms": [
+          "Ascorbinsäureester",
+          "Ascorbylstearat"
+        ],
+        "note": "Eine fettlösliche Form von Vitamin C."
+      },
+      {
+        "name": "Tocopherol E 306",
+        "synonyms": [
+          "Tocopherole",
+          "stark tocopherolhaltige Extrakte",
+          "Vitamin E",
+          "E 307",
+          "Alpha-Tocopherol",
+          "E 308",
+          "E 309"
+        ],
+        "note": "Das ist Vitamin E. Es schützt Öle und Fette vor dem Ranzigwerden."
+      },
+      {
+        "name": "Lecithin E 322",
+        "synonyms": [
+          "Lecithine",
+          "Sojalecithin",
+          "Sonnenblumenlecithin",
+          "Sojalecithine",
+          "Rapslecithin"
+        ],
+        "note": "Natürlicher Emulgator, meist aus Soja, Sonnenblume oder Raps."
+      },
+      {
+        "name": "Calciumcarbonat E 170",
+        "synonyms": [
+          "Kreide",
+          "Calciumkarbonat",
+          "kohlensaurer Kalk"
+        ],
+        "note": "Kalk. Wird auch Beikost zugesetzt."
+      },
+      {
+        "name": "Rosmarinextrakt E 392",
+        "synonyms": [
+          "Extrakt aus Rosmarin"
+        ],
+        "note": "Pflanzlicher Schutz vor dem Ranzigwerden, auch in Bio-Produkten erlaubt.",
+        "ages": {
+          "m4_11": {
+            "status": "limited",
+            "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+          },
+          "m12_23": {
+            "status": "ok",
+            "note": "Unkritisch in üblichen Mengen."
+          },
+          "m24_35": {
+            "status": "ok",
+            "note": "Unkritisch in üblichen Mengen."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "verdickungsmittel",
+    "category": "food",
+    "title": "Verdickungs- und Geliermittel",
+    "synonyms": [
+      "Verdickungsmittel",
+      "Geliermittel",
+      "Stabilisator",
+      "Stabilisatoren",
+      "Bindemittel"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Machen Joghurt, Soßen und Desserts sämig. In größeren Mengen wirken viele abführend.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      }
+    },
+    "preparation": [
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin.",
+      "Viele Verdickungsmittel deuten auf ein stark verarbeitetes Produkt hin."
+    ],
+    "tolerance": [
+      "Größere Mengen können Blähungen und Durchfall machen.",
+      "Einzelne lösen selten Allergien aus. Bei Sojaallergie sind Reaktionen auf Guarkern- und Johannisbrotkernmehl möglich."
+    ],
+    "tips": [
+      "Selbst Gekochtes lässt sich mit Kartoffel oder etwas Stärke binden."
+    ],
+    "sources": [
+      {
+        "title": "Verdickungsmittel: dick im Geschäft",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/verdickungsmittel-dick-im-geschaeft",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Ist Methylcellulose in Lebensmitteln schädlich?",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/ist-methylcellulose-lebensmitteln-schaedlich",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Pektin E 440",
+        "synonyms": [
+          "Pektine",
+          "Apfelpektin",
+          "Amidiertes Pektin",
+          "Fruchtpektin"
+        ],
+        "note": "Geliermittel aus Äpfeln oder Zitrusschalen."
+      },
+      {
+        "name": "Johannisbrotkernmehl E 410",
+        "synonyms": [
+          "Johannisbrotkernmehl",
+          "Carubin",
+          "Carob"
+        ],
+        "note": "Pflanzliches Verdickungsmittel, macht auch Spezialmilch sämig."
+      },
+      {
+        "name": "Guarkernmehl E 412",
+        "synonyms": [
+          "Guarkernmehl",
+          "Guar",
+          "Guaran"
+        ],
+        "note": "Pflanzliches Verdickungsmittel aus der Guarbohne."
+      },
+      {
+        "name": "Xanthan E 415",
+        "synonyms": [
+          "Xanthan",
+          "Xanthangummi"
+        ],
+        "note": "Sehr häufiges Verdickungsmittel, durch Bakterien aus Zucker hergestellt."
+      },
+      {
+        "name": "Agar-Agar E 406",
+        "synonyms": [
+          "Agar"
+        ],
+        "note": "Pflanzlicher Ersatz für Gelatine aus Algen."
+      },
+      {
+        "name": "Alginat E 400",
+        "synonyms": [
+          "Alginsäure",
+          "Natriumalginat",
+          "E 401",
+          "E 402",
+          "E 403",
+          "E 404",
+          "Calciumalginat",
+          "E 405",
+          "Propylenglycolalginat"
+        ],
+        "note": "Verdickungsmittel aus Braunalgen. Viel davon bremst die Aufnahme von Eisen und Calcium."
+      },
+      {
+        "name": "Carrageen E 407",
+        "synonyms": [
+          "Carrageen",
+          "Carragen",
+          "E 407a",
+          "Euchema-Algen"
+        ],
+        "note": "Umstritten, vor allem für Säuglinge und Kinder: Es steht im Verdacht, die Darmschleimhaut zu reizen.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Traganth E 413",
+        "synonyms": [
+          "Tragant"
+        ],
+        "note": "Selten genutzt, kann Allergien auslösen.",
+        "ages": {
+          "m4_11": {
+            "status": "limited",
+            "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Gummi arabicum E 414",
+        "synonyms": [
+          "Gummiarabikum",
+          "Akaziengummi"
+        ],
+        "note": "Pflanzensaft der Akazie, meist in Süßigkeiten."
+      },
+      {
+        "name": "Karayagummi E 416",
+        "synonyms": [
+          "Karaya"
+        ],
+        "note": "Kann in größeren Mengen abführen und die Aufnahme von Mineralstoffen bremsen.",
+        "ages": {
+          "m4_11": {
+            "status": "limited",
+            "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Tarakernmehl E 417",
+        "synonyms": [
+          "Tarakernmehl"
+        ],
+        "note": "Pflanzliches Verdickungsmittel, wirkt in großen Mengen abführend."
+      },
+      {
+        "name": "Gellan E 418",
+        "synonyms": [
+          "Gellan"
+        ],
+        "note": "Verdickungsmittel aus Bakterienkulturen, wirkt in großen Mengen abführend."
+      },
+      {
+        "name": "Konjak E 425",
+        "synonyms": [
+          "Konjakgummi",
+          "Konjakmehl",
+          "Konjac",
+          "Glucomannan",
+          "Shirataki"
+        ],
+        "note": "Quillt stark auf. In Gelee-Süßigkeiten ist es in der EU verboten, weil Kinder daran ersticken können.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Nicht geben: Erstickungsgefahr."
+          },
+          "m12_23": {
+            "status": "avoid",
+            "note": "Nicht geben, vor allem nicht als Gelee: Erstickungsgefahr."
+          },
+          "m24_35": {
+            "status": "avoid",
+            "note": "Nicht geben, vor allem nicht als Gelee: Erstickungsgefahr."
+          }
+        }
+      },
+      {
+        "name": "Cassia-Gummi E 427",
+        "synonyms": [
+          "Cassiagummi",
+          "Sojabohnen-Polyose",
+          "E 426"
+        ],
+        "note": "Pflanzliches Verdickungsmittel."
+      },
+      {
+        "name": "Methylcellulose E 461",
+        "synonyms": [
+          "Methylcellulose",
+          "Cellulose",
+          "E 460",
+          "E 462",
+          "E 463",
+          "Hydroxypropylcellulose",
+          "E 464",
+          "Hydroxypropylmethylcellulose",
+          "E 465"
+        ],
+        "note": "Unverdauliche Pflanzenfaser, eher unbedenklich. Viel davon wirkt abführend."
+      },
+      {
+        "name": "Carboxymethylcellulose E 466",
+        "synonyms": [
+          "Cellulosegummi",
+          "Natriumcarboxymethylcellulose",
+          "E 468",
+          "E 469"
+        ],
+        "note": "Verdickungsmittel aus Pflanzenfasern. Viel davon wirkt abführend.",
+        "ages": {
+          "m4_11": {
+            "status": "limited",
+            "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Modifizierte Stärke E 1422",
+        "synonyms": [
+          "modifizierte Stärke",
+          "E 1404",
+          "E 1410",
+          "E 1412",
+          "E 1413",
+          "E 1414",
+          "E 1420",
+          "E 1440",
+          "E 1442",
+          "E 1450",
+          "E 1451",
+          "oxidierte Stärke"
+        ],
+        "note": "Chemisch veränderte Stärke, einer der häufigsten Zusatzstoffe. Lässt den Blutzucker steigen.",
+        "ages": {
+          "m4_11": {
+            "status": "limited",
+            "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "emulgatoren",
+    "category": "food",
+    "title": "Emulgatoren",
+    "synonyms": [
+      "Emulgator"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Verbinden Fett und Wasser. Typisch für Fertiggebäck, Eis und Margarine.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Ab und zu in Ordnung, aber nicht täglich."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Ab und zu in Ordnung, aber nicht täglich."
+      }
+    },
+    "preparation": [
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin.",
+      "Emulgatoren stecken vor allem in stark verarbeiteten Produkten. In Bio-Lebensmitteln sind die hier genannten nicht erlaubt."
+    ],
+    "tolerance": [
+      "Empfindliche Menschen bekommen davon Bauchweh oder Durchfall.",
+      "Einige stehen im Verdacht, die Darmflora zu verändern. Dazu wird noch geforscht."
+    ],
+    "tips": [
+      "Brot vom Bäcker, Naturjoghurt und selbst Gebackenes kommen meist ohne aus."
+    ],
+    "sources": [
+      {
+        "title": "Emulgatoren – nicht immer eine gute Verbindung!",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/emulgatoren-nicht-immer-eine-gute-verbindung",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Mono- und Diglyceride E 471",
+        "synonyms": [
+          "Mono- und Diglyceride von Speisefettsäuren",
+          "Monoglyceride",
+          "Diglyceride",
+          "Speisefettsäuren"
+        ],
+        "note": "Der häufigste Emulgator, zum Beispiel in Brot, Eis und Margarine."
+      },
+      {
+        "name": "Verestertes Mono- und Diglycerid E 472",
+        "synonyms": [
+          "E 472a",
+          "E 472b",
+          "E 472c",
+          "E 472d",
+          "E 472e",
+          "E 472f",
+          "Citronensäureester",
+          "Milchsäureester",
+          "Mono- und Diacetylweinsäureester",
+          "DATEM"
+        ],
+        "note": "Emulgator in Backwaren und Fertigprodukten, aus E 471 hergestellt."
+      },
+      {
+        "name": "Polysorbat 80 E 433",
+        "synonyms": [
+          "Polysorbat",
+          "Polysorbate",
+          "E 432",
+          "E 434",
+          "E 435",
+          "E 436",
+          "Polysorbat 20",
+          "Polysorbat 60"
+        ],
+        "note": "Kritisch gesehen: In Tierversuchen förderte er Darmentzündungen. Eine kleine Kugel Eis kann bei Kindern schon zu viel sein.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m24_35": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          }
+        }
+      },
+      {
+        "name": "Ammoniumphosphatide E 442",
+        "synonyms": [
+          "Ammoniumsalze von Phosphatidsäuren"
+        ],
+        "note": "Emulgator in Schokolade. Zählt zu den Phosphaten."
+      },
+      {
+        "name": "Zuckerester E 473",
+        "synonyms": [
+          "Zuckerester von Speisefettsäuren",
+          "E 474",
+          "Zuckerglyceride"
+        ],
+        "note": "Emulgator, der in großen Mengen abführend wirkt."
+      },
+      {
+        "name": "Polyglycerinester E 475",
+        "synonyms": [
+          "Polyglycerinester von Speisefettsäuren"
+        ],
+        "note": "Emulgator, der in großen Mengen abführend wirkt."
+      },
+      {
+        "name": "Polyglycerin-Polyricinoleat E 476",
+        "synonyms": [
+          "PGPR"
+        ],
+        "note": "Macht Schokolade dünnflüssiger, damit weniger Kakaobutter nötig ist."
+      },
+      {
+        "name": "Propylenglycolester E 477",
+        "synonyms": [
+          "Propylenglycolester von Speisefettsäuren"
+        ],
+        "note": "Emulgator in Backwaren und Desserts."
+      },
+      {
+        "name": "Thermooxidiertes Sojaöl E 479b",
+        "synonyms": [
+          "Thermooxidiertes Sojaöl"
+        ],
+        "note": "Stark erhitztes Sojaöl. Kann allergische Reaktionen auslösen.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m24_35": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          }
+        }
+      },
+      {
+        "name": "Stearoyllactylat E 481",
+        "synonyms": [
+          "Natriumstearoyl-2-lactylat",
+          "E 482",
+          "Calciumstearoyl-2-lactylat"
+        ],
+        "note": "Emulgator, vor allem in Toast und weichen Backwaren."
+      },
+      {
+        "name": "Sorbitanstearat E 491",
+        "synonyms": [
+          "Sorbitanmonostearat",
+          "E 492",
+          "Sorbitantristearat",
+          "E 493",
+          "E 494",
+          "E 495"
+        ],
+        "note": "Emulgator in Backwaren, Schokolade und Trockenhefe."
+      },
+      {
+        "name": "Salze von Speisefettsäuren E 470a",
+        "synonyms": [
+          "Salze der Speisefettsäuren",
+          "E 470b",
+          "Magnesiumstearat",
+          "Magnesiumsalze von Speisefettsäuren",
+          "E 570",
+          "Fettsäuren",
+          "Stearinsäure"
+        ],
+        "note": "Kommen ähnlich auch in natürlichen Fetten vor."
+      }
+    ]
+  },
+  {
+    "id": "phosphate",
+    "category": "food",
+    "title": "Phosphate",
+    "synonyms": [
+      "Phosphat",
+      "Schmelzsalz",
+      "Schmelzsalze",
+      "mit Phosphat"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "In Schmelzkäse, Wurst und Cola. Kleine Kinder nehmen davon leicht zu viel auf.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Für Babys Produkte ohne zugesetztes Phosphat wählen."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Nur selten: Kleinkinder erreichen die sichere Tagesmenge oft schon mit normalem Essen."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Nur selten: Kleinkinder erreichen die sichere Tagesmenge oft schon mit normalem Essen."
+      }
+    },
+    "preparation": [
+      "Typische Quellen meiden: Schmelzkäse, Brühwurst, Cola und Fertiggerichte.",
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin."
+    ],
+    "tolerance": [
+      "Bei Nierenerkrankungen Phosphate nur nach ärztlicher Rücksprache.",
+      "Phosphor ist auch ein lebenswichtiger Nährstoff. Es geht um das Zuviel durch Zusätze."
+    ],
+    "tips": [
+      "Schnittkäse statt Schmelzkäse, selbst Gekochtes statt Fertiggericht."
+    ],
+    "sources": [
+      {
+        "title": "EFSA issues new advice on phosphates (englisch)",
+        "organization": "Europäische Behörde für Lebensmittelsicherheit (EFSA)",
+        "url": "https://www.efsa.europa.eu/en/press/news/190612",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Emulgatoren – nicht immer eine gute Verbindung!",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/emulgatoren-nicht-immer-eine-gute-verbindung",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Säuerungsmittel und Säureregulatoren – macht sauer lustig?",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/saeuerungsmittel-saeureregulatoren-macht-sauer-lustig",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Phosphorsäure E 338",
+        "synonyms": [
+          "Phosphorsäure",
+          "Orthophosphorsäure"
+        ],
+        "note": "Säuerungsmittel, vor allem in Cola."
+      },
+      {
+        "name": "Natriumphosphat E 339",
+        "synonyms": [
+          "Natriumphosphate",
+          "Dinatriumphosphat",
+          "Trinatriumphosphat"
+        ],
+        "note": "Säureregulator in Käse- und Fleischprodukten."
+      },
+      {
+        "name": "Kaliumphosphat E 340",
+        "synonyms": [
+          "Kaliumphosphate",
+          "Dikaliumphosphat"
+        ],
+        "note": "Säureregulator, zum Beispiel in Pflanzendrinks und Kaffeeweißer."
+      },
+      {
+        "name": "Calciumphosphat E 341",
+        "synonyms": [
+          "Calciumphosphate",
+          "Tricalciumphosphat",
+          "Dicalciumphosphat",
+          "Monocalciumphosphat"
+        ],
+        "note": "Wird als Trennmittel, Backtriebmittel oder Calciumquelle zugesetzt."
+      },
+      {
+        "name": "Magnesiumphosphat E 343",
+        "synonyms": [
+          "Magnesiumphosphate"
+        ],
+        "note": "Säureregulator und Trennmittel."
+      },
+      {
+        "name": "Diphosphat E 450",
+        "synonyms": [
+          "Diphosphate",
+          "Dinatriumdiphosphat",
+          "Natriumpyrophosphat"
+        ],
+        "note": "In Backpulver, Kartoffelprodukten und Wurst."
+      },
+      {
+        "name": "Triphosphat E 451",
+        "synonyms": [
+          "Triphosphate",
+          "Pentanatriumtriphosphat"
+        ],
+        "note": "In Fleisch- und Fischprodukten."
+      },
+      {
+        "name": "Polyphosphat E 452",
+        "synonyms": [
+          "Polyphosphate",
+          "Natriumpolyphosphat"
+        ],
+        "note": "Schmelzsalz, vor allem in Schmelzkäse."
+      }
+    ]
+  },
+  {
+    "id": "saeuerungsmittel",
+    "category": "food",
+    "title": "Säuerungsmittel und Säureregulatoren",
+    "synonyms": [
+      "Säuerungsmittel",
+      "Säureregulator",
+      "Säureregulatoren",
+      "Genusssäure"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Machen Lebensmittel sauer und haltbar. Gelegentlich unbedenklich, aber schlecht für die Zähne.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      }
+    },
+    "preparation": [
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin.",
+      "Saure Getränke nicht zum Dauernuckeln geben."
+    ],
+    "tolerance": [
+      "Säure greift den Zahnschmelz an, vor allem in Getränken und sauren Süßigkeiten.",
+      "Größere Mengen können bei einigen Stoffen Durchfall auslösen."
+    ],
+    "tips": [
+      "Wasser statt saurer Limo oder Eistee."
+    ],
+    "sources": [
+      {
+        "title": "Säuerungsmittel und Säureregulatoren – macht sauer lustig?",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/saeuerungsmittel-saeureregulatoren-macht-sauer-lustig",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Citronensäure E 330",
+        "synonyms": [
+          "Zitronensäure",
+          "Citronensäure",
+          "E 331",
+          "Natriumcitrat",
+          "Natriumcitrate",
+          "E 332",
+          "Kaliumcitrat",
+          "E 333",
+          "Calciumcitrat",
+          "E 380"
+        ],
+        "note": "Sehr häufig. Die Säure greift den Zahnschmelz an, vor allem in Getränken und sauren Süßigkeiten.",
+        "ages": {
+          "m4_11": {
+            "status": "limited",
+            "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "In kleinen Mengen in Ordnung. Saure Getränke und Süßigkeiten schaden den Zähnen."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "In kleinen Mengen in Ordnung. Saure Getränke und Süßigkeiten schaden den Zähnen."
+          }
+        }
+      },
+      {
+        "name": "Milchsäure E 270",
+        "synonyms": [
+          "Milchsäure",
+          "L-Milchsäure"
+        ],
+        "note": "Natürliche Säure. In Säuglingsnahrung ist nur die rechtsdrehende Form erlaubt."
+      },
+      {
+        "name": "Natriumlactat E 325",
+        "synonyms": [
+          "Natriumlaktat",
+          "Lactat",
+          "E 326",
+          "Kaliumlactat",
+          "E 327",
+          "Calciumlactat"
+        ],
+        "note": "Salz der Milchsäure. In Nahrung für Säuglinge und Kleinkinder nicht zugelassen.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Für Babys nicht geeignet: In Säuglingsnahrung nicht zugelassen."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Essigsäure E 260",
+        "synonyms": [
+          "Essigsäure",
+          "E 261",
+          "Kaliumacetat",
+          "E 262",
+          "Natriumacetat",
+          "Natriumdiacetat",
+          "E 263",
+          "Calciumacetat"
+        ],
+        "note": "Wie in Essig. In üblichen Mengen unbedenklich, in Säuglingsnahrung verboten.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Für Babys nicht geeignet: In Säuglingsnahrung verboten."
+          },
+          "m12_23": {
+            "status": "ok",
+            "note": "Unkritisch in üblichen Mengen."
+          },
+          "m24_35": {
+            "status": "ok",
+            "note": "Unkritisch in üblichen Mengen."
+          }
+        }
+      },
+      {
+        "name": "Äpfelsäure E 296",
+        "synonyms": [
+          "Apfelsäure",
+          "E 350",
+          "Natriummalat",
+          "E 351",
+          "Kaliummalat",
+          "E 352",
+          "Calciummalat"
+        ],
+        "note": "Säure, die auch in unreifen Äpfeln steckt."
+      },
+      {
+        "name": "Weinsäure E 334",
+        "synonyms": [
+          "Weinsäure",
+          "E 335",
+          "Natriumtartrat",
+          "E 336",
+          "Kaliumtartrat",
+          "Weinstein",
+          "E 337",
+          "E 354",
+          "Calciumtartrat"
+        ],
+        "note": "Säure aus Weintrauben. Kinder erreichen mit Knabberzeug leicht die Tagesmenge.",
+        "ages": {
+          "m4_11": {
+            "status": "limited",
+            "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Fumarsäure E 297",
+        "synonyms": [
+          "Fumarsäure"
+        ],
+        "note": "In Puddingpulver und Süßwaren. Kinder erreichen schon mit einem kleinen Dessert die Tagesmenge.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Adipinsäure E 355",
+        "synonyms": [
+          "E 356",
+          "Natriumadipat",
+          "E 357",
+          "Kaliumadipat",
+          "E 363",
+          "Bernsteinsäure"
+        ],
+        "note": "Säuerungsmittel in Backwaren und Desserts.",
+        "ages": {
+          "m4_11": {
+            "status": "limited",
+            "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Gluconsäure E 574",
+        "synonyms": [
+          "Glucono-delta-Lacton",
+          "E 575",
+          "Natriumgluconat",
+          "E 576",
+          "E 577",
+          "E 578"
+        ],
+        "note": "Natürliche Säure aus Honig und Früchten. Viel davon wirkt abführend."
+      },
+      {
+        "name": "Kohlensäure E 290",
+        "synonyms": [
+          "Kohlendioxid",
+          "mit Kohlensäure versetzt"
+        ],
+        "note": "Das Prickeln im Sprudel, auch als Schutzgas in Packungen."
+      },
+      {
+        "name": "Natriumhydroxid E 524",
+        "synonyms": [
+          "Natronlauge",
+          "E 525",
+          "Kaliumhydroxid",
+          "E 526",
+          "Calciumhydroxid",
+          "E 527",
+          "E 528",
+          "E 529",
+          "Calciumoxid",
+          "E 530",
+          "Magnesiumoxid"
+        ],
+        "note": "Regelt den Säuregrad, zum Beispiel bei Laugengebäck."
+      },
+      {
+        "name": "Salzsäure E 507",
+        "synonyms": [
+          "E 513",
+          "Schwefelsäure",
+          "E 514",
+          "Natriumsulfat",
+          "E 515",
+          "Kaliumsulfat",
+          "E 516",
+          "Calciumsulfat",
+          "Gips"
+        ],
+        "note": "Regelt den Säuregrad in winzigen Mengen."
+      }
+    ]
+  },
+  {
+    "id": "backtriebmittel",
+    "category": "food",
+    "title": "Backtriebmittel und Hefe",
+    "synonyms": [
+      "Backtriebmittel",
+      "Backpulver"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Lassen Teig aufgehen. Gebacken unkritisch.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      }
+    },
+    "preparation": [
+      "Backpulver und Natron nie pur naschen lassen.",
+      "Backpulver enthält oft Phosphate, siehe Eintrag „Phosphate“."
+    ],
+    "tolerance": [
+      "Manche Backpulver enthalten Weizenstärke. Das ist bei Zöliakie wichtig."
+    ],
+    "tips": [
+      "Weinsteinbackpulver kommt ohne Phosphate aus."
+    ],
+    "sources": [
+      {
+        "title": "Zusatzstoffe in Lebensmitteln erkennen und einordnen",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/ernaehrung-fuer-seniorinnen/zusatzstoffe-in-lebensmitteln-erkennen-und-einordnen-48872",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Emulgatoren – nicht immer eine gute Verbindung!",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/emulgatoren-nicht-immer-eine-gute-verbindung",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Zu Backtriebmitteln nennt die Verbraucherzentrale nur die Nummernbereiche und die Phosphate, keine eigene Bewertung für Kinder. Die Einstufung ist unsere vorsichtige Einschätzung.",
+    "members": [
+      {
+        "name": "Natron E 500",
+        "synonyms": [
+          "Natriumcarbonat",
+          "Natriumcarbonate",
+          "Natriumhydrogencarbonat",
+          "Speisenatron",
+          "Soda"
+        ],
+        "note": "Lässt Teig aufgehen."
+      },
+      {
+        "name": "Kaliumcarbonat E 501",
+        "synonyms": [
+          "Pottasche",
+          "Kaliumcarbonate",
+          "E 504",
+          "Magnesiumcarbonat"
+        ],
+        "note": "Backtriebmittel, zum Beispiel für Lebkuchen."
+      },
+      {
+        "name": "Hirschhornsalz E 503",
+        "synonyms": [
+          "Ammoniumcarbonat",
+          "Ammoniumcarbonate",
+          "Ammoniumhydrogencarbonat"
+        ],
+        "note": "Backtriebmittel für flaches Gebäck wie Kekse."
+      },
+      {
+        "name": "Backhefe",
+        "synonyms": [
+          "Hefe",
+          "Trockenhefe",
+          "Sauerteig",
+          "Natursauerteig"
+        ],
+        "note": "Natürliches Triebmittel für Brot und Hefeteig."
+      }
+    ]
+  },
+  {
+    "id": "trennmittel",
+    "category": "food",
+    "title": "Trennmittel und Überzugsmittel",
+    "synonyms": [
+      "Trennmittel",
+      "Rieselhilfe",
+      "Überzugsmittel",
+      "gewachst"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Verhindern Klumpen und lassen Obst und Süßes glänzen.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      }
+    },
+    "preparation": [
+      "Gewachstes Obst heiß abwaschen oder schälen.",
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin."
+    ],
+    "tolerance": [
+      "Trennmittel in Nanogröße (E 551 bis E 555) stehen im Verdacht, Zellen zu schädigen. Dazu fehlen noch Daten."
+    ],
+    "tips": [
+      "Käse am Stück statt gerieben kaufen, dann ist kein Trennmittel drin."
+    ],
+    "sources": [
+      {
+        "title": "Trennmittel: untrennbar von Lebensmitteln?",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/trennmittel-untrennbar-von-lebensmitteln",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Siliciumdioxid E 551",
+        "synonyms": [
+          "Siliziumdioxid",
+          "Kieselsäure",
+          "E 552",
+          "Calciumsilicat",
+          "E 553a",
+          "E 553b",
+          "Talkum",
+          "E 554",
+          "Natriumaluminiumsilicat",
+          "E 555"
+        ],
+        "note": "Rieselhilfe in Salz, Tütensuppen und geriebenem Käse. Als Nanopartikel umstritten.",
+        "ages": {
+          "m4_11": {
+            "status": "limited",
+            "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Bienenwachs E 901",
+        "synonyms": [
+          "Bienenwachs"
+        ],
+        "note": "Glanzmittel auf Süßigkeiten und Obst."
+      },
+      {
+        "name": "Carnaubawachs E 903",
+        "synonyms": [
+          "Carnaubawachs",
+          "E 902",
+          "Candelillawachs"
+        ],
+        "note": "Pflanzliches Wachs auf Gummibärchen, Schokolinsen und Obst."
+      },
+      {
+        "name": "Schellack E 904",
+        "synonyms": [
+          "Schellack"
+        ],
+        "note": "Glanzmittel aus Ausscheidungen von Schildläusen."
+      },
+      {
+        "name": "Natriumferrocyanid E 535",
+        "synonyms": [
+          "E 536",
+          "Kaliumferrocyanid",
+          "E 538",
+          "Calciumferrocyanid"
+        ],
+        "note": "Rieselhilfe im Kochsalz. Die sichere Menge wird praktisch nie erreicht."
+      },
+      {
+        "name": "Stärkealuminiumoctenylsuccinat E 1452",
+        "synonyms": [
+          "SAOS"
+        ],
+        "note": "Enthält Aluminium und steckt vor allem in Nahrungsergänzungsmitteln.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "konservierungsstoffe",
+    "category": "food",
+    "title": "Konservierungsstoffe",
+    "synonyms": [
+      "Konservierungsstoff",
+      "Konservierungsmittel",
+      "konserviert"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Machen Fertigprodukte haltbar. Für kleine Kinder möglichst meiden.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Für Babys Produkte ohne Konservierungsstoffe wählen."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Ab und zu in Ordnung, aber nicht täglich."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Ab und zu in Ordnung, aber nicht täglich."
+      }
+    },
+    "preparation": [
+      "Wenn es ein Fertigprodukt sein muss, eines ohne Konservierungsstoffe nehmen.",
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin."
+    ],
+    "tolerance": [
+      "Bei empfindlichen Kindern sind Hautreaktionen, Durchfall oder Asthma möglich.",
+      "Atemnot nach dem Essen: sofort 112."
+    ],
+    "tips": [
+      "Tiefgekühltes Gemüse ist ohne Konservierungsstoffe lange haltbar."
+    ],
+    "sources": [
+      {
+        "title": "Konservierungsstoffe – Haltbarmacher oder Krankmacher?",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/konservierungsstoffe-haltbarmacher-krankmacher",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Zusatzstoffe in Lebensmitteln erkennen und einordnen",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/ernaehrung-fuer-seniorinnen/zusatzstoffe-in-lebensmitteln-erkennen-und-einordnen-48872",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Sorbinsäure E 200",
+        "synonyms": [
+          "Sorbinsäure",
+          "E 202",
+          "Kaliumsorbat",
+          "Sorbat"
+        ],
+        "note": "In Schnittbrot, Käse und Soßen. Ein Kind erreicht die Tagesmenge schon mit etwas Schmelzkäse."
+      },
+      {
+        "name": "Natriumbenzoat E 211",
+        "synonyms": [
+          "Benzoesäure",
+          "E 210",
+          "Benzoat",
+          "E 212",
+          "Kaliumbenzoat",
+          "E 213",
+          "Calciumbenzoat"
+        ],
+        "note": "In Limo und Soßen. Kann Unruhe bei Kindern verstärken und Allergien auslösen.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m24_35": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          }
+        }
+      },
+      {
+        "name": "PHB-Ester E 214",
+        "synonyms": [
+          "E 215",
+          "E 218",
+          "E 219",
+          "Parabene",
+          "Methylparaben"
+        ],
+        "note": "Mit Benzoesäure verwandt, kann allergische Reaktionen auslösen.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m24_35": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          }
+        }
+      },
+      {
+        "name": "Schwefeldioxid E 220",
+        "synonyms": [
+          "Schwefeldioxid",
+          "Sulfit",
+          "Sulfite",
+          "geschwefelt",
+          "E 221",
+          "Natriumsulfit",
+          "E 222",
+          "E 223",
+          "Natriummetabisulfit",
+          "E 224",
+          "Kaliummetabisulfit",
+          "E 226",
+          "E 227",
+          "E 228"
+        ],
+        "note": "In Trockenobst und Kartoffelprodukten. Kann bei Asthma einen Anfall auslösen."
+      },
+      {
+        "name": "Nisin E 234",
+        "synonyms": [
+          "Nisin",
+          "E 235",
+          "Natamycin"
+        ],
+        "note": "Hemmt Keime in Käse und Desserts."
+      },
+      {
+        "name": "Hexamethylentetramin E 239",
+        "synonyms": [
+          "E 242",
+          "Dimethyldicarbonat",
+          "E 243",
+          "Ethyllaurylarginat"
+        ],
+        "note": "Selten genutzter Konservierungsstoff."
+      },
+      {
+        "name": "Calciumpropionat E 282",
+        "synonyms": [
+          "Propionsäure",
+          "E 280",
+          "E 281",
+          "Natriumpropionat",
+          "E 283",
+          "Kaliumpropionat"
+        ],
+        "note": "In abgepacktem Brot. War in Deutschland zeitweise verboten."
+      },
+      {
+        "name": "Borsäure E 284",
+        "synonyms": [
+          "E 285",
+          "Borax",
+          "Natriumtetraborat"
+        ],
+        "note": "Wird nur in echtem Kaviar verwendet. Vom Verzehr wird abgeraten.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m24_35": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          }
+        }
+      },
+      {
+        "name": "Lysozym E 1105",
+        "synonyms": [
+          "Lysozym"
+        ],
+        "note": "Konservierungsstoff aus Hühnerei, meist in Käse. Bei Eiallergie meiden."
+      }
+    ]
+  },
+  {
+    "id": "nitritpoekelsalz-gruppe",
+    "category": "food",
+    "title": "Nitritpökelsalz und Nitrat",
+    "synonyms": [
+      "Pökelsalz",
+      "gepökelt",
+      "mit Nitritpökelsalz",
+      "mit Nitrat"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "In den meisten Wurstwaren. Für Babys ungeeignet, später nur selten.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Nicht geben: Nitrit kann bei Babys den Sauerstofftransport im Blut hemmen."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Nur selten und nur wenig."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Nur selten und nur wenig."
+      }
+    },
+    "preparation": [
+      "Gepökeltes nie braten oder grillen: Dabei entstehen krebserregende Nitrosamine.",
+      "„Mit Gemüseextrakt umgerötet“ bedeutet: Auch hier ist Nitrit im Spiel."
+    ],
+    "tolerance": [
+      "Blaugraue Haut oder Lippen: sofort 112."
+    ],
+    "tips": [
+      "Als Brotbelag lieber Frischkäse oder Gemüseaufstrich."
+    ],
+    "sources": [
+      {
+        "title": "Konservierungsstoffe – Haltbarmacher oder Krankmacher?",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/konservierungsstoffe-haltbarmacher-krankmacher",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Was sind Nitrosamine und wie kann ich sie meiden?",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/schadstoffe-lebensmitteln/was-sind-nitrosamine-wie-kann-ich-sie-meiden",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Nitritpökelsalz E 250",
+        "synonyms": [
+          "Nitritpökelsalz",
+          "Natriumnitrit",
+          "E 249",
+          "Kaliumnitrit",
+          "Nitrit"
+        ],
+        "note": "Hält Wurst rosa und haltbar. Daraus können krebserregende Nitrosamine entstehen."
+      },
+      {
+        "name": "Kaliumnitrat E 252",
+        "synonyms": [
+          "Salpeter",
+          "E 251",
+          "Natriumnitrat",
+          "Nitrat"
+        ],
+        "note": "Wandelt sich teilweise in Nitrit um. In Rohwurst, Schinken und manchem Käse."
+      }
+    ]
+  },
+  {
+    "id": "kritische-antioxidationsmittel",
+    "category": "food",
+    "title": "BHA, BHT und andere kritische Antioxidationsmittel",
+    "synonyms": [
+      "künstliche Antioxidationsmittel"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Halten Fett in Knabberzeug und Kaugummi haltbar. In Nahrung für Babys meist verboten.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Besser ein Produkt ohne diese Zutat wählen."
+      },
+      "m12_23": {
+        "status": "avoid",
+        "note": "Besser ein Produkt ohne diese Zutat wählen."
+      },
+      "m24_35": {
+        "status": "avoid",
+        "note": "Besser ein Produkt ohne diese Zutat wählen."
+      }
+    },
+    "preparation": [
+      "Vor allem in Kaugummi, Knabberzeug, Trockensuppen und Backmischungen zu finden.",
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin."
+    ],
+    "tolerance": [
+      "Sie stehen im Verdacht, Allergien auszulösen.",
+      "Große Mengen können den Sauerstofftransport im Blut stören, was vor allem für Säuglinge gefährlich ist."
+    ],
+    "tips": [
+      "Nüsse und Öle frisch kaufen und kühl lagern statt lange haltbarer Knabbereien."
+    ],
+    "sources": [
+      {
+        "title": "Antioxidationsmittel – ein wirklich guter Schutz?",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/antioxidationsmittel-ein-wirklich-guter-schutz",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Butylhydroxyanisol E 320",
+        "synonyms": [
+          "BHA"
+        ],
+        "note": "In Nahrung für Säuglinge und Kinder verboten, steht unter Allergieverdacht."
+      },
+      {
+        "name": "Butylhydroxytoluol E 321",
+        "synonyms": [
+          "BHT"
+        ],
+        "note": "In Nahrung für Säuglinge und Kinder verboten, steht unter Allergieverdacht."
+      },
+      {
+        "name": "Propylgallat E 310",
+        "synonyms": [
+          "Gallate",
+          "Gallat"
+        ],
+        "note": "In Nahrung für Säuglinge und Kinder verboten."
+      },
+      {
+        "name": "Butylhydrochinon E 319",
+        "synonyms": [
+          "TBHQ",
+          "tertiär-Butylhydrochinon"
+        ],
+        "note": "Kann allergische Reaktionen auslösen."
+      },
+      {
+        "name": "Isoascorbinsäure E 315",
+        "synonyms": [
+          "E 316",
+          "Natriumisoascorbat"
+        ],
+        "note": "In Wurst und Fischkonserven. Kinder erreichen schnell die Tagesmenge.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Calcium-dinatrium-EDTA E 385",
+        "synonyms": [
+          "EDTA",
+          "E 512",
+          "Zinn-II-Chlorid"
+        ],
+        "note": "In Dosen- und Glaskonserven. Zu Kindern gibt es in unseren Quellen keine eigene Aussage.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "azofarbstoffe",
+    "category": "food",
+    "title": "Azofarbstoffe und andere künstliche Farbstoffe",
+    "synonyms": [
+      "Azofarbstoff",
+      "künstliche Farbstoffe",
+      "Lebensmittelfarbe",
+      "kann Aktivität und Aufmerksamkeit bei Kindern beeinträchtigen"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Knallbunte Süßigkeiten und Getränke besser stehen lassen.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Nicht geeignet. In Babynahrung sind Farbstoffe grundsätzlich nicht erlaubt."
+      },
+      "m12_23": {
+        "status": "avoid",
+        "note": "Besser ein Produkt ohne künstliche Farbstoffe wählen."
+      },
+      "m24_35": {
+        "status": "avoid",
+        "note": "Besser ein Produkt ohne künstliche Farbstoffe wählen."
+      }
+    },
+    "preparation": [
+      "Auf diesen Warnhinweis achten: „Kann Aktivität und Aufmerksamkeit bei Kindern beeinträchtigen“.",
+      "Bei Süßigkeiten aus dem Ausland fehlt der Hinweis oft."
+    ],
+    "tolerance": [
+      "Hautausschlag oder Atembeschwerden sind möglich, vor allem bei Asthma, Neurodermitis oder Allergien.",
+      "Ob die Farbstoffe wirklich unruhig machen, ist nicht sicher belegt. Der Warnhinweis gilt vorsorglich."
+    ],
+    "tips": [
+      "Mit Beeren, Roter Bete oder Karottensaft färben."
+    ],
+    "sources": [
+      {
+        "title": "Wie gefährlich sind Azofarbstoffe?",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/wie-gefaehrlich-sind-azofarbstoffe",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Azofarbstoffe",
+        "organization": "Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit (LGL)",
+        "url": "https://www.lgl.bayern.de/lebensmittel/warengruppen/wc_57_zusatzstoffe/et_azofarbstoffe.htm",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Farbstoffe in Lebensmitteln – das wird uns zu bunt!",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/farbstoffe-lebensmitteln-das-wird-uns-zu-bunt",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Zusatzstoffe in Lebensmitteln erkennen und einordnen",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/ernaehrung-fuer-seniorinnen/zusatzstoffe-in-lebensmitteln-erkennen-und-einordnen-48872",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Tartrazin E 102",
+        "synonyms": [
+          "Tartrazin"
+        ],
+        "note": "Gelber Azofarbstoff mit Warnhinweis für Kinder."
+      },
+      {
+        "name": "Chinolingelb E 104",
+        "synonyms": [
+          "Chinolingelb"
+        ],
+        "note": "Gelber Farbstoff mit Warnhinweis für Kinder."
+      },
+      {
+        "name": "Gelborange S E 110",
+        "synonyms": [
+          "Gelborange",
+          "Sunsetgelb"
+        ],
+        "note": "Orangefarbener Azofarbstoff mit Warnhinweis für Kinder."
+      },
+      {
+        "name": "Azorubin E 122",
+        "synonyms": [
+          "Carmoisin",
+          "Carmosin"
+        ],
+        "note": "Roter Azofarbstoff mit Warnhinweis für Kinder."
+      },
+      {
+        "name": "Amaranth-Farbstoff E 123",
+        "synonyms": [
+          "Amaranthrot"
+        ],
+        "note": "Roter Azofarbstoff. Hat nichts mit dem Getreide Amaranth zu tun."
+      },
+      {
+        "name": "Cochenillerot A E 124",
+        "synonyms": [
+          "Cochenillerot",
+          "Ponceau 4R"
+        ],
+        "note": "Roter Azofarbstoff mit Warnhinweis für Kinder."
+      },
+      {
+        "name": "Allurarot E 129",
+        "synonyms": [
+          "Allurarot AC"
+        ],
+        "note": "Roter Azofarbstoff mit Warnhinweis für Kinder."
+      },
+      {
+        "name": "Erythrosin E 127",
+        "synonyms": [
+          "Erythrosin"
+        ],
+        "note": "Kirschroter Farbstoff mit viel Jod."
+      },
+      {
+        "name": "Patentblau V E 131",
+        "synonyms": [
+          "Patentblau"
+        ],
+        "note": "Blauer Farbstoff, der Allergien auslösen kann."
+      },
+      {
+        "name": "Indigotin E 132",
+        "synonyms": [
+          "Indigokarmin",
+          "Indigo"
+        ],
+        "note": "Blauer Farbstoff, der Nesselsucht auslösen kann."
+      },
+      {
+        "name": "Brillantblau E 133",
+        "synonyms": [
+          "Brillantblau FCF"
+        ],
+        "note": "Künstlicher blauer Farbstoff in Süßigkeiten und Getränken."
+      },
+      {
+        "name": "Grün S E 142",
+        "synonyms": [
+          "Brillantsäuregrün"
+        ],
+        "note": "Künstlicher grüner Farbstoff, in mehreren Ländern verboten."
+      },
+      {
+        "name": "Brillantschwarz E 151",
+        "synonyms": [
+          "Brillantschwarz BN"
+        ],
+        "note": "Schwarzer Azofarbstoff."
+      },
+      {
+        "name": "Braun HT E 155",
+        "synonyms": [
+          "Braun HT"
+        ],
+        "note": "Brauner Azofarbstoff."
+      },
+      {
+        "name": "Litholrubin E 180",
+        "synonyms": [
+          "Litholrubin BK"
+        ],
+        "note": "Roter Azofarbstoff für essbare Käserinde."
+      },
+      {
+        "name": "Titandioxid E 171",
+        "synonyms": [
+          "Titandioxid",
+          "CI 77891"
+        ],
+        "note": "Weißer Farbstoff. In Lebensmitteln seit 2022 verboten, weil er das Erbgut schädigen könnte. In Zahnpasta und Medikamenten noch erlaubt.",
+        "sources": [
+          {
+            "title": "Titandioxid in Lebensmitteln, Kosmetik und Medikamenten: Was gilt?",
+            "organization": "Verbraucherzentrale Hamburg",
+            "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/titandioxid-lebensmitteln-kosmetik-medikamenten-was-gilt",
+            "evidenceType": "evidenzbasiert",
+            "lastChecked": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "name": "Aluminium E 173",
+        "synonyms": [
+          "E 174",
+          "Silber",
+          "E 175",
+          "Gold"
+        ],
+        "note": "Metallfarbe für Tortendeko und Zuckerperlen."
+      }
+    ]
+  },
+  {
+    "id": "natuerliche-farbstoffe",
+    "category": "food",
+    "title": "Natürliche Farbstoffe und färbende Lebensmittel",
+    "synonyms": [
+      "Farbstoff",
+      "Farbstoffe",
+      "färbendes Lebensmittel",
+      "färbende Lebensmittel"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "In der Regel unbedenklich, aber oft ein Zeichen für viel Verarbeitung.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Unnötig: In Babynahrung sind Farbstoffe grundsätzlich nicht erlaubt."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      }
+    },
+    "preparation": [
+      "Farbe kann Frucht vortäuschen: Rote Bete im Kirschjoghurt ersetzt keine Kirschen.",
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin."
+    ],
+    "tolerance": [
+      "Einzelne können bei Allergien Hautreaktionen auslösen, vor allem Annatto und Karmin."
+    ],
+    "tips": [
+      "Naturjoghurt mit frischen Früchten färbt sich ganz von allein."
+    ],
+    "sources": [
+      {
+        "title": "Farbstoffe in Lebensmitteln – das wird uns zu bunt!",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/farbstoffe-lebensmitteln-das-wird-uns-zu-bunt",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Zusatzstoffe in Lebensmitteln: Darf’s ein bisschen mehr sein?!",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/zusatzstoffe-lebensmitteln-darfs-ein-bisschen-mehr-sein",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Carotin E 160a",
+        "synonyms": [
+          "Carotine",
+          "Beta-Carotin",
+          "Betacarotin",
+          "Karottenextrakt"
+        ],
+        "note": "Gelb-oranger Farbstoff, wie er auch in Karotten steckt."
+      },
+      {
+        "name": "Kurkumin E 100",
+        "synonyms": [
+          "Curcumin"
+        ],
+        "note": "Gelber Farbstoff aus Kurkuma."
+      },
+      {
+        "name": "Riboflavin E 101",
+        "synonyms": [
+          "Vitamin B2",
+          "Lactoflavin"
+        ],
+        "note": "Gelber Farbstoff, zugleich Vitamin B2."
+      },
+      {
+        "name": "Chlorophyll E 140",
+        "synonyms": [
+          "Chlorophylle",
+          "E 141",
+          "Kupferchlorophyll"
+        ],
+        "note": "Blattgrün, wird größtenteils wieder ausgeschieden."
+      },
+      {
+        "name": "Betanin E 162",
+        "synonyms": [
+          "Beetenrot",
+          "Betenrot",
+          "Rote-Bete-Saft",
+          "Rote-Bete-Saftkonzentrat",
+          "Rote-Bete-Konzentrat"
+        ],
+        "note": "Roter Farbstoff aus Roter Bete."
+      },
+      {
+        "name": "Anthocyane E 163",
+        "synonyms": [
+          "Anthocyan",
+          "Traubenschalenextrakt",
+          "Holundersaftkonzentrat",
+          "Aroniakonzentrat"
+        ],
+        "note": "Rot-blaue Farbstoffe aus Beeren und Trauben."
+      },
+      {
+        "name": "Paprikaextrakt E 160c",
+        "synonyms": [
+          "Paprikaextrakt",
+          "Capsanthin",
+          "Capsorubin"
+        ],
+        "note": "Roter Farbstoff aus Paprika."
+      },
+      {
+        "name": "Lycopin E 160d",
+        "synonyms": [
+          "Lycopin",
+          "E 160e",
+          "Apocarotinal"
+        ],
+        "note": "Roter Farbstoff, wie er in Tomaten vorkommt."
+      },
+      {
+        "name": "Lutein E 161b",
+        "synonyms": [
+          "Lutein",
+          "E 161g",
+          "Canthaxanthin"
+        ],
+        "note": "Gelber Pflanzenfarbstoff."
+      },
+      {
+        "name": "Annatto E 160b",
+        "synonyms": [
+          "Bixin",
+          "Norbixin"
+        ],
+        "note": "Gelb-oranger Pflanzenfarbstoff in Käse. Kann bei Allergien Ausschlag oder Asthma auslösen.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Karmin E 120",
+        "synonyms": [
+          "Echtes Karmin",
+          "Cochenille",
+          "Karminsäure"
+        ],
+        "note": "Roter Farbstoff aus Schildläusen. Kann allergische Reaktionen auslösen.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Zuckerkulör E 150d",
+        "synonyms": [
+          "Zuckerkulör",
+          "E 150a",
+          "E 150b",
+          "E 150c",
+          "Zuckercouleur",
+          "Ammoniak-Zuckerkulör",
+          "Ammoniumsulfit-Zuckerkulör",
+          "Karamellfarbe"
+        ],
+        "note": "Brauner Farbstoff aus verändertem Zucker, zum Beispiel in Cola und Soßen.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Pflanzenkohle E 153",
+        "synonyms": [
+          "Vegetabilische Kohle"
+        ],
+        "note": "Schwarzer Farbstoff, auch in Bio-Produkten erlaubt."
+      },
+      {
+        "name": "Eisenoxid E 172",
+        "synonyms": [
+          "Eisenoxide",
+          "E 579",
+          "Eisengluconat",
+          "E 585",
+          "Eisenlactat",
+          "E 586"
+        ],
+        "note": "Mineralischer Farbstoff. Eisensalze schwärzen auch Oliven.",
+        "ages": {
+          "m4_11": {
+            "status": "limited",
+            "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Ab und zu in Ordnung, aber nicht täglich."
+          }
+        }
+      },
+      {
+        "name": "Spirulinakonzentrat",
+        "synonyms": [
+          "Spirulinaextrakt",
+          "Spirulina-Extrakt",
+          "Färberdistel",
+          "Saflor",
+          "Saflorkonzentrat",
+          "Karottenkonzentrat",
+          "Schwarze Karotte"
+        ],
+        "note": "Färbendes Lebensmittel, zum Beispiel in Fruchtgummi."
+      }
+    ]
+  },
+  {
+    "id": "geschmacksverstaerker",
+    "category": "food",
+    "title": "Geschmacksverstärker",
+    "synonyms": [
+      "Geschmacksverstärker",
+      "mit Geschmacksverstärker",
+      "umami"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Machen Fertigessen würzig. Für Babys nicht, für Kleinkinder nur selten.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Nicht geeignet: In Babynahrung ist zum Beispiel Glutamat verboten."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Nur selten: Schon ein kleiner Teil eines Fertiggerichts kann für Kinder zu viel sein."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Nur selten: Schon ein kleiner Teil eines Fertiggerichts kann für Kinder zu viel sein."
+      }
+    },
+    "preparation": [
+      "„Ohne Geschmacksverstärker“ heißt nicht ohne: Hefeextrakt und Würze wirken ähnlich.",
+      "Typisch in Brühe, Tütensuppen, Chips und Soßenpulver."
+    ],
+    "tolerance": [
+      "Sehr empfindliche Menschen berichten von Kopfschmerzen und Übelkeit. Ein klarer Zusammenhang ist nicht belegt."
+    ],
+    "tips": [
+      "Mit Kräutern, gerösteten Zwiebeln oder Tomatenmark würzen."
+    ],
+    "sources": [
+      {
+        "title": "Geschmacksverstärker – über Geschmack lässt sich streiten",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/geschmacksverstaerker-ueber-geschmack-laesst-sich-streiten",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Gesundheitliche Bewertung von Glutamat",
+        "organization": "Bundesinstitut für Risikobewertung (BfR)",
+        "url": "https://www.bfr.bund.de/lebensmittel-und-futtermittelsicherheit/gesundheitliche-risikobewertung-spezieller-lebensmittelgruppen/ausgewaehlte-lebensmittel/gesundheitliche-bewertung-von-glutamat/",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Glutamat E 621",
+        "synonyms": [
+          "Mononatriumglutamat",
+          "Natriumglutamat",
+          "Glutaminsäure",
+          "E 620",
+          "E 622",
+          "Kaliumglutamat",
+          "E 623",
+          "E 624",
+          "E 625",
+          "MSG"
+        ],
+        "note": "Der bekannteste Geschmacksverstärker. In Babynahrung und Bio-Produkten verboten."
+      },
+      {
+        "name": "Natriumguanylat E 627",
+        "synonyms": [
+          "Guanylat",
+          "Dinatriumguanylat",
+          "Guanylsäure",
+          "E 626",
+          "E 628",
+          "E 629"
+        ],
+        "note": "Wirkt wie Glutamat, nur viel stärker."
+      },
+      {
+        "name": "Natriuminosinat E 631",
+        "synonyms": [
+          "Inosinat",
+          "Dinatriuminosinat",
+          "Inosinsäure",
+          "E 630",
+          "E 632",
+          "E 633"
+        ],
+        "note": "Wird meist zusammen mit Glutamat eingesetzt."
+      },
+      {
+        "name": "Ribonucleotide E 635",
+        "synonyms": [
+          "Dinatrium-5-ribonucleotid",
+          "Dinatriumribonucleotid",
+          "E 634",
+          "Calcium-5-ribonucleotid"
+        ],
+        "note": "Verstärkt den Geschmack in Tütensuppen und Fertiggerichten."
+      },
+      {
+        "name": "Maltol E 636",
+        "synonyms": [
+          "E 637",
+          "Ethylmaltol",
+          "E 640",
+          "Glycin",
+          "E 650",
+          "Zinkacetat"
+        ],
+        "note": "Verstärkt süßen oder runden Geschmack."
+      },
+      {
+        "name": "Hefeextrakt",
+        "synonyms": [
+          "Hefeextrakte",
+          "Würze",
+          "Speisewürze",
+          "Proteinhydrolysat",
+          "Eiweißhydrolysat",
+          "hydrolysiertes Pflanzeneiweiß",
+          "Sojaproteinhydrolysat"
+        ],
+        "note": "Gilt nicht als Zusatzstoff, enthält aber geschmacksverstärkendes Glutamat."
+      }
+    ]
+  },
+  {
+    "id": "aromen",
+    "category": "food",
+    "title": "Aroma",
+    "synonyms": [
+      "Aromen",
+      "Aromastoffe",
+      "Aromastoff",
+      "natürliche Aromen"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Ersetzt oft echte Früchte oder Gewürze und gewöhnt an kräftigen Geschmack.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Überflüssig: Für Babys Produkte ohne Aroma wählen."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Besser selten: Echte Früchte und Gewürze sind die bessere Wahl."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Besser selten: Echte Früchte und Gewürze sind die bessere Wahl."
+      }
+    },
+    "preparation": [
+      "„Natürliches Aroma“ muss nicht aus der abgebildeten Frucht stammen.",
+      "Woraus ein Aroma genau besteht, steht nicht auf der Packung."
+    ],
+    "tolerance": [
+      "Aroma kann Kinder an intensiven Geschmack gewöhnen, dann schmeckt Naturbelassenes fade."
+    ],
+    "tips": [
+      "Naturjoghurt mit zerdrückter Banane oder Beeren mischen."
+    ],
+    "sources": [
+      {
+        "title": "Aroma in Lebensmitteln – Geschmack aus dem Chemielabor",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/aroma-lebensmitteln-geschmack-aus-dem-chemielabor",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Kritische Stoffe in Babynahrung",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/kritische-stoffe-in-babynahrung-62583",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Natürliches Aroma",
+        "synonyms": [
+          "natürliches Vanillearoma",
+          "natürliches Erdbeeraroma",
+          "natürliches Zitronenaroma",
+          "Aromaextrakt"
+        ],
+        "note": "Aus natürlichen Rohstoffen, aber nicht unbedingt aus der genannten Frucht."
+      },
+      {
+        "name": "Vanillin",
+        "synonyms": [
+          "Ethylvanillin",
+          "Vanillearoma",
+          "Vanillinzucker"
+        ],
+        "note": "Meist künstlich hergestellter Vanillegeschmack."
+      },
+      {
+        "name": "Raucharoma",
+        "synonyms": [
+          "Rauchgeschmack"
+        ],
+        "note": "Gibt Wurst, Käse und Chips den Rauchgeschmack.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m12_23": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          },
+          "m24_35": {
+            "status": "avoid",
+            "note": "Besser ein Produkt ohne diese Zutat wählen."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "zuckerarten",
+    "category": "food",
+    "title": "Zuckerarten und Sirupe",
+    "synonyms": [
+      "versteckter Zucker",
+      "Zuckerarten",
+      "Einfachzucker",
+      "Sirup"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Alles davon ist Zucker, auch wenn es anders heißt.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Kein zugesetzter Zucker im ersten Jahr."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Möglichst selten."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Nur kleine Mengen als Ausnahme."
+      }
+    },
+    "preparation": [
+      "Stehen mehrere Zuckerarten in der Liste, zusammenzählen: So rutscht Zucker sonst scheinbar nach hinten.",
+      "In der Nährwerttabelle zeigt „davon Zucker“ die ganze Menge."
+    ],
+    "tolerance": [
+      "Zucker fördert Karies und Übergewicht. Klebriger Sirup haftet besonders an den Zähnen."
+    ],
+    "tips": [
+      "Mit zerdrückter Banane oder ungesüßtem Apfelmark süßen."
+    ],
+    "sources": [
+      {
+        "title": "Zucker und Zuckerersatz: So erkennen Sie Süßmacher in Lebensmitteln",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/zucker-und-zuckerersatz-so-erkennen-sie-suessmacher-in-lebensmitteln-11552",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Süßigkeiten und Snacks für Kinder",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/suessigkeiten-und-snacks-fuer-kinder-6003",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Kritische Stoffe in Babynahrung",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/kritische-stoffe-in-babynahrung-62583",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Glukosesirup",
+        "synonyms": [
+          "Glucosesirup",
+          "Maissirup"
+        ],
+        "note": "Dickflüssiger Zucker, meist aus Mais oder Weizen."
+      },
+      {
+        "name": "Glukose-Fruktose-Sirup",
+        "synonyms": [
+          "Glucose-Fructose-Sirup",
+          "Fruktose-Glukose-Sirup",
+          "Fructosesirup",
+          "Isoglukose"
+        ],
+        "note": "Billiger Zuckersirup in Getränken und Süßwaren."
+      },
+      {
+        "name": "Dextrose",
+        "synonyms": [
+          "Glukose",
+          "Glucose"
+        ],
+        "note": "Anderer Name für Traubenzucker."
+      },
+      {
+        "name": "Fruktose",
+        "synonyms": [
+          "Fructose",
+          "Fruchtzucker",
+          "Fruchtsüße"
+        ],
+        "note": "Fruchtzucker. Klingt gesund, ist aber Zucker."
+      },
+      {
+        "name": "Maltodextrin",
+        "synonyms": [
+          "Maltodextrine"
+        ],
+        "note": "Kaum süß, wird aber wie Zucker verwertet. Gilt trotzdem oft als „ohne Zucker“."
+      },
+      {
+        "name": "Maltose",
+        "synonyms": [
+          "Malzzucker",
+          "Malzextrakt",
+          "Gerstenmalzextrakt",
+          "Gerstenmalz",
+          "Malzsirup"
+        ],
+        "note": "Zucker aus Malz, oft aus Gerste. Enthält dann Gluten."
+      },
+      {
+        "name": "Invertzuckersirup",
+        "synonyms": [
+          "Invertzucker",
+          "Invertzuckercreme"
+        ],
+        "note": "Flüssiger Zucker, der Gebäck feucht hält."
+      },
+      {
+        "name": "Saccharose",
+        "synonyms": [
+          "Haushaltszucker",
+          "Raffinade",
+          "brauner Zucker",
+          "Rohrohrzucker",
+          "Vollrohrzucker",
+          "Kandis",
+          "Puderzucker"
+        ],
+        "note": "Ganz normaler Haushaltszucker."
+      },
+      {
+        "name": "Karamell",
+        "synonyms": [
+          "Karamellsirup",
+          "Karamellzucker",
+          "Karamellisierter Zucker"
+        ],
+        "note": "Geschmolzener Zucker."
+      },
+      {
+        "name": "Süßmolkenpulver",
+        "synonyms": [
+          "Molkenpulver",
+          "Molkenerzeugnis",
+          "Süßmolke"
+        ],
+        "note": "Besteht zum großen Teil aus Milchzucker. Enthält Milch."
+      },
+      {
+        "name": "Laktose",
+        "synonyms": [
+          "Lactose",
+          "Milchzucker"
+        ],
+        "note": "Zucker aus Milch, für die meisten kleinen Kinder verträglich.",
+        "ages": {
+          "m4_11": {
+            "status": "limited",
+            "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+          },
+          "m12_23": {
+            "status": "ok",
+            "note": "Unkritisch in üblichen Mengen."
+          },
+          "m24_35": {
+            "status": "ok",
+            "note": "Unkritisch in üblichen Mengen."
+          }
+        }
+      },
+      {
+        "name": "Fruchtsaftkonzentrat",
+        "synonyms": [
+          "Fruchtsaftkonzentrate",
+          "Apfelsaftkonzentrat",
+          "Traubensaftkonzentrat",
+          "Saftkonzentrat",
+          "konzentrierter Fruchtsaft",
+          "Apfeldicksaft",
+          "Birnendicksaft",
+          "Traubensüße",
+          "Dicksaft"
+        ],
+        "note": "Eingekochter Saft, also fast nur Zucker."
+      },
+      {
+        "name": "Fruchtpulver",
+        "synonyms": [
+          "Apfelpulver",
+          "Bananenpulver",
+          "Erdbeerpulver",
+          "Fruchtsaftpulver"
+        ],
+        "note": "Süßt Brei und Snacks. Macht an süßen Geschmack gewöhnt."
+      },
+      {
+        "name": "Zuckerrübensirup",
+        "synonyms": [
+          "Rübensirup",
+          "Rübenkraut",
+          "Melasse"
+        ],
+        "note": "Süßt genauso wie Zucker."
+      },
+      {
+        "name": "Oligofruktose",
+        "synonyms": [
+          "Oligofructose",
+          "Inulin",
+          "Zichorienfaser",
+          "Polydextrose",
+          "E 1200"
+        ],
+        "note": "Süß schmeckender Ballaststoff. Kann Blähungen machen."
+      }
+    ]
+  },
+  {
+    "id": "getreide-zutaten",
+    "category": "food",
+    "title": "Mehl, Stärke und Gluten als Zutat",
+    "synonyms": [
+      "glutenhaltig",
+      "Gluten"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Gebacken oder gekocht unkritisch. Wichtig nur bei Zöliakie oder Weizenallergie.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      }
+    },
+    "preparation": [
+      "Nur durchgebacken oder gekocht, nie als rohen Teig.",
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin."
+    ],
+    "tolerance": [
+      "Glutenhaltiges Getreide muss in der Zutatenliste hervorgehoben sein.",
+      "Ohne Diagnose musst du Gluten nicht weglassen."
+    ],
+    "tips": [
+      "Abwechseln: Hafer, Hirse, Dinkel und Weizen."
+    ],
+    "sources": [
+      {
+        "title": "Lebensmittel-Kennzeichnung: Was muss drauf stehen?",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/lebensmittelkennzeichnung-was-muss-drauf-stehen-5430",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Verdickungsmittel: dick im Geschäft",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/verdickungsmittel-dick-im-geschaeft",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen belegen Kennzeichnung und Bindewirkung, nicht die Eignung je Alter. Die Einstufung beruht auf den allgemeinen Beikost-Empfehlungen zu Getreide.",
+    "members": [
+      {
+        "name": "Weizenmehl als Zutat",
+        "synonyms": [
+          "Hartweizengrieß als Zutat",
+          "Weizenvollkornmehl",
+          "Vollkornweizenmehl",
+          "Hafervollkornmehl",
+          "Dinkelvollkornmehl",
+          "Roggenvollkornmehl",
+          "Weizengrieß",
+          "Hafermehl",
+          "Vollkornhaferflocken",
+          "Vollkornhafermehl",
+          "Gerstenmehl",
+          "Maismehl",
+          "Reismehl"
+        ],
+        "note": "Mehl in fertig gebackenen oder gekochten Produkten."
+      },
+      {
+        "name": "Speisestärke",
+        "synonyms": [
+          "Stärke",
+          "Maisstärke",
+          "Kartoffelstärke",
+          "Weizenstärke",
+          "Tapiokastärke",
+          "Reisstärke",
+          "Tapioka"
+        ],
+        "note": "Natürliches Bindemittel aus Mais, Kartoffeln oder Weizen."
+      },
+      {
+        "name": "Weizengluten",
+        "synonyms": [
+          "Weizeneiweiß",
+          "Weizenprotein",
+          "Seitan"
+        ],
+        "note": "Klebereiweiß aus Weizen. Bei Zöliakie tabu."
+      },
+      {
+        "name": "Paniermehl",
+        "synonyms": [
+          "Semmelbrösel",
+          "Weizenkleie",
+          "Haferkleie",
+          "Haferfaser",
+          "Ballaststoffe"
+        ],
+        "note": "Gebackene Brösel oder Schalenanteile vom Getreide."
+      }
+    ]
+  },
+  {
+    "id": "milch-ei-zutaten",
+    "category": "food",
+    "title": "Milch- und Eizutaten",
+    "synonyms": [
+      "Milcherzeugnis",
+      "Milchbestandteile"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Verarbeitet in kleinen Mengen in Ordnung. Wichtig bei Milch- oder Eiallergie.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Kleine Mengen im Brei oder Gebäck sind in Ordnung."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      }
+    },
+    "preparation": [
+      "Eier und Eipulver nur in durcherhitzten Produkten.",
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin."
+    ],
+    "tolerance": [
+      "Milch und Ei gehören zu den 14 Hauptallergenen und müssen hervorgehoben sein.",
+      "Quaddeln, Erbrechen oder Atemnot nach dem Essen: ärztlich abklären, bei Atemnot 112."
+    ],
+    "tips": [
+      "Naturjoghurt und Milch pur sind besser als gesüßte Milchprodukte."
+    ],
+    "sources": [
+      {
+        "title": "Lebensmittel-Kennzeichnung: Was muss drauf stehen?",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/lebensmittelkennzeichnung-was-muss-drauf-stehen-5430",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Zucker und Zuckerersatz: So erkennen Sie Süßmacher in Lebensmitteln",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/zucker-und-zuckerersatz-so-erkennen-sie-suessmacher-in-lebensmitteln-11552",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen belegen die Allergenkennzeichnung, nicht die Eignung je Alter. Die Einstufung beruht auf den allgemeinen Beikost-Empfehlungen zu Milch und Ei.",
+    "members": [
+      {
+        "name": "Milchpulver",
+        "synonyms": [
+          "Magermilchpulver",
+          "Vollmilchpulver",
+          "Buttermilchpulver",
+          "Sahnepulver",
+          "Joghurtpulver",
+          "Käsepulver",
+          "Magermilchjoghurtpulver"
+        ],
+        "note": "Getrocknete Milch. Bringt Eiweiß und Milchzucker mit."
+      },
+      {
+        "name": "Milcheiweiß",
+        "synonyms": [
+          "Milchprotein",
+          "Molkenprotein",
+          "Molkeneiweiß",
+          "Casein",
+          "Kasein",
+          "Kaseinat",
+          "Natriumkaseinat"
+        ],
+        "note": "Eiweiß aus Milch. Bei Milchallergie tabu."
+      },
+      {
+        "name": "Butterreinfett",
+        "synonyms": [
+          "Milchfett",
+          "Butterfett",
+          "wasserfreies Milchfett"
+        ],
+        "note": "Reines Fett aus Butter."
+      },
+      {
+        "name": "Vollei",
+        "synonyms": [
+          "Volleipulver",
+          "Eipulver",
+          "Hühnereiweiß",
+          "Hühnereigelb",
+          "Hühnervollei",
+          "Hühnereiweißpulver",
+          "Eigelbpulver",
+          "Trockenei"
+        ],
+        "note": "Eizutat in Gebäck, Nudeln und Soßen."
+      }
+    ]
+  },
+  {
+    "id": "nuss-soja-zutaten",
+    "category": "food",
+    "title": "Nüsse, Soja und Pflanzeneiweiß als Zutat",
+    "synonyms": [
+      "Schalenfrüchte",
+      "Nüsse als Zutat"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Fein gemahlen in Ordnung, in Stücken gefährlich. Häufige Allergene.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Nur ganz fein gemahlen, nie in Stücken: Erstickungsgefahr."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Fein gemahlen in Ordnung. Stücke und ganze Nüsse nie: Erstickungsgefahr."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Fein gemahlen in Ordnung. Stücke und ganze Nüsse nie: Erstickungsgefahr."
+      }
+    },
+    "preparation": [
+      "Auf der Packung prüfen, ob Stücke, Splitter oder Krokant drin sind.",
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin."
+    ],
+    "tolerance": [
+      "Nüsse, Erdnüsse und Soja gehören zu den 14 Hauptallergenen und müssen hervorgehoben sein.",
+      "Atemnot oder Schwellungen im Gesicht: sofort 112."
+    ],
+    "tips": [
+      "Nussmus ohne Zucker dünn unter den Brei rühren."
+    ],
+    "sources": [
+      {
+        "title": "Lebensmittel-Kennzeichnung: Was muss drauf stehen?",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/lebensmittelkennzeichnung-was-muss-drauf-stehen-5430",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen belegen die Allergenkennzeichnung. Die Warnung vor Stücken folgt unserem Eintrag „Nüsse“.",
+    "members": [
+      {
+        "name": "Haselnussmasse",
+        "synonyms": [
+          "Haselnussmark",
+          "Haselnusspaste",
+          "Haselnusskerne",
+          "gemahlene Haselnüsse",
+          "geröstete Haselnüsse",
+          "Mandelpaste",
+          "Mandelmasse",
+          "gemahlene Mandeln",
+          "Marzipan",
+          "Nougat",
+          "Krokant"
+        ],
+        "note": "Nüsse oder Mandeln in Schokolade, Gebäck und Aufstrichen."
+      },
+      {
+        "name": "Erdnüsse als Zutat",
+        "synonyms": [
+          "Erdnusspaste",
+          "Erdnussmasse",
+          "geröstete Erdnüsse",
+          "Erdnussprotein",
+          "Erdnussöl"
+        ],
+        "note": "Sehr häufiges und starkes Allergen."
+      },
+      {
+        "name": "Sojaprotein",
+        "synonyms": [
+          "Sojaeiweiß",
+          "Soja",
+          "Sojabohnen",
+          "Sojamehl",
+          "Sojaisolat",
+          "texturiertes Sojaprotein"
+        ],
+        "note": "Eiweiß aus Sojabohnen, häufig in Fleischersatz."
+      },
+      {
+        "name": "Erbsenprotein",
+        "synonyms": [
+          "Erbseneiweiß",
+          "Pflanzenprotein",
+          "pflanzliches Eiweiß",
+          "Ackerbohnenprotein",
+          "Kichererbsenprotein",
+          "Lupinenmehl"
+        ],
+        "note": "Pflanzliches Eiweiß in Fleischersatz und Snacks."
+      }
+    ]
+  },
+  {
+    "id": "fette-kakao-zutaten",
+    "category": "food",
+    "title": "Palmöl, gehärtete Fette und Kakao",
+    "synonyms": [
+      "pflanzliche Fette",
+      "Pflanzenfett",
+      "Pflanzenöl",
+      "pflanzliche Öle"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Typisch für Kekse, Aufstriche und Schokolade. Nicht für jeden Tag.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "Nicht jeden Tag."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "Nicht jeden Tag."
+      }
+    },
+    "preparation": [
+      "Welches Öl drin ist, muss in der Liste stehen, zum Beispiel „Palm“ oder „Raps“.",
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin."
+    ],
+    "tolerance": [
+      "Stark erhitztes Fett wie Palmöl kann unerwünschte Schadstoffe enthalten. Kinder nehmen davon im Verhältnis mehr auf."
+    ],
+    "tips": [
+      "Brot mit etwas Butter und Obst statt Schokocreme."
+    ],
+    "sources": [
+      {
+        "title": "MCPDs und Glycidyl-Fettsäureester",
+        "organization": "Österreichische Agentur für Gesundheit und Ernährungssicherheit (AGES)",
+        "url": "https://www.ages.at/mensch/ernaehrung-lebensmittel/rueckstaende-kontaminanten-von-a-bis-z/mcpds-und-glycidyl-fettsaeureester",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Kritische Stoffe in Babynahrung",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/kritische-stoffe-in-babynahrung-62583",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Belegt sind der Rat zu Palmöl (AGES) und zu Kakao in Babybrei (Verbraucherzentrale). Zu gehärteten Fetten steht in den verlinkten Quellen nichts Genaues, die Einstufung ist unsere vorsichtige Einschätzung.",
+    "members": [
+      {
+        "name": "Palmöl",
+        "synonyms": [
+          "Palmfett als Zutat",
+          "Palmkernfett",
+          "Palmkernöl",
+          "Palm"
+        ],
+        "note": "Kinder sollten nicht jeden Tag Lebensmittel mit viel Palmöl essen."
+      },
+      {
+        "name": "Gehärtetes Fett",
+        "synonyms": [
+          "gehärtetes Pflanzenfett",
+          "ganz gehärtet",
+          "teilweise gehärtet",
+          "pflanzliches Fett gehärtet",
+          "Frittierfett"
+        ],
+        "note": "Industriell gehärtetes Fett in Gebäck und Aufstrichen."
+      },
+      {
+        "name": "Kakaobutter",
+        "synonyms": [
+          "Kakaomasse",
+          "Kakaopulver",
+          "fettarmer Kakao",
+          "Schokolade als Zutat",
+          "Milchschokolade",
+          "Zartbitterschokolade",
+          "Schokoladenstückchen",
+          "Kuvertüre"
+        ],
+        "note": "Bestandteil von Schokolade. In Babybrei überflüssig.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Überflüssig: Babybreie ohne Kakao und Schokolade wählen."
+          },
+          "m12_23": {
+            "status": "limited",
+            "note": "Nur selten und wenig."
+          },
+          "m24_35": {
+            "status": "limited",
+            "note": "Nur selten und wenig."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "glycerin-gruppe",
+    "category": "food",
+    "title": "Glycerin und Slush-Eis",
+    "synonyms": [
+      "Glycerin E 422",
+      "Glycerin",
+      "Glycerol",
+      "E 422",
+      "Feuchthaltemittel"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Slush-Eis mit Glycerin kann kleine Kinder krank machen.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "avoid",
+        "note": "Nicht geeignet."
+      },
+      "m12_23": {
+        "status": "limited",
+        "note": "In Gebäck in Spuren unproblematisch. Slush-Eis damit nie geben."
+      },
+      "m24_35": {
+        "status": "limited",
+        "note": "In Gebäck in Spuren unproblematisch. Slush-Eis damit nie geben."
+      }
+    },
+    "preparation": [
+      "Vor allem zuckerarmes Slush-Eis kann viel Glycerin enthalten. Beim Verkauf nachfragen oder weglassen."
+    ],
+    "tolerance": [
+      "Kopfschmerzen, Übelkeit, Erbrechen oder Benommenheit nach Slush-Eis: Giftnotruf anrufen, bei Bewusstseinsstörung 112."
+    ],
+    "tips": [
+      "Pürierte Beeren mit Wasser einfrieren und als weiches Eis löffeln."
+    ],
+    "sources": [
+      {
+        "title": "Ist Glycerin im Slush-Eis gefährlich?",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/ist-glycerin-im-slush-eis-gefaehrlich",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Die Quellen beschreiben Zulassung, Bedenken und Höchstmengen, aber keine Ampel für Kinder unter 3 Jahren. Die Einstufung je Alter haben wir vorsichtig daraus abgeleitet.",
+    "members": [
+      {
+        "name": "Slush-Eis",
+        "synonyms": [
+          "Slushy",
+          "Slush",
+          "Slushie",
+          "Slush Eis"
+        ],
+        "note": "Halbgefrorenes Getränk. Kann Glycerin enthalten, das kleine Kinder schnell zu viel aufnehmen.",
+        "ages": {
+          "m4_11": {
+            "status": "avoid",
+            "note": "Nicht geben."
+          },
+          "m12_23": {
+            "status": "avoid",
+            "note": "Nicht geben: Schon kleine Mengen können zu viel Glycerin enthalten."
+          },
+          "m24_35": {
+            "status": "avoid",
+            "note": "Nicht geben: Schon kleine Mengen können zu viel Glycerin enthalten."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "gelatine-gruppe",
+    "category": "food",
+    "title": "Gelatine und weitere Zutaten",
+    "synonyms": [
+      "Speisegelatine"
+    ],
+    "keywords": [
+      "Zusatzstoff",
+      "Zutatenliste",
+      "Inhaltsstoff"
+    ],
+    "summary": "Unkritische Zutaten, die oft in der Liste stehen.",
+    "ages": {
+      "m0_3": {
+        "status": "avoid",
+        "note": "In den ersten Monaten nur Muttermilch oder Säuglingsmilch. Was in fertiger Säuglingsmilch steckt, ist streng geregelt und in Ordnung."
+      },
+      "m4_11": {
+        "status": "limited",
+        "note": "Im ersten Jahr besser Produkte wählen, die extra für Babys gemacht sind."
+      },
+      "m12_23": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      },
+      "m24_35": {
+        "status": "ok",
+        "note": "Unkritisch in üblichen Mengen."
+      }
+    },
+    "preparation": [
+      "Weiche Gelatinespeisen sind in Ordnung, Gummibärchen wegen der Erstickungsgefahr nicht.",
+      "Zutaten stehen nach Menge sortiert: Was vorn steht, ist am meisten drin."
+    ],
+    "tolerance": [
+      "Gelatine stammt meist vom Schwein oder Rind."
+    ],
+    "tips": [
+      "Je kürzer die Zutatenliste, desto besser."
+    ],
+    "sources": [
+      {
+        "title": "Zusatzstoffe in Lebensmitteln erkennen und einordnen",
+        "organization": "Verbraucherzentrale",
+        "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/ernaehrung-fuer-seniorinnen/zusatzstoffe-in-lebensmitteln-erkennen-und-einordnen-48872",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      },
+      {
+        "title": "Verdickungsmittel: dick im Geschäft",
+        "organization": "Verbraucherzentrale Hamburg",
+        "url": "https://www.vzhh.de/themen/lebensmittel-ernaehrung/zusatzstoffe-e-nummern/verdickungsmittel-dick-im-geschaeft",
+        "evidenceType": "evidenzbasiert",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "needsVerification": true,
+    "verificationNote": "Zur Eignung von Gelatine je Alter steht in den verlinkten Quellen nichts, die Einstufung ist unsere Einschätzung.",
+    "members": [
+      {
+        "name": "Gelatine",
+        "synonyms": [
+          "Schweinegelatine",
+          "Rindergelatine"
+        ],
+        "note": "Geliermittel aus tierischem Bindegewebe."
+      },
+      {
+        "name": "Trinkwasser als Zutat",
+        "synonyms": [
+          "Trinkwasser"
+        ],
+        "note": "Einfach Wasser.",
+        "ages": {
+          "m4_11": {
+            "status": "ok",
+            "note": "Unkritisch in üblichen Mengen."
+          },
+          "m12_23": {
+            "status": "ok",
+            "note": "Unkritisch in üblichen Mengen."
+          },
+          "m24_35": {
+            "status": "ok",
+            "note": "Unkritisch in üblichen Mengen."
+          }
+        }
+      }
+    ]
+  }
+]

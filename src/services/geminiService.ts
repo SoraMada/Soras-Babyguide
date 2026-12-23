@@ -14,7 +14,7 @@ export type AiRequest = {
   query: string
   group: AgeGroup
   entry: Entry | null
-  /** Ganzer Satz: Einträge, aus denen die KI passende vorschlagen darf */
+  /** Ganzer Satz oder direkte KI-Suche: Einträge, aus denen die KI passende vorschlagen darf */
   catalog?: Entry[]
 }
 export type AiAnswer = {
@@ -90,7 +90,7 @@ TABUS:
 HOMÖOPATHIE: nur falls traditionell üblich, sonst weglassen
 Bei Lebensmitteln steht unter WARNZEICHEN, woran man Verschlucken oder eine Allergie erkennt, und unter HAUSMITTEL die altersgerechte Zubereitung.`
 
-const FORMAT_QUESTION = `Eltern beschreiben hier etwas in eigenen Worten. Überlege, was am wahrscheinlichsten gemeint ist, und wähle aus der Liste zwischen <eintraege> und </eintraege> höchstens 3 Einträge, die wirklich dazu passen. Antworte mit höchstens 130 Wörtern in genau diesem Format, ohne Markdown:
+const FORMAT_QUESTION = `Eltern geben hier einen Begriff ein oder beschreiben etwas in eigenen Worten. Überlege, was am wahrscheinlichsten gemeint ist, und wähle aus der Liste zwischen <eintraege> und </eintraege> höchstens 3 Einträge, die wirklich dazu passen. Antworte mit höchstens 130 Wörtern in genau diesem Format, ohne Markdown:
 EINTRÄGE: die Kennungen vor dem Doppelpunkt, durch Komma getrennt, oder: keine
 EINORDNUNG: ein bis zwei Sätze, was dahinterstecken kann
 WARNZEICHEN:
@@ -162,7 +162,7 @@ export function buildBody({ query, group, entry, catalog }: AiRequest) {
 
 // --- API-Aufruf ------------------------------------------------------------
 
-type GeminiResponse = {
+export type GeminiResponse = {
   candidates?: { content?: { parts?: { text?: string; thought?: boolean }[] }; finishReason?: string }[]
   promptFeedback?: { blockReason?: string }
 }
@@ -177,7 +177,7 @@ export function messageForStatus(status: number, body: string): string {
   return `Die KI-Anfrage wurde abgelehnt (Fehler ${status}). Bitte Modell und Key in den Einstellungen prüfen.`
 }
 
-async function generate(body: object, key: string, model: string): Promise<GeminiResponse> {
+export async function generate(body: object, key: string, model: string, timeout = 30_000): Promise<GeminiResponse> {
   if (typeof navigator !== 'undefined' && navigator.onLine === false)
     throw new AiError('Keine Internetverbindung. Die geprüften Einträge funktionieren auch offline.')
   let response: Response
@@ -186,7 +186,7 @@ async function generate(body: object, key: string, model: string): Promise<Gemin
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
       body: JSON.stringify(body),
-      signal: AbortSignal.timeout(30_000),
+      signal: AbortSignal.timeout(timeout),
     })
   } catch (e) {
     if (e instanceof DOMException && e.name === 'TimeoutError')
@@ -197,9 +197,9 @@ async function generate(body: object, key: string, model: string): Promise<Gemin
   return (await response.json().catch(() => ({}))) as GeminiResponse
 }
 
-const DOSAGE = /\d\s*(mg|µg|mcg|I\.?\s?E\.?)(?![a-zäöü])|(mg|ml|milligramm|milliliter)\s*(\/|pro|je)\s*(kg|kilo)/i
+export const DOSAGE = /\d\s*(mg|µg|mcg|I\.?\s?E\.?)(?![a-zäöü])|(mg|ml|milligramm|milliliter)\s*(\/|pro|je)\s*(kg|kilo)/i
 
-export function parseAnswer(data: GeminiResponse): { text: string; truncated: boolean } {
+export function answerText(data: GeminiResponse): { text: string; truncated: boolean } {
   const candidate = data.candidates?.[0]
   const text = (candidate?.content?.parts ?? [])
     .filter((p) => !p.thought)
@@ -211,9 +211,14 @@ export function parseAnswer(data: GeminiResponse): { text: string; truncated: bo
       throw new AiError('Das Modell hat das Antwortlimit schon beim Nachdenken verbraucht. Bitte ein Flash-Lite-Modell eintragen.')
     throw new AiError('Die KI hat dazu keine Antwort gegeben. Bitte die Frage anders formulieren.')
   }
-  if (DOSAGE.test(text))
-    throw new AiError('Die KI-Antwort enthielt eine Dosierung und wird deshalb nicht angezeigt. Bitte Packungsbeilage oder Kinderarztpraxis fragen.')
   return { text, truncated: candidate?.finishReason === 'MAX_TOKENS' }
+}
+
+export function parseAnswer(data: GeminiResponse) {
+  const answer = answerText(data)
+  if (DOSAGE.test(answer.text))
+    throw new AiError('Die KI-Antwort enthielt eine Dosierung und wird deshalb nicht angezeigt. Bitte Packungsbeilage oder Kinderarztpraxis fragen.')
+  return answer
 }
 
 export async function askGemini(request: AiRequest): Promise<AiAnswer> {

@@ -1,6 +1,7 @@
 import type { Entry, Food, FoodGroup, Health } from './schema'
 import foods from './foods.json'
 import groups from './groups.json'
+import ingredients from './ingredients.json'
 import health from './health.json'
 import care from './care.json'
 
@@ -38,6 +39,7 @@ function expand({ members, ...group }: FoodGroup): Food[] {
 export const entries: Entry[] = [
   ...(foods as unknown as Food[]),
   ...(groups as unknown as FoodGroup[]).flatMap(expand),
+  ...(ingredients as unknown as FoodGroup[]).flatMap(expand).map((e) => ({ ...e, ingredient: true })),
   ...(health as unknown as Health[]),
   ...(care as unknown as Health[]),
 ]

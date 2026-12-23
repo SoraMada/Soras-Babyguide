@@ -116,6 +116,8 @@ export type Food = z.infer<typeof foodSchema> & {
   memberOf?: { id: string; title: string }
   /** nur bei der Gruppe selbst: Namen der Mitglieder */
   members?: string[]
+  /** aus ingredients.json: Zutat von der Packung statt eines Lebensmittels */
+  ingredient?: boolean
 }
 export type FoodStatus = Food['ages']['m0_3']['status']
 export type AgeGroup = keyof Food['ages']

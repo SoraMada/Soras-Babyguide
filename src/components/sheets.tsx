@@ -219,7 +219,7 @@ export function Settings({ onChange }: { onChange: () => void }) {
       <p role="status" className={message ? (message.ok ? 'text-go' : 'text-stop') : 'sr-only'}>{message?.text}</p>
       <div className="space-y-2 text-sm text-soft">
         <p><ExternalLink href="https://aistudio.google.com/api-keys">Key im Google AI Studio erstellen</ExternalLink></p>
-        <p>Der Key bleibt unverschlüsselt im Speicher dieses Geräts und geht nur an Google. An Google gehen auch deine Suchanfrage und die Altersgruppe. Gib keine Namen oder persönlichen Daten ein.</p>
+        <p>Der Key bleibt unverschlüsselt im Speicher dieses Geräts und geht nur an Google. An Google gehen auch deine Suchanfrage, die Altersgruppe und Fotos, die du auswerten lässt. Die App bewahrt die Fotos nicht auf. Gib keine Namen oder persönlichen Daten ein und fotografiere nur die Packung.</p>
       </div>
     </form>
   )

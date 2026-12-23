@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs'
 
 const urls = new Map()
-for (const file of ['foods', 'groups', 'health', 'care'])
+for (const file of ['foods', 'groups', 'ingredients', 'health', 'care'])
   for (const entry of JSON.parse(readFileSync(`src/data/${file}.json`, 'utf8')))
     for (const { url } of [...entry.sources, ...(entry.members ?? []).flatMap((m) => m.sources ?? [])]) urls.set(url, [...(urls.get(url) ?? []), entry.id])
 

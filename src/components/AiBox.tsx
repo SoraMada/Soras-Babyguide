@@ -12,7 +12,7 @@ type Props = {
   state: AiState
   /** true: es gibt einen geprüften Eintrag, auf den sich die Antwort stützt */
   grounded: boolean
-  /** Ganzer Satz erkannt: Die KI ist hier der Hauptweg und steht deutlicher da. */
+  /** Ganzer Satz oder direkte KI-Suche: Die KI ist hier der Hauptweg und steht deutlicher da. */
   question: boolean
   onAsk: (force?: boolean) => void
   onInfo: () => void
@@ -48,7 +48,7 @@ export function AiBox({ state, grounded, question, onAsk, onInfo, onSettings, on
   if (state.status === 'idle' && question)
     return (
       <div className="space-y-3 rounded-2xl border border-ki/30 bg-ki-soft p-4">
-        <p>Das klingt nach einer ganzen Frage. Die KI kann passende Antworten vorschlagen.</p>
+        <p>Die KI kann dazu passende Antworten vorschlagen.</p>
         <button type="button" onClick={() => onAsk()} className="tap w-full rounded-xl bg-ki px-4 font-semibold text-card">
           KI fragen
         </button>

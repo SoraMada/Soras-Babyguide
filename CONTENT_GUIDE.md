@@ -1,6 +1,6 @@
 # Inhalte pflegen
 
-Einträge liegen in `src/data/foods.json`, `groups.json`, `health.json` und `care.json`. Das genaue Format steht in `src/data/schema.ts`. `npm test` prüft es und dazu die wichtigsten Sicherheitsregeln.
+Einträge liegen in `src/data/foods.json`, `groups.json`, `ingredients.json`, `health.json` und `care.json`. Das genaue Format steht in `src/data/schema.ts`. `npm test` prüft es und dazu die wichtigsten Sicherheitsregeln.
 
 ## Neuer Eintrag
 
@@ -20,6 +20,18 @@ Einträge liegen in `src/data/foods.json`, `groups.json`, `health.json` und `car
 Weicht es bei einem Alter ab, dort `ages` angeben, zum Beispiel `{ "m12_23": { "status": "avoid", "note": "…" } }`. Gilt für ein Lebensmittel deutlich mehr als die Gruppe sagt, einen eigenen Eintrag in `foods.json` anlegen.
 
 Die Einträge `grundregeln-essen` und `grundregeln-beschwerden` erscheinen, wenn die Suche nichts findet. Ihre `id` nicht ändern.
+
+## Zutaten und Zusatzstoffe
+
+`ingredients.json` ist genauso aufgebaut wie `groups.json` und enthält, was hinten auf der Packung steht. Bei Zusatzstoffen gehört die E-Nummer in den Namen, verwandte Nummern und andere Schreibweisen in die `synonyms`:
+
+```json
+{ "name": "Lecithin E 322", "synonyms": ["Sojalecithin", "Lecithine"], "note": "Natürlicher Emulgator …" }
+```
+
+- Beim Foto werden Zutaten nur über Name und Synonyme zugeordnet, ohne Fehlertoleranz. Fehlt eine Schreibweise von einer echten Packung, sie als Synonym ergänzen. Ein Synonym muss wirklich denselben Stoff meinen, weil dessen Ampel dann als geprüft erscheint.
+- Gibt es das Lebensmittel schon mit anderer Bewertung (roher Teig: „Mehl“), die Zutat „… als Zutat“ nennen.
+- Keine Höchstmengen (ADI-Werte) nennen.
 
 ## Quellen
 

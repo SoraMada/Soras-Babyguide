@@ -26,18 +26,18 @@ function FoodBody({ entry, months }: { entry: Food; months: number }) {
       <div className={`rounded-xl p-4 ${s.pill}`}>
         <p className="flex items-center gap-2 text-lg font-semibold">
           <span className={`size-3 shrink-0 rounded-full ${s.dot}`} aria-hidden="true" />
-          {s.label}
+          {entry.ingredient && status === 'limited' ? 'Eingeschränkt' : s.label}
         </p>
         <p className="mt-1">{note}</p>
       </div>
       {entry.memberOf && <p className="text-sm text-soft">Einschätzung für die Gruppe „{entry.memberOf.title}“</p>}
-      <Section title="Zubereitung und Sicherheit">
+      <Section title={entry.ingredient ? 'Darauf achten' : 'Zubereitung und Sicherheit'}>
         <Bullets items={textsFor(entry.preparation, months)} />
       </Section>
       <Section title="Verträglichkeit und Allergene">
         <Bullets items={textsFor(entry.tolerance, months)} />
       </Section>
-      <Section title="Natürliche und sanfte Tipps">
+      <Section title={entry.ingredient ? 'Bessere Wahl' : 'Natürliche und sanfte Tipps'}>
         <Bullets items={textsFor(entry.tips, months)} />
       </Section>
       {entry.members && (

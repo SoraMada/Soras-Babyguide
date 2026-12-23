@@ -2,7 +2,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { entries } from '../src/data'
 import type { Entry } from '../src/data/schema'
 import { ageGroup, currentMonths, textsFor } from '../src/lib/age'
-import { createSearch } from '../src/lib/search'
+import { createMatcher, createSearch } from '../src/lib/search'
+import { buildScanBody, parseScan, scanLabel } from '../src/services/labelScan'
 import {
   askGemini, buildBody, cacheCount, cacheKey, clearCache, getCached, getKey, messageForStatus, parseAnswer, saveKey, suggestedIds, toSections,
 } from '../src/services/geminiService'
@@ -26,6 +27,9 @@ describe('Suche', () => {
     ['Fieberkrampf', 'krampfanfall'], ['verbrannt', 'verbrennung'], ['Nase zu', 'schnupfen'], ['Impfung', 'impfung'], ['er hat eine murmel verschluckt', 'verschlucken'], ['mein kind isst nichts', 'isst-schlecht'], ['Warzen', undefined],
     ['baby hat rote punkte am bauch', 'hautausschlag'], ['sie zieht sich ständig am ohr', 'ohrenschmerzen'], ['Schwindel', undefined], ['Trotzphase', 'trotzphase'],
     ['Ibuprofen', 'fiebermittel'], ['Gelbsucht', 'neugeborenengelbsucht'], ['Fußpilz', undefined],
+    ['E 471', 'mono-und-diglyceride-e-471'], ['e471', 'mono-und-diglyceride-e-471'], ['471', 'mono-und-diglyceride-e-471'], ['E-160 a', 'carotin-e-160a'], ['E 500(ii)', 'natron-e-500'],
+    ['E 951', 'aspartam'], ['E 1421', undefined], ['Zitronensäure', 'citronensaeure-e-330'], ['Palmöl', 'palmoel'], ['Glucosesirup', 'glukosesirup'], ['Geschmacksverstärker', 'geschmacksverstaerker'],
+    ['E-Nummern', 'grundregeln-essen'],
   ])('%s → %s', (q, id) => expect(first(q)).toBe(id))
 
   it.each(['Waschmaschine', 'Autobahn', 'xyzq', 'mein Kind', ''])('findet nichts Falsches zu „%s“', (q) =>
@@ -49,6 +53,16 @@ describe('Suche', () => {
     'ist es schlimm wenn der Bauch gluckert', 'baby lacht nicht',
   ])('erkennt als ganze Frage: „%s“', (q) => expect(isQuestion(q)).toBe(true))
   it('zeigt zu einer ganzen Frage trotzdem sofort lokale Treffer', () => expect(first('klingt als wäre nase zu')).toBe('schnupfen'))
+})
+
+describe('Zutatenabgleich', () => {
+  const match = createMatcher(entries)
+  it.each([
+    ['Weizenmehl', 'weizenmehl-als-zutat'], ['Lecithine (Soja) E 322', 'lecithin-e-322'], ['fein gemahlene Haselnüsse', 'nuesse'], ['Lecithine (Soja)', 'lecithin-e-322'], ['jodiertes Speisesalz', 'salz'], ['natives Olivenöl extra', 'olivenoel'],
+    ['Blütenhonig', 'honig'], ['Honigpulver aus Blütenhonig getrocknet', 'honig'], ['Honigmelone', 'wassermelone'], ['Vitamin C', 'ascorbinsaeure-e-300'], ['E 1421', undefined],
+    // Kein Eintrag ist besser als der falsche: Eisen im Brei ist kein Eisenpräparat.
+    ['Eisen', undefined], ['Taurin', undefined], ['Reisextrakt', undefined], ['Apfelstücke', undefined], ['', undefined],
+  ])('%s → %s', (name, id) => expect(match(name)?.id).toBe(id))
 })
 
 describe('Alter', () => {
@@ -153,6 +167,40 @@ describe('Gemini', () => {
     expect(suggestedIds(text)).toEqual(['schnupfen', 'husten'])
     expect(toSections(text)).toEqual([{ title: 'Einordnung', lines: ['Vermutlich Schnupfen.'] }])
     expect(suggestedIds('EINORDNUNG: ohne Liste')).toEqual([])
+  })
+
+  it('fragt bei der direkten KI-Suche ohne Vorgabe, aber mit Eintragsliste', () => {
+    const direct = { query: 'Honig', group: 'm12_23' as const, entry: null, catalog: [byId('honig')] }
+    expect(cacheKey(direct)).not.toBe(cacheKey(request))
+    expect(buildBody(direct).contents[0]!.parts[0]!.text).toContain('honig: Honig')
+  })
+
+  it('schickt ein Foto genau einmal, ohne Key im Inhalt und ohne es zu speichern', async () => {
+    fetchMock.mockResolvedValue(Response.json(reply('PRODUKT: Keks\nALLERGENE: Weizen\nZUTAT: Weizenmehl | ok | Grundzutat')))
+    expect((await scanLabel('BILD', 'm12_23')).lines).toEqual([{ name: 'Weizenmehl', status: 'ok', note: 'Grundzutat' }])
+    expect(fetchMock).toHaveBeenCalledTimes(1)
+    const { body, headers } = fetchMock.mock.calls[0]![1]
+    expect(headers['x-goog-api-key']).toBe('test-key')
+    expect(body).not.toContain('test-key')
+    expect(JSON.parse(body).contents[0].parts[0]).toEqual({ inline_data: { mime_type: 'image/jpeg', data: 'BILD' } })
+    expect(cacheCount()).toBe(0)
+    expect(JSON.stringify(buildScanBody('BILD', 'm4_11'))).toContain('4–11 Monate')
+  })
+
+  it('liest die Zutatenliste robust und in der Reihenfolge der Packung', () => {
+    const scan = parseScan(reply(
+      'PRODUKT: unbekannt\nALLERGENE: Milch, Spuren von Nüssen\n**ZUTAT:** Zucker 32 % | bedingt | viel Zucker\n- ZUTAT: Palmöl | Bedingt | stark verarbeitet\nZUTAT: Zucker | ok | doppelt\nZUTAT: Vitamin C (80 mg) | ok | nur 5 mg pro kg\nZUTAT: Unbekanntes',
+    ))
+    expect(scan.product).toBe('')
+    expect(scan.allergens).toBe('Milch, Spuren von Nüssen')
+    expect(scan.lines).toEqual([
+      { name: 'Zucker', status: 'limited', note: 'viel Zucker' },
+      { name: 'Palmöl', status: 'limited', note: 'stark verarbeitet' },
+      { name: 'Vitamin C', status: 'ok', note: '' },
+      { name: 'Unbekanntes', status: null, note: '' },
+    ])
+    expect(parseScan(reply('ZUTAT: Salz | ok | a\nZUTAT: Zuc', 'MAX_TOKENS')).lines.map((l) => l.name)).toEqual(['Salz'])
+    expect(() => parseScan(reply('KEINE LISTE'))).toThrow(/keine Zutatenliste/)
   })
 
   it('stellt Warnzeichen immer nach vorn', () => {

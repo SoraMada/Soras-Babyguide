@@ -5,7 +5,8 @@ Eine sehr schlichte Nachschlage-App für Eltern von Babys und Kleinkindern: Esse
 Die App ersetzt keine ärztliche Beratung. Im Notfall gilt die 112.
 
 - Beim ersten Start fragt sie das Alter des Kindes ab. Es bleibt auf dem Gerät und zählt automatisch weiter.
-- Die Suche kennt über 600 Lebensmittel, Beschwerden und Pflegethemen. Fehlt etwas, zeigt sie Grundregeln, mit denen man es selbst einschätzen kann.
+- Die Suche kennt rund 800 Lebensmittel, Zutaten, Beschwerden und Pflegethemen, auch E-Nummern wie „E 471“ oder „160a“. Fehlt etwas, zeigt sie Grundregeln, mit denen man es selbst einschätzen kann.
+- Mit eigenem Gemini-Key liest sie die Zutatenliste von einem Foto ab und listet jede Zutat mit Ampel auf.
 - **[Android-App herunterladen (APK)](https://github.com/SoraMada/Soras-Babyguide/releases/latest/download/babyguide.apk)**
 - Jeder Eintrag nennt seine Quellen über den Info-Knopf oben rechts in der Karte.
 - Die KI-Einordnung ist freiwillig und braucht einen eigenen Gemini-Key.
@@ -67,14 +68,16 @@ Unter Windows heißt der letzte Befehl `.\gradlew.bat assembleDebug`. Die APK li
 2. In der App oben rechts auf das Zahnrad (⚙️) tippen, den Key einfügen und **Speichern** wählen.
 3. Mit **Verbindung testen** prüfen. Ein ganz neuer Key braucht manchmal eine Minute.
 
-Die KI wird nie beim Tippen gefragt. Einzelne Begriffe und Sätze, die ein Eintrag schon beantwortet („Darf mein Baby Honig essen?“), erledigt die eigene Suche. Nur bei frei formulierten Sätzen („klingt als wäre Nase zu“) startet Enter eine KI-Anfrage. Sie schlägt dann auch passende geprüfte Einträge vor. Sonst geht es nur über den Knopf. Antworten werden auf dem Gerät gespeichert, dieselbe Suche kostet also keinen zweiten Aufruf.
+Die KI wird nie beim Tippen gefragt. Einzelne Begriffe und Sätze, die ein Eintrag schon beantwortet („Darf mein Baby Honig essen?“), erledigt die eigene Suche. Nur bei frei formulierten Sätzen („klingt als wäre Nase zu“) startet Enter eine KI-Anfrage. Sie schlägt dann auch passende geprüfte Einträge vor. Sonst geht es nur über einen Knopf: **KI** im Suchfeld fragt die KI direkt, auch zu einzelnen Begriffen. Antworten werden auf dem Gerät gespeichert, dieselbe Suche kostet also keinen zweiten Aufruf.
 
-Das Modell ist frei wählbar. Eine Antwort darf höchstens 550 Tokens lang sein. Modelle, die vor der Antwort lange „nachdenken“, können damit abgeschnittene oder leere Antworten liefern.
+**Zutatenliste fotografieren** kostet genau eine Anfrage pro Foto, egal wie lang die Liste ist. Die KI liest die Zutaten ab. Kennt das Verzeichnis eine Zutat, gilt dessen Bewertung, sonst zeigt die App die Einschätzung der KI und kennzeichnet sie als ungeprüft. Bei Allergien immer selbst auf der Packung nachlesen.
+
+Das Modell ist frei wählbar. Eine Textantwort darf höchstens 550 Tokens lang sein, eine abgelesene Zutatenliste 3000. Modelle, die vor der Antwort lange „nachdenken“, können damit abgeschnittene oder leere Antworten liefern.
 
 ### Vorher lesen
 
 - **Key:** Er liegt unverschlüsselt im Browser-Speicher des Geräts und wird nur an Google gesendet. Er gehört niemals in den Quellcode oder das Repository. Alle Seiten unter derselben Adresse `<name>.github.io` teilen sich diesen Speicher. Veröffentliche dort also nur eigene, vertrauenswürdige Projekte.
-- **Daten:** An Google gehen die Suchanfrage, die Altersgruppe und gegebenenfalls der passende Eintrag oder die Liste der Eintragstitel. Bitte keine Namen oder persönlichen Angaben eingeben.
+- **Daten:** An Google gehen die Suchanfrage, die Altersgruppe und gegebenenfalls der passende Eintrag oder die Liste der Eintragstitel, außerdem Fotos, die du auswerten lässt. Fotos werden vorher verkleinert und ohne Aufnahmeort gesendet. Die Website speichert sie nicht, die Android-App löscht sie beim nächsten Start. Bitte keine Namen oder persönlichen Angaben eingeben.
 - **Bedingungen von Google:** Laut den [Nutzungsbedingungen der Gemini API](https://aistudio.google.com/docs/terms) (Stand 23. Dezember 2026) gilt ein Mindestalter von 18 Jahren, und der Dienst darf nicht für medizinische Beratung genutzt werden. Wer eine App für andere in der EU, der Schweiz oder Großbritannien bereitstellt, darf dafür nur die bezahlten Dienste verwenden. Kläre das, bevor du die App mit KI-Funktion weitergibst.
 
 ## Inhalte

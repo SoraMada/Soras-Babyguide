@@ -2,17 +2,20 @@ import { useMemo, useRef, useState } from 'react'
 import { entries } from './data'
 import type { Entry } from './data/schema'
 import { AGE_GROUPS, DEFAULT_MONTHS, MAX_MONTHS, ageGroup, currentMonths, formatAge, textsFor, type StoredAge } from './lib/age'
-import { createSearch } from './lib/search'
+import { createMatcher, createSearch } from './lib/search'
 import { readJson, write } from './lib/storage'
 import { AiError, MIN_QUERY, askGemini, cacheKey, getCached, getKey, suggestedIds, type AiAnswer, type AiRequest } from './services/geminiService'
+import { scanLabel, toJpeg } from './services/labelScan'
 import { AiBox, type AiState } from './components/AiBox'
 import { EntryCard, STATUS } from './components/EntryCard'
+import { ScanButtons, ScanView, type ScanState } from './components/ScanView'
 import { AgeForm, AiInfo, Poison, Settings, Sources } from './components/sheets'
 import { EmergencyActions, Icon, IconButton, Sheet } from './components/ui'
 
 const AGE_KEY = 'babyguide:age'
 const APK_URL = 'https://github.com/SoraMada/Soras-Babyguide/releases/latest/download/babyguide.apk'
 const { find, isQuestion } = createSearch(entries)
+const matchIngredient = createMatcher(entries)
 const byId = new Map(entries.map((e) => [e.id, e]))
 /** Ohne die einzelnen Mitglieder der Lebensmittelgruppen, die findet nur die Suche */
 const topics = entries.filter((e) => e.category !== 'food' || !e.memberOf)
@@ -20,8 +23,13 @@ const topics = entries.filter((e) => e.category !== 'food' || !e.memberOf)
 const GENERAL = ['grundregeln-essen', 'grundregeln-beschwerden'].map((id) => byId.get(id)!)
 const MAX_OTHERS = 12
 
+/** Stehen auch auf der Packung, sind aber normale Lebensmitteleinträge */
+const ALSO_INGREDIENT = ['suessstoffe', 'zucker', 'salz']
+const isIngredient = (e: Entry) => e.category === 'food' && !!e.ingredient
+
 const FILTERS: Record<string, (e: Entry) => boolean> = {
   Essen: (e) => e.category === 'food',
+  Zutaten: (e) => isIngredient(e) || ALSO_INGREDIENT.includes(e.id),
   Symptome: (e) => e.category !== 'food',
   Hausmittel: (e) => e.category !== 'food' && e.remedies.length > 0,
   Notfall: (e) => e.category !== 'food' && e.emergency,
@@ -53,8 +61,9 @@ export function App() {
   const [query, setQuery] = useState('')
   const [filter, setFilter] = useState<string | null>(null)
   const [openId, setOpenId] = useState<string | null>(null)
-  // „Nichts Passendes dabei“: KI ohne Eintrag fragen, statt sie auf den falschen festzulegen
-  const [noMatch, setNoMatch] = useState(false)
+  // KI-Knopf gedrückt: frei fragen, statt die KI auf den ersten Treffer festzulegen
+  const [direct, setDirect] = useState(false)
+  const [scan, setScan] = useState<ScanState | null>(null)
   const [sheet, setSheet] = useState<SheetState | null>(storedAge ? null : { type: 'age' })
   const [ai, setAi] = useState<{ key: string; state: AiState } | null>(null)
   const running = useRef(false)
@@ -66,22 +75,25 @@ export function App() {
   const searching = query.trim().length >= MIN_QUERY
 
   const results = useMemo(() => {
-    const list = searching ? find(query) : filter ? topics : []
+    const list = searching ? find(query) : filter ? topics.filter((e) => filter === 'Zutaten' || !isIngredient(e)) : []
     return filter ? list.filter(FILTERS[filter]!) : list
   }, [query, searching, filter])
 
-  const question = useMemo(() => searching && isQuestion(query), [query, searching])
+  const sentence = useMemo(() => searching && isQuestion(query), [query, searching])
+  /** Hier führt die KI, die geprüften Einträge stehen als Vorschläge darunter. */
+  const question = sentence || (searching && direct)
 
   // Beim Suchen ist der beste Treffer sofort offen, beim Stöbern und bei ganzen Sätzen erst nach Antippen.
-  const open = (openId && byId.get(openId)) || (searching && !noMatch && !question ? results[0] : undefined) || null
+  const open = (openId && byId.get(openId)) || (searching && !question ? results[0] : undefined) || null
 
   // Allgemeine Grundregeln sind keine Grundlage, auf die sich die KI beschränken soll.
   const aiEntry = open && !GENERAL.includes(open) ? open : null
+  const catalogFor = () => [...new Set([...results.slice(0, 8), ...topics])]
   const request: AiRequest = {
     query,
     group,
     entry: aiEntry,
-    catalog: question && !aiEntry ? [...new Set([...results.slice(0, 8), ...topics])] : undefined,
+    catalog: question && !aiEntry ? catalogFor() : undefined,
   }
   const requestKey = cacheKey(request)
   const aiState: AiState = (() => {
@@ -94,11 +106,11 @@ export function App() {
   const suggested =
     question && !open && aiState.status === 'done' ? suggestedIds(aiState.answer.text).flatMap((id) => byId.get(id) ?? []) : []
   const noHit = searching && results.length === 0 && !filter
-  const others = [...new Set([...suggested, ...results, ...(noHit || noMatch || question ? GENERAL : [])])]
+  const others = [...new Set([...suggested, ...results, ...(noHit || question ? GENERAL : [])])]
     .filter((e) => e !== open)
     .slice(0, searching ? (question ? 6 : MAX_OTHERS) : undefined)
 
-  /** Einziger Weg zur Gemini API: Button oder (bei ganzen Sätzen) Enter, niemals beim Tippen. */
+  /** Einziger Weg zu askGemini: Button oder (bei ganzen Sätzen) Enter, niemals beim Tippen. */
   async function ask(force = false, req: AiRequest = request) {
     if (!searching || running.current) return
     const show = (state: AiState) => setAi({ key: cacheKey(req), state })
@@ -116,6 +128,32 @@ export function App() {
     }
   }
 
+  function askDirect() {
+    setOpenId(null)
+    setDirect(true)
+    scrollTo({ top: 0 })
+    void ask(false, { query, group, entry: null, catalog: catalogFor() })
+  }
+
+  /** Einziger Weg zu scanLabel: ein Foto, das gerade aufgenommen oder ausgewählt wurde. */
+  async function readLabel(photo: File | string) {
+    if (running.current) return
+    running.current = true
+    let image = typeof photo === 'string' ? photo : null
+    setOpenId(null)
+    setFilter(null)
+    setQuery('')
+    setScan({ status: 'loading' })
+    try {
+      image ??= await toJpeg(photo as File)
+      setScan({ status: 'done', result: await scanLabel(image, group), group })
+    } catch (e) {
+      setScan({ status: 'error', message: e instanceof AiError ? e.message : 'Das Foto konnte nicht ausgewertet werden.', image })
+    } finally {
+      running.current = false
+    }
+  }
+
   function saveAge(value: StoredAge) {
     write(AGE_KEY, JSON.stringify(value))
     setStoredAge(value)
@@ -123,7 +161,7 @@ export function App() {
   }
   function reset() {
     setOpenId(null)
-    setNoMatch(false)
+    setDirect(false)
   }
   const skipAge = () => saveAge({ months: DEFAULT_MONTHS })
 
@@ -139,7 +177,9 @@ export function App() {
       onInfo={() => aiState.status === 'done' && setSheet({ type: 'ai', answer: aiState.answer, cached: aiState.cached, entry: aiEntry })}
     />
   )
-  const idle = !searching && !filter
+  const browsing = !searching && !filter
+  const idle = browsing && !scan
+  const scanButtons = <ScanButtons onFile={readLabel} onNoKey={() => setScan({ status: 'nokey' })} disabled={scan?.status === 'loading'} again={scan?.status === 'done'} />
 
   return (
     <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[max(0.5rem,env(safe-area-inset-top))]">
@@ -162,7 +202,7 @@ export function App() {
             if (question && !open) void ask()
             if (document.activeElement instanceof HTMLElement) document.activeElement.blur()
           }}
-          className="flex items-center gap-2 rounded-2xl border border-line bg-card pl-4 focus-within:border-accent"
+          className={`flex items-center gap-2 rounded-2xl border border-line bg-card pl-4 focus-within:border-accent ${query ? '' : 'pr-4'}`}
         >
           <Icon name="search" className="size-6 shrink-0 text-soft" />
           <input
@@ -174,11 +214,16 @@ export function App() {
               reset()
             }}
             maxLength={200}
-            placeholder="Suchen oder fragen: z. B. Honig"
+            placeholder="Suchen: z. B. Honig oder E 471"
             aria-label="Suchen"
             autoComplete="off"
             className="h-16 min-w-0 grow bg-transparent text-ellipsis text-xl outline-none placeholder:text-base placeholder:text-soft"
           />
+          {searching && (
+            <button type="button" onClick={askDirect} aria-label="Direkt mit KI suchen" title="Direkt mit KI suchen" className="tap flex shrink-0 items-center gap-1 rounded-xl bg-ki-soft px-3 font-semibold text-ki">
+              <Icon name="spark" /> KI
+            </button>
+          )}
           {query && (
             <IconButton
               icon="close"
@@ -209,8 +254,33 @@ export function App() {
           ))}
         </div>
 
+        {idle && <div className="mt-4">{scanButtons}</div>}
+
         {!idle && (
           <div className="mt-5 space-y-4">
+            {!searching && filter === 'Zutaten' && !open && scanButtons}
+            {browsing && scan && !open && (
+              <>
+                <ScanView
+                  state={scan}
+                  group={group}
+                  match={matchIngredient}
+                  onOpen={(entry) => {
+                    setOpenId(entry.id)
+                    scrollTo({ top: 0 })
+                  }}
+                  onRetry={() => scan.status === 'error' && scan.image && void readLabel(scan.image)}
+                  onSettings={() => setSheet({ type: 'settings' })}
+                  onClose={() => setScan(null)}
+                />
+                {scan.status !== 'loading' && scanButtons}
+              </>
+            )}
+            {browsing && scan && open && (
+              <button type="button" onClick={() => setOpenId(null)} className="tap px-1 text-left text-soft underline underline-offset-2">
+                Zurück zur Zutatenliste
+              </button>
+            )}
             {(filter === 'Notfall' || (question && !open && results.slice(0, 3).some((e) => e.category !== 'food' && e.emergency))) && <EmergencyActions actions={['112', '116117', 'gift']} onPoison={poison} />}
 
             {open && (
@@ -230,11 +300,11 @@ export function App() {
             {searching && !open && !question && (
               <div className="space-y-4">
                 <p className="text-lg" role="status">
-                  {filter && !noMatch
+                  {filter
                     ? `Dazu gibt es unter „${filter}“ keinen geprüften Eintrag.`
                     : `„${query.trim()}“ steht noch nicht im Verzeichnis. So kannst du es trotzdem einschätzen:`}
                 </p>
-                {filter && !noMatch ? (
+                {filter ? (
                   <button type="button" onClick={() => setFilter(null)} className="tap font-medium text-accent underline underline-offset-2">
                     In allen Themen suchen
                   </button>
@@ -247,15 +317,10 @@ export function App() {
             {searching && aiEntry && !question && (
               <button
                 type="button"
-                onClick={() => {
-                  setOpenId(null)
-                  setNoMatch(true)
-                  scrollTo({ top: 0 })
-                  void ask(false, { query, group, entry: null })
-                }}
+                onClick={askDirect}
                 className="tap px-1 text-left text-soft underline underline-offset-2"
               >
-                Nichts Passendes dabei? KI ohne Eintrag fragen
+                Nichts Passendes dabei? Direkt mit KI suchen
               </button>
             )}
 
