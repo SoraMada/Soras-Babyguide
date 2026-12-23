@@ -5,7 +5,8 @@ Eine sehr schlichte Nachschlage-App für Eltern von Babys und Kleinkindern: Esse
 Die App ersetzt keine ärztliche Beratung. Im Notfall gilt die 112.
 
 - Beim ersten Start fragt sie das Alter des Kindes ab. Es bleibt auf dem Gerät und zählt automatisch weiter.
-- Die Suche kennt rund 800 Lebensmittel, Zutaten, Beschwerden und Pflegethemen, auch E-Nummern wie „E 471“ oder „160a“. Fehlt etwas, zeigt sie Grundregeln, mit denen man es selbst einschätzen kann.
+- Die Suche kennt rund 1000 Lebensmittel, Gerichte, Zutaten, Beschwerden und Pflegethemen, auch E-Nummern wie „E 471“ oder „160a“. Fehlt etwas, zeigt sie Grundregeln, mit denen man es selbst einschätzen kann.
+- Gerichte wie „Bruschetta“ zeigen ihre Grundzutaten mit Ampel, was man für Kinder weglässt und welche Allergene meist drin sind.
 - Mit eigenem Gemini-Key liest sie die Zutatenliste von einem Foto ab und listet jede Zutat mit Ampel auf.
 - **[Android-App herunterladen (APK)](https://github.com/SoraMada/Soras-Babyguide/releases/latest/download/babyguide.apk)**
 - Jeder Eintrag nennt seine Quellen über den Info-Knopf oben rechts in der Karte.

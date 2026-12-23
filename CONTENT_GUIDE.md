@@ -1,6 +1,6 @@
 # Inhalte pflegen
 
-Einträge liegen in `src/data/foods.json`, `groups.json`, `ingredients.json`, `health.json` und `care.json`. Das genaue Format steht in `src/data/schema.ts`. `npm test` prüft es und dazu die wichtigsten Sicherheitsregeln.
+Einträge liegen in `src/data/foods.json`, `groups.json`, `ingredients.json`, `dishes.json`, `health.json` und `care.json`. Das genaue Format steht in `src/data/schema.ts`. `npm test` prüft es und dazu die wichtigsten Sicherheitsregeln.
 
 ## Neuer Eintrag
 
@@ -32,6 +32,19 @@ Die Einträge `grundregeln-essen` und `grundregeln-beschwerden` erscheinen, wenn
 - Beim Foto werden Zutaten nur über Name und Synonyme zugeordnet, ohne Fehlertoleranz. Fehlt eine Schreibweise von einer echten Packung, sie als Synonym ergänzen. Ein Synonym muss wirklich denselben Stoff meinen, weil dessen Ampel dann als geprüft erscheint.
 - Gibt es das Lebensmittel schon mit anderer Bewertung (roher Teig: „Mehl“), die Zutat „… als Zutat“ nennen.
 - Keine Höchstmengen (ADI-Werte) nennen.
+
+## Gerichte
+
+`dishes.json` enthält ein Gericht pro Zeile. Es gibt nur Grundzutaten an, keine Mengen und keine Rezepte:
+
+```json
+{ "name": "Bruschetta", "note": "Geröstetes Brot mit Tomaten …", "tip": "Brot nur ganz leicht rösten …", "ingredients": [{ "name": "Tomaten", "entry": "tomate" }, { "name": "Salz", "entry": "salz", "skip": true }] }
+```
+
+- `entry` ist die `id` des Lebensmittels. Daraus leitet die App Ampel und Allergene ab, deshalb keine Bewertung von Hand eintragen. Rohes Ei immer als `rohes-ei` angeben, Wein als `wein`.
+- `skip`: lässt sich für Kinder weglassen und zählt nicht für die Ampel. Nur setzen, wenn das Gericht ohne die Zutat wirklich gelingt.
+- `rare`: meist salzig, süß oder fettig, also höchstens gelb.
+- Steckt in einem neuen Lebensmittel ein Allergen, die Liste `ALLERGENS` in `src/data/dishes.ts` ergänzen.
 
 ## Quellen
 

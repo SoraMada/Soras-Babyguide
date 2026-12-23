@@ -88,7 +88,7 @@ HAUSMITTEL:
 TABUS:
 - Stichpunkt
 HOMÖOPATHIE: nur falls traditionell üblich, sonst weglassen
-Bei Lebensmitteln steht unter WARNZEICHEN, woran man Verschlucken oder eine Allergie erkennt, und unter HAUSMITTEL die altersgerechte Zubereitung.`
+Ist ein Gericht gemeint, nennst du unter EINORDNUNG zuerst seine üblichen Grundzutaten. Bei Lebensmitteln steht unter WARNZEICHEN, woran man Verschlucken oder eine Allergie erkennt, und unter HAUSMITTEL die altersgerechte Zubereitung.`
 
 const FORMAT_QUESTION = `Eltern geben hier einen Begriff ein oder beschreiben etwas in eigenen Worten. Überlege, was am wahrscheinlichsten gemeint ist, und wähle aus der Liste zwischen <eintraege> und </eintraege> höchstens 3 Einträge, die wirklich dazu passen. Antworte mit höchstens 130 Wörtern in genau diesem Format, ohne Markdown:
 EINTRÄGE: die Kennungen vor dem Doppelpunkt, durch Komma getrennt, oder: keine
@@ -99,7 +99,7 @@ HAUSMITTEL:
 - Stichpunkt, was jetzt konkret hilft
 TABUS:
 - Stichpunkt
-Bei Lebensmitteln steht unter WARNZEICHEN, woran man Verschlucken oder eine Allergie erkennt, und unter HAUSMITTEL die altersgerechte Zubereitung.`
+Ist ein Gericht gemeint, nennst du unter EINORDNUNG zuerst seine üblichen Grundzutaten. Bei Lebensmitteln steht unter WARNZEICHEN, woran man Verschlucken oder eine Allergie erkennt, und unter HAUSMITTEL die altersgerechte Zubereitung.`
 
 function itemsForGroup(items: Item[], group: AgeGroup): string {
   const { from, to } = AGE_GROUPS[group]
@@ -126,6 +126,7 @@ export function entryContext(entry: Entry, group: AgeGroup): string {
           ['Zubereitung und Sicherheit', itemsForGroup(entry.preparation, group)],
           ['Verträglichkeit und Allergene', itemsForGroup(entry.tolerance, group)],
           ['Tipps', itemsForGroup(entry.tips, group)],
+          ['Grundzutaten', entry.dish?.map((i) => `- ${i.name}${i.skip ? ' (für Kinder weglassen)' : ''}`).join('\n') ?? ''],
         ]
       : [
           ['Sofort tun', itemsForGroup(entry.firstSteps, group)],

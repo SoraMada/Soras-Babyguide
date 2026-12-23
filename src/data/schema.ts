@@ -82,6 +82,28 @@ export const groupSchema = foodSchema.extend({
     .min(1),
 })
 
+/** Gericht mit Grundzutaten. Ampel, Allergene und Hinweise leitet dishes.ts daraus ab. */
+export const dishSchema = z.strictObject({
+  name: text,
+  synonyms: z.array(z.string().trim().min(2)).optional(),
+  note: text.max(170),
+  /** Meist salzig, süß oder fettig: höchstens gelb */
+  rare: z.literal(true).optional(),
+  /** So passt es fürs Kind */
+  tip: text.max(200),
+  ingredients: z
+    .array(
+      z.strictObject({
+        name: z.string().trim().min(2),
+        /** id des Eintrags, dessen Bewertung gilt */
+        entry: base.id.optional(),
+        /** Für Kinder weglassen; zählt nicht für die Ampel */
+        skip: z.literal(true).optional(),
+      }),
+    )
+    .min(2),
+})
+
 const healthFields = {
   ...base,
   /** Erscheint unter dem Filter „Notfall“. */
@@ -110,6 +132,8 @@ export const careSchema = z.strictObject({ category: z.literal('care'), ...healt
 export type Item = z.infer<typeof item>
 export type Source = z.infer<typeof source>
 export type EvidenceType = Source['evidenceType']
+export type Dish = z.infer<typeof dishSchema>
+export type DishIngredient = Dish['ingredients'][number]
 export type FoodGroup = z.infer<typeof groupSchema>
 export type Food = z.infer<typeof foodSchema> & {
   /** nur bei Mitgliedern einer Gruppe */
@@ -118,6 +142,8 @@ export type Food = z.infer<typeof foodSchema> & {
   members?: string[]
   /** aus ingredients.json: Zutat von der Packung statt eines Lebensmittels */
   ingredient?: boolean
+  /** nur bei Gerichten: Grundzutaten */
+  dish?: DishIngredient[]
 }
 export type FoodStatus = Food['ages']['m0_3']['status']
 export type AgeGroup = keyof Food['ages']

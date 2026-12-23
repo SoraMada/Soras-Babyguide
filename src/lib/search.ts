@@ -81,8 +81,8 @@ export function createMatcher(entries: Entry[]) {
   const names = new Map<string, Entry>()
   const singular = (p: string) => p.replace(/(?<=\w{4})(en|er|n|e|s)$/, '')
   // Zutaten zuerst: „Weizenmehl“ im Keks ist nicht der rohe Teig.
-  // Tropfen und Kapseln werden anders bewertet als zugesetztes Eisen im Brei.
-  const other = (e: Entry) => e.category === 'food' && ([e.id, e.memberOf?.id].includes('nahrungsergaenzung') || e.id === 'grundregeln-essen')
+  // Tropfen und Kapseln werden anders bewertet als zugesetztes Eisen im Brei. Gerichte stehen auf keiner Zutatenliste.
+  const other = (e: Entry) => e.category === 'food' && ([e.id, e.memberOf?.id].includes('nahrungsergaenzung') || e.id === 'grundregeln-essen' || (!!e.dish && !e.memberOf))
   const ordered = entries.filter((e) => !other(e)).sort((a, b) => +('ingredient' in b) - +('ingredient' in a))
   for (const entry of ordered)
     if (entry.category === 'food')
@@ -109,7 +109,7 @@ export function createMatcher(entries: Entry[]) {
   }
 }
 
-const isMember = (e: Entry) => e.category === 'food' && !!e.memberOf
+const isMember = (e: Entry) => e.category === 'food' && (!!e.memberOf || !!e.dish)
 
 export function createSearch(entries: Entry[]) {
   const index: Word[] = entries.flatMap((entry) => {

@@ -18,7 +18,8 @@ const { find, isQuestion } = createSearch(entries)
 const matchIngredient = createMatcher(entries)
 const byId = new Map(entries.map((e) => [e.id, e]))
 /** Ohne die einzelnen Mitglieder der Lebensmittelgruppen, die findet nur die Suche */
-const topics = entries.filter((e) => e.category !== 'food' || !e.memberOf)
+const topics = entries.filter((e) => e.category !== 'food' || (!e.memberOf && !e.dish))
+const dishes = entries.filter((e) => e.category === 'food' && e.dish).sort((a, b) => a.title.localeCompare(b.title, 'de'))
 /** Helfen beim Einschätzen, wenn es zu einem Begriff keinen Eintrag gibt */
 const GENERAL = ['grundregeln-essen', 'grundregeln-beschwerden'].map((id) => byId.get(id)!)
 const MAX_OTHERS = 12
@@ -29,6 +30,7 @@ const isIngredient = (e: Entry) => e.category === 'food' && !!e.ingredient
 
 const FILTERS: Record<string, (e: Entry) => boolean> = {
   Essen: (e) => e.category === 'food',
+  Gerichte: (e) => e.category === 'food' && !!e.dish,
   Zutaten: (e) => isIngredient(e) || ALSO_INGREDIENT.includes(e.id),
   Symptome: (e) => e.category !== 'food',
   Hausmittel: (e) => e.category !== 'food' && e.remedies.length > 0,
@@ -61,6 +63,8 @@ export function App() {
   const [query, setQuery] = useState('')
   const [filter, setFilter] = useState<string | null>(null)
   const [openId, setOpenId] = useState<string | null>(null)
+  /** Gericht, von dem aus eine Zutat geöffnet wurde */
+  const [fromDish, setFromDish] = useState<Entry | null>(null)
   // KI-Knopf gedrückt: frei fragen, statt die KI auf den ersten Treffer festzulegen
   const [direct, setDirect] = useState(false)
   const [scan, setScan] = useState<ScanState | null>(null)
@@ -75,7 +79,7 @@ export function App() {
   const searching = query.trim().length >= MIN_QUERY
 
   const results = useMemo(() => {
-    const list = searching ? find(query) : filter ? topics.filter((e) => filter === 'Zutaten' || !isIngredient(e)) : []
+    const list = searching ? find(query) : filter === 'Gerichte' ? dishes : filter ? topics.filter((e) => filter === 'Zutaten' || !isIngredient(e)) : []
     return filter ? list.filter(FILTERS[filter]!) : list
   }, [query, searching, filter])
 
@@ -128,10 +132,15 @@ export function App() {
     }
   }
 
-  function askDirect() {
-    setOpenId(null)
-    setDirect(true)
+  function show(id: string | null, dish: Entry | null = null) {
+    setOpenId(id)
+    setFromDish(dish)
     scrollTo({ top: 0 })
+  }
+
+  function askDirect() {
+    show(null)
+    setDirect(true)
     void ask(false, { query, group, entry: null, catalog: catalogFor() })
   }
 
@@ -140,7 +149,7 @@ export function App() {
     if (running.current) return
     running.current = true
     let image = typeof photo === 'string' ? photo : null
-    setOpenId(null)
+    show(null)
     setFilter(null)
     setQuery('')
     setScan({ status: 'loading' })
@@ -161,6 +170,7 @@ export function App() {
   }
   function reset() {
     setOpenId(null)
+    setFromDish(null)
     setDirect(false)
   }
   const skipAge = () => saveAge({ months: DEFAULT_MONTHS })
@@ -214,7 +224,7 @@ export function App() {
               reset()
             }}
             maxLength={200}
-            placeholder="Suchen: z. B. Honig oder E 471"
+            placeholder="Suchen: z. B. Honig, Pizza, E 471"
             aria-label="Suchen"
             autoComplete="off"
             className="h-16 min-w-0 grow bg-transparent text-ellipsis text-xl outline-none placeholder:text-base placeholder:text-soft"
@@ -237,7 +247,7 @@ export function App() {
           )}
         </form>
 
-        <div className="mt-3 flex flex-wrap gap-1.5" role="group" aria-label="Schnellfilter">
+        <div className="mt-3 grid grid-cols-3 gap-1.5" role="group" aria-label="Schnellfilter">
           {Object.keys(FILTERS).map((name) => (
             <button
               key={name}
@@ -247,7 +257,7 @@ export function App() {
                 setFilter(filter === name ? null : name)
                 reset()
               }}
-              className={`tap grow rounded-full px-2.5 text-[0.9rem] ${filter === name ? 'bg-accent font-medium text-card' : 'bg-accent-soft text-accent'}`}
+              className={`tap rounded-full px-2.5 text-[0.9rem] ${filter === name ? 'bg-accent font-medium text-card' : 'bg-accent-soft text-accent'}`}
             >
               {name}
             </button>
@@ -265,10 +275,7 @@ export function App() {
                   state={scan}
                   group={group}
                   match={matchIngredient}
-                  onOpen={(entry) => {
-                    setOpenId(entry.id)
-                    scrollTo({ top: 0 })
-                  }}
+                  onOpen={(entry) => show(entry.id)}
                   onRetry={() => scan.status === 'error' && scan.image && void readLabel(scan.image)}
                   onSettings={() => setSheet({ type: 'settings' })}
                   onClose={() => setScan(null)}
@@ -276,21 +283,26 @@ export function App() {
                 {scan.status !== 'loading' && scanButtons}
               </>
             )}
-            {browsing && scan && open && (
-              <button type="button" onClick={() => setOpenId(null)} className="tap px-1 text-left text-soft underline underline-offset-2">
+            {fromDish && open && (
+              <button type="button" onClick={() => show(fromDish.id)} className="tap px-1 text-left text-soft underline underline-offset-2">
+                Zurück zu {fromDish.title}
+              </button>
+            )}
+            {browsing && scan && open && !fromDish && (
+              <button type="button" onClick={() => show(null)} className="tap px-1 text-left text-soft underline underline-offset-2">
                 Zurück zur Zutatenliste
               </button>
             )}
             {(filter === 'Notfall' || (question && !open && results.slice(0, 3).some((e) => e.category !== 'food' && e.emergency))) && <EmergencyActions actions={['112', '116117', 'gift']} onPoison={poison} />}
 
             {open && (
-              <EntryCard entry={open} months={months} onInfo={() => setSheet({ type: 'sources', entry: open })} onPoison={poison}>
+              <EntryCard entry={open} months={months} onInfo={() => setSheet({ type: 'sources', entry: open })} onPoison={poison} lookup={(id) => byId.get(id)} onOpen={(entry) => show(entry.id, open)}>
                 {aiBox}
               </EntryCard>
             )}
 
-            {question && open && (
-              <button type="button" onClick={() => setOpenId(null)} className="tap px-1 text-left text-soft underline underline-offset-2">
+            {question && open && !fromDish && (
+              <button type="button" onClick={() => show(null)} className="tap px-1 text-left text-soft underline underline-offset-2">
                 Zurück zu allen Vorschlägen
               </button>
             )}
@@ -336,10 +348,7 @@ export function App() {
                       entry={e}
                       months={months}
                       remedy={filter === 'Hausmittel'}
-                      onOpen={() => {
-                        setOpenId(e.id)
-                        scrollTo({ top: 0 })
-                      }}
+                      onOpen={() => show(e.id)}
                     />
                   ))}
                 </div>

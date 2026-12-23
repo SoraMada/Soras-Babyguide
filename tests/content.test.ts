@@ -4,14 +4,16 @@ import { entries } from '../src/data'
 import foods from '../src/data/foods.json'
 import groups from '../src/data/groups.json'
 import ingredients from '../src/data/ingredients.json'
+import dishes from '../src/data/dishes.json'
 import health from '../src/data/health.json'
 import care from '../src/data/care.json'
-import { careSchema, foodSchema, groupSchema, healthSchema, type Food, type Health } from '../src/data/schema'
+import { careSchema, dishSchema, foodSchema, groupSchema, healthSchema, type Food, type Health } from '../src/data/schema'
 
 const files = [
   ['foods.json', foods, foodSchema],
   ['groups.json', groups, groupSchema],
   ['ingredients.json', ingredients, groupSchema],
+  ['dishes.json', dishes, dishSchema],
   ['health.json', health, healthSchema],
   ['care.json', care, careSchema],
 ] as const
@@ -114,6 +116,34 @@ describe('Sicherheitsregeln', () => {
     expect(allowed([...inGroup('azofarbstoffe'), food('slush-eis'), food('konjak-e-425')], ['ok', 'limited'])).toEqual([])
     const baby = ['konservierungsstoffe', 'nitritpoekelsalz-gruppe', 'geschmacksverstaerker', 'phosphate', 'kritische-antioxidationsmittel', 'suessstoffe'].flatMap(inGroup)
     expect(baby.filter((f) => f.ages.m4_11.status !== 'avoid').map((f) => f.id)).toEqual([])
+  })
+
+  it('Gerichte verweisen nur auf Lebensmittel, die es gibt', () => {
+    expect(allFoods.flatMap((f) => (f.dish ?? []).filter((i) => i.entry && !food(i.entry)).map((i) => `${f.id}: ${i.entry}`))).toEqual([])
+    expect(allFoods.filter((f) => f.dish && f.members)).toEqual([])
+    expect(dishes.length).toBe(new Set(dishes.map((d) => d.name)).size)
+  })
+
+  it('kein Gericht ist günstiger bewertet als eine rote Zutat', () => {
+    const wrong = allFoods.flatMap((f) =>
+      (f.dish ?? []).filter((i) => !i.skip && i.entry).flatMap((i) =>
+        (['m4_11', 'm12_23', 'm24_35'] as const).filter((age) => food(i.entry!).ages[age].status === 'avoid' && f.ages[age].status !== 'avoid').map((age) => `${f.id} ${age}: ${i.name}`),
+      ),
+    )
+    expect(wrong).toEqual([])
+  })
+
+  it('Gerichte mit rohem Ei, rohem Fisch oder Alkohol sind in jedem Alter rot', () => {
+    const list = ['tiramisu', 'carbonara', 'mousse-au-chocolat', 'zabaione', 'caesar-salad', 'vitello-tonnato', 'sushi', 'poke-bowl', 'coq-au-vin', 'boeuf-bourguignon', 'kaesefondue', 'schwarzwaelder-kirschtorte', 'sauerbraten']
+    expect(allowed(list.map(food), ['ok', 'limited'])).toEqual([])
+  })
+
+  it('nennt Allergene, die in den Zutaten stecken', () => {
+    const allergens = (id: string) => String(food(id).tolerance[0])
+    expect(allergens('bruschetta')).toBe('Enthält meistens: Gluten. Je nach Rezept und Fertigprodukt kommt mehr dazu.')
+    expect(allergens('lasagne')).toMatch(/Gluten, Milch/)
+    expect(allergens('pad-thai')).toMatch(/Ei, Krebstiere, Nüsse oder Erdnüsse, Soja, Fisch/)
+    expect(allergens('hummus')).toMatch(/Sesam/)
   })
 
   it('Honig-Regel gilt auch in den Grundregeln', () => {

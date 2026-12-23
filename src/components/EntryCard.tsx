@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import type { Entry, Food, FoodStatus, Health } from '../data/schema'
 import { ageGroup, textsFor } from '../lib/age'
+import type { AgeGroup, DishIngredient } from '../data/schema'
 import { Bullets, EmergencyActions, HomeopathyNote, Icon, IconButton } from './ui'
 
 export const STATUS: Record<FoodStatus, { label: string; pill: string; dot: string }> = {
@@ -18,7 +19,40 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   )
 }
 
-function FoodBody({ entry, months }: { entry: Food; months: number }) {
+type Lookup = (id: string) => Entry | undefined
+
+function Ingredients({ items, group, lookup, onOpen }: { items: DishIngredient[]; group: AgeGroup; lookup: Lookup; onOpen: (entry: Entry) => void }) {
+  return (
+    <ul className="-mx-5 divide-y divide-line border-y border-line">
+      {items.map(({ name, entry: id }) => {
+        const entry = id ? lookup(id) : undefined
+        const status = entry?.category === 'food' ? STATUS[entry.ages[group].status] : null
+        const content = (
+          <>
+            <span className={`size-3 shrink-0 rounded-full ${status?.dot ?? 'border border-soft'}`} role="img" aria-label={status?.label ?? 'Ohne eigenen Eintrag'} />
+            <span className="min-w-0 grow">{name}</span>
+          </>
+        )
+        const row = 'tap flex w-full items-center gap-3 px-5 text-left'
+        return (
+          <li key={name}>
+            {entry ? (
+              <button type="button" onClick={() => onOpen(entry)} className={row}>
+                {content}
+                <Icon name="chevron" className="size-5 shrink-0 -rotate-90 text-soft" />
+              </button>
+            ) : (
+              <div className={row}>{content}</div>
+            )}
+          </li>
+        )
+      })}
+    </ul>
+  )
+}
+
+function FoodBody({ entry, months, lookup, onOpen }: { entry: Food; months: number; lookup: Lookup; onOpen: (entry: Entry) => void }) {
+  const without = entry.dish?.filter((i) => i.skip) ?? []
   const { status, note } = entry.ages[ageGroup(months)]
   const s = STATUS[status]
   return (
@@ -30,14 +64,26 @@ function FoodBody({ entry, months }: { entry: Food; months: number }) {
         </p>
         <p className="mt-1">{note}</p>
       </div>
-      {entry.memberOf && <p className="text-sm text-soft">Einschätzung für die Gruppe „{entry.memberOf.title}“</p>}
-      <Section title={entry.ingredient ? 'Darauf achten' : 'Zubereitung und Sicherheit'}>
+      {entry.dish && (
+        <Section title="Grundzutaten">
+          <Ingredients items={entry.dish.filter((i) => !i.skip)} group={ageGroup(months)} lookup={lookup} onOpen={onOpen} />
+        </Section>
+      )}
+      {without.length > 0 && (
+        <section>
+          <h3 className="mb-2 font-semibold">Oft auch drin, für Kinder weglassen</h3>
+          <Ingredients items={without} group={ageGroup(months)} lookup={lookup} onOpen={onOpen} />
+        </section>
+      )}
+      {entry.dish && <p className="text-sm text-soft">Übliches Grundrezept. Deines kann abweichen, bei Allergien immer nachfragen oder auf die Packung schauen.</p>}
+      {entry.memberOf && !entry.dish && <p className="text-sm text-soft">Einschätzung für die Gruppe „{entry.memberOf.title}“</p>}
+      <Section title={entry.dish ? 'So passt es für dein Kind' : entry.ingredient ? 'Darauf achten' : 'Zubereitung und Sicherheit'}>
         <Bullets items={textsFor(entry.preparation, months)} />
       </Section>
       <Section title="Verträglichkeit und Allergene">
         <Bullets items={textsFor(entry.tolerance, months)} />
       </Section>
-      <Section title={entry.ingredient ? 'Bessere Wahl' : 'Natürliche und sanfte Tipps'}>
+      <Section title={entry.dish ? 'Gut zu wissen' : entry.ingredient ? 'Bessere Wahl' : 'Natürliche und sanfte Tipps'}>
         <Bullets items={textsFor(entry.tips, months)} />
       </Section>
       {entry.members && (
@@ -107,10 +153,10 @@ function HealthBody({ entry, months, onPoison }: { entry: Health; months: number
   )
 }
 
-type Props = { entry: Entry; months: number; onInfo: () => void; onPoison: () => void; children?: ReactNode }
+type Props = { entry: Entry; months: number; onInfo: () => void; onPoison: () => void; lookup: Lookup; onOpen: (entry: Entry) => void; children?: ReactNode }
 
 /** `children` ist der Platz für die KI-Box zwischen Kopf und geprüftem Inhalt. */
-export function EntryCard({ entry, months, onInfo, onPoison, children }: Props) {
+export function EntryCard({ entry, months, onInfo, onPoison, lookup, onOpen, children }: Props) {
   return (
     <article className="rounded-2xl border border-line bg-card p-5" aria-labelledby={`t-${entry.id}`}>
       <div className="flex items-start justify-between gap-2">
@@ -125,7 +171,7 @@ export function EntryCard({ entry, months, onInfo, onPoison, children }: Props) 
         {entry.category !== 'food' && entry.emergency && <EmergencyActions actions={entry.actions} onPoison={onPoison} />}
         {children}
         {entry.category === 'food' ? (
-          <FoodBody entry={entry} months={months} />
+          <FoodBody entry={entry} months={months} lookup={lookup} onOpen={onOpen} />
         ) : (
           <HealthBody entry={entry} months={months} onPoison={onPoison} />
         )}
