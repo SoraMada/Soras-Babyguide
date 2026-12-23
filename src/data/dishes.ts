@@ -94,7 +94,7 @@ export function withDishes(foods: Food[], dishes: Dish[]): Food[] {
         allergens.length ? `Enthält meistens: ${allergens.join(', ')}. Je nach Rezept und Fertigprodukt kommt mehr dazu.` : 'Nach dem Grundrezept ist keines der häufigsten Allergene dabei. Wurst, Soßen und Fertigprodukte können trotzdem welche enthalten.',
         'Quaddeln, Schwellungen im Gesicht oder Erbrechen kurz nach dem Essen ärztlich abklären. Bei Atemnot sofort 112.',
       ],
-      tips: ['Reste zügig kühlen und vor dem Essen vollständig erhitzen.', 'Tippe auf eine Zutat, um ihren Eintrag zu öffnen.'],
+      tips: ['Reste zügig in den Kühlschrank stellen. Warme Gerichte vor dem Essen vollständig erhitzen.', 'Tippe auf eine Zutat, um ihren Eintrag zu öffnen.'],
       needsVerification: true,
       verificationNote: [existing?.verificationNote, NOTE].filter(Boolean).join(' '),
       memberOf: existing?.memberOf,
